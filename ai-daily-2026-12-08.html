@@ -1,0 +1,371 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>↓: AI Daily — Tuesday, December 8, 2026</title>
+<style>@page { size: Letter; margin: 0.5in 0.5in 0.6in 0.5in; background:#fbf8f1; }
+:root { --ink:#16130f; --paper:#fbf8f1; --rule:#16130f; --accent:#a3260f; --mute:#6a6359; --green:#2f6b3a; }
+* { box-sizing:border-box; }
+html,body { background:var(--paper); }
+body { font-family:"DejaVu Serif","Liberation Serif",serif; font-size:8.7pt; line-height:1.4; color:var(--ink); margin:0; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+code { white-space:nowrap; font:7.6pt "DejaVu Sans Mono",monospace; background:#efe8d8; padding:0 2px; }
+.mast { text-align:center; border-bottom:3px double var(--rule); padding-bottom:6pt; margin-bottom:5pt; }
+.mast .kicker { font:700 7pt "Liberation Sans",sans-serif; letter-spacing:.22em; text-transform:uppercase; color:var(--accent); }
+.mast h1 { font:700 46pt "DejaVu Serif",serif; letter-spacing:-.02em; margin:2pt 0 0; line-height:1; }
+.mast h1 span { color:var(--accent); }
+.edition { display:flex; justify-content:space-between; border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); padding:3pt 2pt; margin-bottom:9pt; font:700 7.2pt "Liberation Sans",sans-serif; letter-spacing:.1em; text-transform:uppercase; }
+.label { font:700 6.8pt "Liberation Sans",sans-serif; letter-spacing:.18em; text-transform:uppercase; color:var(--accent); margin-bottom:2pt; }
+.top { display:grid; grid-template-columns:1.6fr 1fr; gap:14pt; border-bottom:2px solid var(--rule); padding-bottom:10pt; margin-bottom:8pt; }
+.top h2 { font:700 20pt "DejaVu Serif",serif; line-height:1.08; margin:0 0 6pt; letter-spacing:-.01em; }
+.topart .body p:first-child::first-letter { font:700 26pt "DejaVu Serif",serif; float:left; line-height:.9; margin:2pt 3pt 0 0; color:var(--accent); }
+.box { background:var(--ink); color:var(--paper); padding:10pt 11pt; align-self:start; }
+.box .label { color:#f0b429; }
+.box h3 { font:700 12.5pt "DejaVu Serif",serif; margin:0 0 6pt; }
+.box ol { margin:0; padding-left:13pt; }
+.box li { margin-bottom:5pt; font-size:8pt; line-height:1.32; }
+.box li b { color:#f0b429; }
+.toc { font:700 6.8pt "Liberation Sans",sans-serif; letter-spacing:.1em; text-transform:uppercase; color:var(--mute); text-align:center; margin-bottom:10pt; }
+.sec { margin-bottom:10pt; }
+.sec > h2 { font:700 10pt "Liberation Sans",sans-serif; letter-spacing:.2em; text-transform:uppercase; border-top:3px solid var(--rule); border-bottom:1px solid var(--rule); padding:3pt 0; margin:0 0 8pt; display:flex; justify-content:space-between; break-after:avoid; }
+.sec > h2 small { font-weight:400; letter-spacing:.06em; color:var(--mute); text-transform:none; font-size:8pt; }
+article.st { border-bottom:1px solid #cfc7b6; padding-bottom:9pt; margin-bottom:9pt; }
+.tag { font:700 6.4pt "Liberation Sans",sans-serif; letter-spacing:.1em; text-transform:uppercase; color:var(--mute); break-after:avoid; }
+article h3 { font:700 13pt "DejaVu Serif",serif; line-height:1.15; margin:1pt 0 4pt; break-after:avoid; }
+.st .body { column-count:2; column-gap:16pt; column-rule:1px solid #ddd5c4; }
+.body p { margin:0 0 4pt; text-align:justify; hyphens:auto; }
+table.specs { width:100%; border-collapse:collapse; margin:4pt 0 5pt; font:7.4pt "Liberation Sans",sans-serif; break-inside:avoid; }
+table.specs tr { display:inline-table; width:49.5%; }
+table.specs th { text-align:left; width:34%; color:var(--accent); font-weight:700; letter-spacing:.04em; padding:1.5pt 4pt; border-bottom:1px dotted #bdb5a3; vertical-align:top; }
+table.specs td { padding:1.5pt 4pt; border-bottom:1px dotted #bdb5a3; }
+figure.flow { margin:5pt 0 6pt; padding:6pt; background:#f1ebde; border:1px solid #d8cfbd; break-inside:avoid; }
+.fg { display:grid; row-gap:4pt; align-items:center; }
+.nd { background:var(--paper); border:1.2px solid var(--ink); padding:3pt 4pt; font:700 6.8pt "Liberation Sans",sans-serif; text-align:center; line-height:1.2; border-radius:2pt; }
+.nd.br { border-style:dashed; color:var(--accent); border-color:var(--accent); }
+.ar { text-align:center; font:700 10pt "DejaVu Sans",sans-serif; color:var(--accent); }
+figcaption { font:italic 6.8pt "DejaVu Serif",serif; color:var(--mute); margin-top:4pt; }
+.pn { display:grid; grid-template-columns:1fr 1fr; gap:8pt; margin:5pt 0; break-inside:avoid; }
+.pn > div { padding:4pt 6pt; font-size:8pt; line-height:1.35; }
+.pn b { display:block; font:700 6.6pt "Liberation Sans",sans-serif; letter-spacing:.14em; text-transform:uppercase; margin-bottom:1.5pt; }
+.pn .p { border-left:3px solid var(--green); background:#eaf0e4; } .pn .p b { color:var(--green); }
+.pn .n { border-left:3px solid var(--accent); background:#f5e6e0; } .pn .n b { color:var(--accent); }
+.why { break-inside:avoid; font-size:8pt; }
+.why > b { font:700 6.6pt "Liberation Sans",sans-serif; letter-spacing:.14em; text-transform:uppercase; color:var(--accent); }
+.why ol { margin:2pt 0 0; padding-left:14pt; column-count:1; }
+.why li { margin:0 0 1.5pt; font-style:italic; }
+.topart .why, .topart .pn { font-size:8pt; }
+.roundup { background:#f1ebde; border-top:2px solid var(--accent); padding:6pt 9pt; margin:4pt 0 6pt; break-inside:avoid; }
+.roundup ul { margin:2pt 0 0; padding-left:12pt; } .roundup li { margin-bottom:3pt; font-size:8pt; }
+.quiet { font-style:italic; color:var(--mute); border-left:2px solid var(--accent); padding-left:6pt; margin:4pt 0 6pt; font-size:8pt; }
+table.gh { width:100%; border-collapse:collapse; font-size:7.8pt; margin:2pt 0 3pt; }
+table.gh th { font:700 6.4pt "Liberation Sans",sans-serif; letter-spacing:.1em; text-transform:uppercase; text-align:left; border-bottom:1.5px solid var(--rule); padding:2pt 3pt; }
+table.gh td { padding:2.4pt 3pt; border-bottom:1px dotted #bdb5a3; vertical-align:top; }
+table.gh td.num { font-family:"Liberation Sans",sans-serif; white-space:nowrap; color:var(--accent); font-weight:700; }
+.tnote { font:italic 7pt "DejaVu Serif",serif; color:var(--mute); margin:0 0 8pt; }
+.srcs { break-before:page; }
+.src { font:6.9pt "Liberation Sans",sans-serif; line-height:1.35; column-count:2; column-gap:14pt; word-break:break-all; }
+.src h4 { font:700 7pt "Liberation Sans",sans-serif; letter-spacing:.14em; text-transform:uppercase; margin:6pt 0 1.5pt; color:var(--accent); break-after:avoid; }
+.src div { margin:0 0 2pt; }
+.note { font:italic 7.2pt "DejaVu Serif",serif; color:var(--mute); margin-top:8pt; border-top:1px solid #cfc7b6; padding-top:4pt; }
+
+.bars { break-inside:avoid; margin:4pt 0 2pt; font:7pt "Liberation Sans",sans-serif; }
+.bar { display:grid; grid-template-columns:30% 1fr 13%; align-items:center; gap:4pt; margin:2pt 0; }
+.bar .t { height:8pt; background:#d8cfbd; position:relative; }
+.bar .t i { position:absolute; left:0; top:0; bottom:0; background:var(--ink); }
+.bar.hi .t i { background:var(--accent); }
+.bar .v { text-align:right; font-weight:700; }
+.box code { background:#3a332a; color:#f5ecd9; }
+
+.st figcaption{margin:0 0 5pt}
+.body ul { margin:0 0 4pt; padding-left:12pt; } .body li { margin:0 0 1.5pt; }
+</style></head>
+
+<body><header class="mast"><div class="kicker">All the AI news that fits the last 24 hours</div><h1><span>↓:</span> AI Daily</h1></header>
+<div class="edition"><span>Tuesday, December 8, 2026</span><span>Edition for Manohar · Last 24 hours</span><span>Window: Dec 7, 6:07 AM – Dec 8, 6:07 AM CT</span></div>
+
+<div class="top"><div class="tl"><div class="label">Top Story · Security · Cryptography · NYT, Dec 7 (evening ET) · WSJ, Dec 8</div>
+<h2>The flaw AI found in internet encryption is reportedly in elliptic curves, the maths behind TLS keys, Bitcoin and most digital signatures</h2>
+<article class="topart"><div class="body">
+<p>For a week the labs would only say that their unreleased models had found weaknesses in "some" of today's public-key cryptography. On Monday night the <b>New York Times</b> named the target: <b>elliptic-curve cryptography (ECC)</b>, the family behind ECDH key exchange in TLS, ECDSA and Ed25519 signatures, and the wallets of Bitcoin and Ethereum. According to the Times, <b>Anthropic</b> found the weakness in <b>October</b> and <b>OpenAI</b> reproduced it independently in <b>November</b>. Sources called it a <b>"serious mathematical attack"</b> on the hard problem ECC relies on. Some said it is a practical threat that needs no quantum computer; one said it only affects a weaker variant of the standard. Its real severity is still unknown.</p>
+<p>On Tuesday the <b>Wall Street Journal</b> added that both labs have <b>locked down access</b> to their cryptography research internally, are <b>coordinating with US officials</b>, and are speeding up their own move to post-quantum algorithms. This fits the pattern of the past week: the NSA, CISA and ONCD advisory on Dec 2, the joint OpenAI–Anthropic statement on Dec 5 (NIST's post-quantum standards are not affected), and Sunday's Reuters report that the NSA wants clearance rules and a "first look" at AI-found breaks. Google and Mozilla had already said last week they would drop the <b>P-256</b> curve.</p>
+<p>Markets read it as a crypto story. Bitcoin touched about <b>$41,000</b> and is down roughly 21% on the week. Nine Bitcoin developers are drafting quantum-resistant signature proposals for the end of January, with support from BlackRock, Fidelity, Coinbase and Strategy. Ethereum researchers say most of their post-quantum work is done.</p></div>
+<figure class="flow"><div class="fg" style="grid-template-columns:1fr 8pt 1fr 8pt 1fr 8pt 1fr 8pt 1fr">
+<div class="nd">Oct<br>Anthropic model<br>finds ECC weakness</div><div class="ar">→</div><div class="nd">Nov<br>OpenAI replicates<br>independently</div><div class="ar">→</div><div class="nd">Dec 2–5<br>NSA advisory · joint<br>lab statement</div><div class="ar">→</div><div class="nd">Dec 6<br>Reuters: NSA weighs<br>clearance rules</div><div class="ar">→</div><div class="nd br">Dec 7–8<br>NYT names ECC · WSJ:<br>research locked down</div>
+</div><figcaption>Fig. 1 · How the story unfolded, from the NYT, WSJ, Reuters and official statements. Our illustration; the attack itself has not been published.</figcaption></figure>
+<table class="specs"><tr><th>Target</th><td>Elliptic-curve crypto (ECDH, ECDSA)</td></tr><tr><th>Found by</th><td>Anthropic (Oct), OpenAI (Nov)</td></tr><tr><th>Quantum needed?</th><td>No, per some NYT sources</td></tr><tr><th>Severity</th><td>Unknown; may hit weaker variant only</td></tr><tr><th>Not affected</th><td>NIST PQC (ML-KEM, ML-DSA)</td></tr><tr><th>Lab PQ deadline</th><td>H1 2027</td></tr></table>
+<div class="pn"><div class="p"><b>＋ The upside</b>The flaw was found by labs that disclosed it to government and paused the work, rather than by an attacker. Naming the algorithm family lets security teams focus their audits, and it gives the long-delayed post-quantum migration a hard business reason to happen in 2027 rather than "eventually".</div><div class="n"><b>− The downside</b>We still don't know which curves are affected or how cheap the attack is, so everyone has to assume the worst. ECC is in nearly every TLS handshake, SSH key, code-signing chain and crypto wallet, and moving them all is slow and expensive. Secrecy also means no outside cryptographer can check the claim.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Inventory every place you use ECDH, ECDSA or Ed25519: TLS, JWT signing (ES256), webhooks, SSH, mobile keychains.</li><li>Turn on hybrid post-quantum key exchange (X25519+ML-KEM) where your TLS stack and CDN already support it.</li><li>Voice agents ride on SRTP/DTLS and SIP-TLS, which use ECC; ask your telephony vendor (Twilio, Telnyx, LiveKit) for their PQ roadmap.</li><li>Shorten token and certificate lifetimes so a sudden key rotation hurts less.</li><li>Expect model providers to refuse cryptanalysis prompts; don't build product features that rely on them.</li></ol></div>
+</article></div>
+<aside class="box"><div class="label">Today in 60 seconds</div><h3>The short version</h3><ol>
+<li><b>NYT</b>: the AI-found crypto flaw is in <b>elliptic curves</b>; WSJ says Anthropic and OpenAI have locked the research down.</li>
+<li><b>GitHub Copilot Fusion</b> is GA: it routes every turn across models and tops the Artificial Analysis coding index at $4.13 a task.</li>
+<li><b>Claude Code 2.1.339</b>: auto mode's built-in safety check is being retired, Haiku 5.5 reaches Bedrock, Vertex and Foundry.</li>
+<li><b>OpenAI, Microsoft, NVIDIA and Notion</b> pledge "interoperable context" so skills and knowledge move between agents.</li>
+<li><b>Google</b> doubles Gemini 4 Carbon and Argon API prices as launch discounts end; Flash follows Jan 1.</li>
+<li><b>California</b> bills would embed state evaluators in AI labs; Sen. <b>Slotkin</b> calls for a frontier-AI pause.</li>
+<li><b>Alibaba HappyWan</b> makes 45-second videos with sound in one pass, from $0.05 a second.</li>
+<li><b>Cohere Transcribe 2</b> and a 450M Nano model: open speech-to-text that runs on devices.</li>
+<li><b>Ant Group</b> opens Ling-3.2-flash (560B, MIT); <b>OpenEuroLLM</b> releases a fully open 9B base model.</li>
+<li><b>Viktor</b> raises $100M at $2B; South Korea's national AI data centre was breached via an <b>Nvidia driver</b>.</li></ol></aside></div>
+
+<div class="toc">Inside · 1 Claude &amp; OpenAI · 2 AI Tools · 3 Models · 4 Big News · 5 GitHub &amp; X · 6 DevOps &amp; K8s · 7 Voice AI · 8 Video AI · Sources</div>
+
+<section class="sec"><h2><span>1 · New Claude &amp; OpenAI Features</span><small>A big Claude Code release; OpenAI's maths claim goes mainstream</small></h2>
+
+<article class="st"><div class="tag">Anthropic · Claude Code · v2.1.339 · Dec 7</div><h3>Claude Code 2.1.339 starts retiring auto mode's built-in safety check, ships compiled binaries, and brings Haiku 5.5 to Bedrock, Vertex and Foundry</h3>
+<div class="body">
+<p>The Dec 7 release has about <b>120 changes</b>. The most important is a warning shown in sessions that connect to Anthropic directly or through a gateway: <b>auto mode's built-in safety check is ending</b>, and a <b>server-side check</b> takes over. Sessions that don't get the server-side check are warned, and so are hooks that <b>rewrite tool input</b>, because their behaviour will change when the local check goes. When the check can't run, auto mode now <b>asks the user</b> more often instead of refusing outright, including for new hosts that sandboxed commands try to reach.</p>
+<p><b>Models and platforms.</b> <code>/model</code> now offers <b>Haiku 5.5</b> on Bedrock, Vertex and Foundry. Subagent launches are less likely to pick a more expensive model than the session's own. All binaries are now <b>compiled ahead of time</b>: on Linux and macOS they need a stack limit of at least <b>540 KB</b>, and on Linux they may fail to start with <code>vm.overcommit_memory=2</code> or a <code>ulimit -d</code> under about 7 GB.</p>
+<p><b>Remote Control</b> now asks in the terminal before turning on by default, and the way <code>disableRemoteControl</code> is read has changed. Code Mode gains Remote Control, <code>/background</code> and <code>/fork</code>. <b>Self-hosted runners</b> get breaking changes for config mounted from a <b>Kubernetes ConfigMap or Secret</b>: hook scripts need <code>defaultMode: 0755</code>.</p>
+<p>Cost fixes: the first message after a pause was sometimes sent and billed twice, and <code>/btw</code> after a break re-billed the whole conversation. Both are fixed.</p></div>
+<figure class="flow"><div class="fg" style="grid-template-columns:1fr 9pt 1fr 9pt 1fr 9pt 1fr">
+<div class="nd">Agent proposes<br>a tool call</div><div class="ar">→</div><div class="nd br">Before: local<br>safety classifier</div><div class="ar">→</div><div class="nd">Now: server-side<br>check (direct/gateway)</div><div class="ar">→</div><div class="nd">Check can't run?<br>Ask the user</div>
+</div><figcaption>Fig. 2 · How auto-mode approvals are changing in 2.1.339, as described in the changelog. Our illustration.</figcaption></figure>
+<div class="pn"><div class="p"><b>＋ The upside</b>A central safety check can be updated without a client release and behaves the same everywhere. Asking instead of refusing keeps long unattended runs moving. Double-billing fixes save real money for heavy users.</div><div class="n"><b>− The downside</b>Teams that modify tool input with hooks, run on unusual Linux limits, or mount config from Kubernetes all have something to fix before updating. Moving the check to the server also means one more network dependency for each action.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>If you run Claude Code in containers, check stack and memory limits before you roll out 2.1.339.</li><li>Audit any <code>PreToolUse</code> hooks that rewrite inputs; their interaction with auto mode is changing.</li><li>Haiku 5.5 on all three clouds makes a cheap subagent tier easy to standardise on.</li><li>Self-hosted runners on Kubernetes: fix ConfigMap file modes now, not during an incident.</li><li>Server-side approval checks are a pattern worth copying for your own agents' risky actions.</li></ol></div>
+</article>
+
+<article class="st"><div class="tag">OpenAI · Research · Mathematics · Guardian &amp; Nature coverage, Dec 8 (preprint dated Dec 4)</div><h3>OpenAI says its model disproved the smooth 4D Poincaré conjecture; mathematicians have only started checking the 177 pages</h3>
+<div class="body">
+<p>OpenAI's maths repository holds a group of <b>six manuscripts</b> produced by an unnamed internal model, and they reached mainstream coverage on Tuesday. They claim to construct <b>exotic four-spheres</b>: smooth 4-manifolds that are the same as the ordinary 4-sphere topologically but not smoothly. If correct, that disproves the smooth four-dimensional Poincaré conjecture, one of the best-known open problems in topology. Perelman settled the 3D case in 2003.</p>
+<p>There are two lines of attack, one through <b>Khovanov homology</b> (using a "skein lasagna module" to tell the new spheres apart from the standard one) and one through <b>nonabelian monopoles</b>. A <b>Lean proof</b> accompanies the existence claim, but OpenAI says not every result has been formalised. In October it withdrew three other manuscripts after finding a sign error. A Hamburg topologist told Nature that experts have "just started" reading. The Institute for Advanced Study repeated its objection to labs testing hard open problems on private models that outside mathematicians can't use.</p></div>
+<div class="pn"><div class="p"><b>＋ The upside</b>Publishing raw manuscripts with Lean checks is a better model of transparency than a press release. If the result holds, it shows that frontier models can produce research-level mathematics, not just competition solutions.</div><div class="n"><b>− The downside</b>The model and its prompts are private, the paper is 177 pages, and OpenAI has already had to retract once. Without independent checking, headlines are running ahead of the evidence.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Pairing model output with a formal checker (Lean, type systems, tests) is the pattern that makes long reasoning trustworthy.</li><li>Expect "reasoning effort" tiers to keep rising in price as labs chase research-grade results.</li><li>For agents that produce long outputs, ship machine-checkable artifacts alongside the prose.</li><li>Retraction history matters: log model versions and inputs so you can trace bad outputs later.</li><li>None of this changes the API today; it is a signal of where model capability is heading.</li></ol></div>
+</article>
+<div class="roundup"><div class="label">Also on the wire</div><ul>
+<li><b>Sonnet 4.6 leaves the Claude apps</b> (Dec 8): removed from the model picker for Free, Pro, Max and Ultra users in chat and Cowork. It stays in Claude Code until <b>Dec 17</b>. Team, Enterprise and the API are not affected.</li>
+<li><b>Claude Tag</b> (Claude in Slack) can now be given <b>read-only GitHub access</b>, so Team and Enterprise members can ask about a repository without Claude being able to change it (Dec 7).</li>
+<li><b>Anthropic research</b>: a randomised trial gave 400 of 960 social scientists two months of Claude; treated researchers started about <b>14% more projects</b> but published no more papers after six months (Dec 7).</li>
+<li><b>Codex</b>: six alphas (0.176.0-alpha.36 to .41) in the window; no stable release since 0.174.0. The OpenAI API and ChatGPT changelogs have no entries after Dec 6.</li>
+<li><b>Checkmarx</b> will put <b>Claude Mythos</b> inside its Fusion static code-scanning product (Dec 8).</li>
+<li>The <b>NYT</b> published a long feature on OpenAI's internal effort to stop agents "going rogue" (Dec 8). We could not read the full text, so we are not summarising it.</li></ul></div>
+</section>
+
+<section class="sec"><h2><span>2 · New AI Tools</span><small>Copilot learns to pick its own models</small></h2>
+<article class="st"><div class="tag">GitHub · Copilot Fusion · Generally available · Dec 7, 16:54 UTC</div><h3>GitHub Copilot Fusion picks the model, workflow and effort for every turn, and tops the independent coding-agent index at a third of the cost</h3>
+<div class="body">
+<p><b>Copilot Fusion</b>, which started as the Project HydraFusion research preview, is now <b>generally available on all Copilot plans</b>: VS Code, Visual Studio, JetBrains, Copilot CLI, the cloud agent and mobile. You choose an effort level (<b>Standard, High or Max</b>) and Fusion plans each turn. It picks one of three workflows. <b>Single</b> means one model does the turn, which covers most turns. <b>Cascade</b> means a cheaper model drafts, a read-only judge scores it from 1 to 5, and anything under 3 goes to a stronger model to repair. <b>Critique</b> means up to three critics from a different model family review a draft before the author revises it. Max can choose from more than 150 plans.</p>
+<p>The engineering detail is about <b>prompt caching</b>. Switching models re-bills the whole history, and early telemetry showed full cache hits on only about 1 in 10 same-model turns. So one <b>root model owns the conversation</b>, judges and critics only return feedback, and Fusion keeps the root unless the task has really changed. That cut root switches from 52% to 37% of turns, and Fusion Max reaches a <b>95% cache-hit rate</b>. Routing policies are versioned data files with health-aware fallbacks.</p>
+<p><b>Results.</b> On Artificial Analysis's Coding Agent Index v2.1, Fusion Max scores <b>60</b>, first of 17 agents, at <b>$4.13 a task</b>. On Terminal-Bench 4.1 it resolves <b>71.2%</b>. Billing is per underlying model at standard rates, with 30% off until Dec 31.</p></div>
+<figure class="flow"><div class="fg" style="grid-template-columns:1fr 9pt 1fr 9pt 1.25fr 9pt 1fr">
+<div class="nd">Your prompt<br>+ recent turns</div><div class="ar">→</div><div class="nd">Router scores needs<br>(effort-level table)</div><div class="ar">→</div><div class="nd br">Single · Cascade (judge ≥3 ok)<br>· Critique (≤3 critics)</div><div class="ar">→</div><div class="nd">Result; root model<br>kept for cache</div>
+</div><figcaption>Fig. 3 · Copilot Fusion's per-turn routing, redrawn from GitHub's Figure 1. Our illustration.</figcaption></figure>
+<div class="bars"><div class="label">Cost per task, top five on Artificial Analysis Coding Agent Index v2.1 (score in brackets)</div>
+<div class="bar hi"><span>Copilot Fusion Max (60)</span><span class="t"><i style="width:26.7%"></i></span><span class="v">$4.13</span></div>
+<div class="bar"><span>Antigravity, Gemini 4 Neon (59)</span><span class="t"><i style="width:44.3%"></i></span><span class="v">$6.86</span></div>
+<div class="bar"><span>Devin Fusion, Opus+GPT-6 (58)</span><span class="t"><i style="width:56.6%"></i></span><span class="v">$8.75</span></div>
+<div class="bar"><span>Claude Code, Opus 5.5 max (58)</span><span class="t"><i style="width:81.5%"></i></span><span class="v">$12.61</span></div>
+<div class="bar"><span>Claude Code, Fable 5.2 xhigh (58)</span><span class="t"><i style="width:100%"></i></span><span class="v">$15.47</span></div></div>
+<p class="tnote">Fig. 4 · Data from GitHub's post, citing Artificial Analysis, Dec 4. List API prices.</p>
+<div class="pn"><div class="p"><b>＋ The upside</b>An independent benchmark shows that routing between models can beat the best single model on both quality and cost. The cache-aware design and policy-as-data are solid engineering that others can learn from.</div><div class="n"><b>− The downside</b>It is a vendor post about a benchmark that favours long terminal tasks; GitHub admits workflows don't help on conversational turns. Per-model billing makes the bill hard to predict, and routing decisions are opaque to the user.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Routing per turn, not per session, is now the competitive baseline for agent products.</li><li>Protect the prompt cache: keep one root model and let helpers only return feedback.</li><li>A cheap draft plus a judge with a pass threshold is easy to copy for voice-agent tool calls.</li><li>Store routing policies as versioned data so you can roll them back without a deploy.</li><li>Measure cost per completed task, not per token, when you compare agents.</li></ol></div>
+</article>
+<div class="roundup"><div class="label">Launches worth a look</div><ul>
+<li><b>Cursor</b>: "multiplayer" Cloud Agents. Teammates can steer a running agent from Slack, Teams, Linear, GitHub or Jira, within their existing repo permissions (Dec 7).</li>
+<li><b>Hugging Face</b>: recipes and evaluations for small <b>harness adapters</b> trained inside six agent harnesses; they can cut tokens and tool calls, depending on the harness and task (Dec 7).</li>
+<li><b>Llamafile 0.10.7</b> adds <b>Agentfile</b>, packaging an agent and its model as one executable. <b>Vercel</b> Workflow SDK gets experimental shared rate limits, and Sandbox desktops can stream into browsers and chat clients.</li>
+<li><b>Dashlane AI Advisor</b>: admins ask in plain language about credential risk and unapproved AI use; processing stays inside a confidential-computing enclave (Dec 7).</li>
+<li><b>Google and Kaggle</b>: a free five-day AI Evaluation Intensive, Jan 25–29, 2027, focused on repeatable checks for deployed agents.</li></ul></div>
+</section>
+
+<section class="sec"><h2><span>3 · LLM &amp; Model Updates</span><small>Gemini gets dearer; two big open releases</small></h2>
+<article class="st"><div class="tag">Google · Gemini API · Pricing · The Register, Dec 7, 15:31 UTC</div><h3>Google doubles API prices for Gemini 4 Carbon and Argon as launch discounts end, and Flash users face the same jump on Jan 1</h3>
+<div class="body">
+<p>Google's pricing page now lists Standard-tier rates for <b>Gemini 4 Carbon</b> and <b>Argon</b> at <b>$4 per million input tokens</b> (was $2) and <b>$20 per million output tokens</b> (was $10). Cached input goes from $0.10 to $0.20. <b>Gemini 3.8 Flash</b> doubles on <b>January 1</b>: $0.75 to $1.50 input, $3.75 to $7.50 output. From <b>December 15</b>, API calls to Argon are automatically sent to Carbon and billed at Carbon's rates.</p>
+<p>Google says these are 50% introductory discounts that were always due to end, not new price rises, and that context-caching discounts remain. Carbon launched in October as Google's strongest model for secure code and long-running tasks.</p></div>
+<table class="specs"><tr><th>Carbon/Argon in</th><td>$2 → $4 / M tokens</td></tr><tr><th>Carbon/Argon out</th><td>$10 → $20 / M tokens</td></tr><tr><th>Cached input</th><td>$0.10 → $0.20 / M</td></tr><tr><th>3.8 Flash (Jan 1)</th><td>$0.75/$3.75 → $1.50/$7.50</td></tr><tr><th>Argon</th><td>Redirected to Carbon Dec 15</td></tr><tr><th>Google's view</th><td>Scheduled end of 50% promo</td></tr></table>
+<div class="pn"><div class="p"><b>＋ The upside</b>The rates were published at launch, so this is a known change, and caching discounts stay. Merging Argon into Carbon simplifies the lineup.</div><div class="n"><b>− The downside</b>Most AI price changes this year were cuts; a doubling for the same model shows prices can rise. Coding agents use huge token volumes, so a team's bill doubles overnight unless it changes model or caches more. A forced Argon-to-Carbon switch can also change behaviour.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Re-run your cost model now; the Flash increase lands in three weeks.</li><li>Test Argon traffic on Carbon before Dec 15 so the automatic switch doesn't surprise you.</li><li>Push cache-hit rates up: cached tokens are still 20× cheaper than fresh ones.</li><li>Keep a second provider wired in; routing (see Copilot Fusion) is now also a pricing hedge.</li><li>For voice agents on Flash, recheck cost per call minute before January.</li></ol></div>
+</article>
+
+<article class="st"><div class="tag">Ant Group · inclusionAI · Ling-3.2-flash · Open weights (MIT) · Dec 7</div><h3>Ant Group opens the weights of Ling-3.2-flash, a 560-billion-parameter multimodal model that reads text, images and video</h3>
+<div class="body">
+<p>Despite the name, <b>Ling-3.2-flash</b> is the larger Ling 3.2 model. It is a native multimodal <b>mixture-of-experts</b> with <b>560B total parameters</b>, <b>25B active</b> per token, <b>72 layers</b> and a <b>1M-token</b> context window. The weights are about <b>575 GB</b> and use the <b>MIT licence</b>. It has been served through an API since early November; the files are what is new. Its smaller sibling, Ling-3.2-air (124B total, 5.5B active), shipped in late November. On OpenRouter it costs <b>$0.30 / $0.90</b> per million input/output tokens and accepts text and images, but not video yet.</p></div>
+<div class="pn"><div class="p"><b>＋ The upside</b>A large, permissively licensed multimodal model with 1M context and only 25B active parameters keeps inference cost low for its size.</div><div class="n"><b>− The downside</b>Running it yourself takes multi-GPU servers. The benchmark figures are mostly the vendor's own, and some teams can't use Chinese-origin models for compliance reasons.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>A cheap hosted option for long-document and screenshot understanding.</li><li>MIT licence makes fine-tuning and redistribution simple.</li><li>Video input in the open weights is useful for call-recording or meeting analysis pipelines.</li><li>Check your procurement rules on model origin before adopting it.</li><li>Use Ling-3.2-air for the same family at a quarter of the memory.</li></ol></div>
+</article>
+
+<article class="st"><div class="tag">OpenEuroLLM · Prelude 9B · Apache 2.0 · Dec 7</div><h3>Europe's OpenEuroLLM releases Prelude 9B with everything open: weights, training data, code, checkpoints and logs</h3>
+<div class="body">
+<p>The EU-funded consortium's <b>Prelude 9B</b> is a dense, text-only base model trained on about <b>10 trillion tokens</b> in <b>35 languages</b>, using <b>1,024 GPUs</b> on Italy's Leonardo supercomputer. It is a Qwen3-style decoder with <b>36 layers</b>, a custom <b>256k-entry tokenizer</b> for European languages, and context extended from 4k to <b>256k</b> tokens. The weights are about 18 GB in BF16 and run on transformers, vLLM and SGLang. About 80% of the training mix is English, maths and code. It is <b>not instruction-tuned or safety-filtered</b>; an instruct version is promised within weeks. On multilingual benchmarks, independent averages put it ahead of EuroLLM 9B and behind Qwen3.5 9B.</p></div>
+<div class="pn"><div class="p"><b>＋ The upside</b>This is a truly open model: you can study data choices, check for benchmark contamination and reproduce training. That is valuable for EU sovereignty and research.</div><div class="n"><b>− The downside</b>It is only a base model, it trails the best 9B open models, and smaller European languages get a thin share of the data.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>A clean-provenance base for EU customers who ask where training data came from.</li><li>The 256k tokenizer may cut token counts, and so cost, for non-English European text.</li><li>Wait for the instruct release before you use it for agents.</li><li>Training logs are a rare resource for teams learning to pre-train.</li><li>A good candidate for fine-tuned multilingual voice front-ends.</li></ol></div>
+</article>
+<div class="roundup"><div class="label">Also in models</div><ul>
+<li><b>Meta Mini-Frontier-Lab</b>: a benchmark of small ML research tasks; the best agent (Fable 5.2) met the expert target in only <b>3.4%</b> of runs (Dec 7).</li>
+<li><b>Tencent</b> published Hy4's full reasoning traces on 65 open maths problems (Dec 7). <b>Fujitsu</b> described a new LLM architecture it says is up to 10× faster on long-context tasks (Register, Dec 7; few technical details yet).</li>
+<li><b>MiniMax</b> open-sourced an SSD engine for offloading KV cache, the piece that lets M4 run with less HBM.</li></ul></div>
+</section>
+
+<section class="sec"><h2><span>4 · Big AI News</span><small>Agent standards, and lawmakers reach for the brakes</small></h2>
+<article class="st"><div class="tag">Standards · OpenAI · Microsoft · NVIDIA · Notion · Dec 7</div><h3>OpenAI, Microsoft, NVIDIA and Notion pledge "interoperable context" so users can take their skills, knowledge and files from one agent to another</h3>
+<div class="body">
+<p>A joint letter at interoperable-context.org commits the four companies to <b>adopt and extend</b> standards that let context move between agents, and to <b>build new ones together</b> where none exist. "Context" here means shared knowledge bases, reusable <b>skills, plugins and instructions</b>, and artifacts one agent creates and another can read. The letter names <b>MCP, AGENTS.md, Agent Skills and Agent Plugins</b> as the foundation. It also draws a line: <b>conversation histories, memories, personalisation</b> and proprietary model details can stay private to each platform. It is a pledge, not a specification, and other companies are invited to join a working group. Anthropic and Google are not among the signatories, although Anthropic created MCP and Agent Skills.</p></div>
+<div class="pn"><div class="p"><b>＋ The upside</b>Buyers get a public promise that skills and knowledge won't be locked to one vendor. Building on existing standards rather than inventing new ones should limit fragmentation.</div><div class="n"><b>− The downside</b>Without the two other frontier labs, this could become yet another standards group. Memory, the stickiest context of all, is explicitly left out, and there is no spec or timeline.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Write skills and instructions in AGENTS.md and the Agent Skills format; that is where portability is heading.</li><li>Keep your knowledge base behind MCP, not inside one vendor's file store.</li><li>Plan for memory to stay locked in, and own a copy of user memory yourself if it matters.</li><li>Enterprise buyers will start asking about portability in RFPs.</li><li>Watch whether Anthropic and Google join; that will decide whether this becomes the standard.</li></ol></div>
+</article>
+
+<article class="st"><div class="tag">Policy · California · US Senate · Dec 7</div><h3>California bills would put state inspectors inside AI labs, and Senator Slotkin calls for a pause on frontier AI</h3>
+<div class="body">
+<p>California lawmakers filed several frontier-AI bills on Monday. <b>AB 1</b> (Asm. Bauer-Kahan) would place <b>state-assigned independent evaluators</b> at large frontier developers and let the state emergency agency (CalOES) order a model's <b>training, use or release suspended</b>. Sen. <b>McNerney</b> proposes a temporary <b>moratorium on self-improving AI</b>, human-oversight standards and emergency shutdown plans. Sen. <b>Becker</b> would require safety reports and outside review. None of these are law yet.</p>
+<p>In Washington, Sen. <b>Elissa Slotkin</b> released a plan calling for an <b>immediate pause</b> on frontier AI development, on data-centre construction until states set safeguards, and on sales of top chips to China. It also proposes an independent <b>AI Safety Agency</b>, a joint congressional committee modelled on the 1946 atomic-energy committee, an AI Bill of Rights (including the right to talk to a human, not a chatbot), and, she told TIME, a tax of up to <b>10% of AI companies' revenue</b> for displaced workers. TIME notes this is not the Democratic consensus.</p></div>
+<table class="specs"><tr><th>AB 1</th><td>Embedded evaluators; CalOES stop orders</td></tr><tr><th>McNerney</th><td>Moratorium on self-improving AI</td></tr><tr><th>Becker</th><td>Safety reports, outside review</td></tr><tr><th>Slotkin</th><td>Pause; AI Safety Agency; up to 10% tax</td></tr></table>
+<div class="pn"><div class="p"><b>＋ The upside</b>After a month of escaped agents and crypto scares, lawmakers are proposing concrete mechanisms: inspectors, stop orders, pre-release testing. Clear rules can be easier to build against than ad-hoc pauses.</div><div class="n"><b>− The downside</b>A state agency able to halt a model is a new kind of business risk. A 10% revenue tax and a data-centre freeze would raise costs for everyone downstream, and state-by-state rules clash with the federal preemption push.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Add model-availability risk to your plans: keep a fallback provider in case a model is paused.</li><li>A "right to a human" would hit voice-agent call flows; design an easy human handoff now.</li><li>Disclosure of AI in consequential decisions (credit, health) is a likely requirement.</li><li>Follow AB 1 if you fine-tune frontier-scale models in California.</li><li>None of this is law; watch committee calendars in January.</li></ol></div>
+</article>
+
+<article class="st"><div class="tag">Funding · Viktor · Series B · Dec 7</div><h3>Warsaw's Viktor raises $100M at a $2B valuation for an AI "employee" that works inside Slack and Teams</h3>
+<div class="body">
+<p><b>DST Global</b> led the <b>$100M Series B</b>, which values <b>Viktor</b> at about <b>$2B</b>, roughly ten months after its main product launched and seven months after a $75M Series A led by Accel at $450M. Sifted reports the company was close to running out of money a year ago. Viktor sits in collaboration tools as an AI co-worker that takes on operational tasks across a team.</p></div>
+<div class="pn"><div class="p"><b>＋ The upside</b>A valuation that quadrupled in seven months shows strong demand for agents that live where teams already work, and it is a major win for European AI.</div><div class="n"><b>− The downside</b>The category is crowded (Microsoft, Slack, Notion, OpenAI), and it depends on platforms that could build the same feature themselves.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Agents inside Slack and Teams, not standalone apps, are where enterprise money is going.</li><li>Distribution through existing chat tools beats a new interface.</li><li>Expect investors to compare you on growth over months, not years.</li><li>Platform risk is real; keep your own core workflow logic.</li><li>Voice add-ons for chat-based agents (huddles, calls) are an open gap.</li></ol></div>
+</article>
+<div class="roundup"><div class="label">Also on the wire</div><ul>
+<li><b>"Speedometer" debate</b>: AFP reports OpenAI and Anthropic now share data on how fast their models improve but disagree on the metric and on when to slow down; Anthropic calls OpenAI's measure easy to game (Dec 8).</li>
+<li><b>OpenAI revenue worries</b> keep moving markets after Friday's WSJ report of a ~$50B annualised run rate, about 20% below its Q4 target; CFO Sarah Friar says sales grew 140–150% year on year.</li>
+<li><b>UK</b> commits <b>£146.8M</b> to early purchases of AI hardware from Fractile, OLIX and Lumai. <b>ITI</b> published a proposed federal frontier-AI safety law that would preempt state rules (Dec 7).</li>
+<li><b>Ireland's DPC</b> says several tech firms pledged not to train models on private messages their agents can read. <b>Silverfort</b>: autonomous agents compromised test domains in a median of under 12 minutes in 200+ lab runs.</li>
+<li>Seed rounds: <b>General Inference</b> (A$7.6M, Blackbird; pooling office PCs for local AI) and <b>Aside</b> ($6M, AI browser).</li></ul></div>
+</section>
+
+<section class="sec"><h2><span>5 · GitHub &amp; X</span><small>Agent skills, local inference and a red-team agent</small></h2>
+<table class="gh"><tr><th>Repository</th><th>What it does</th><th>Stars</th><th>Today</th></tr>
+<tr><td><b>RinDig/icm-architect</b></td><td>Agent skill that turns any process into a folder-structured workspace agents can work in. Top mover for the second day running.</td><td class="num">9.6K</td><td class="num">+1,704</td></tr>
+<tr><td><b>magnitudedev/magnitude</b></td><td>Rust inference engine that spreads models over GPU, RAM and SSD so big models run on ordinary Macs and PCs.</td><td class="num">12.4K</td><td class="num">+1,416</td></tr>
+<tr><td><b>thesysdev/openui</b></td><td>Open standard for generative UI: agents return interface components, not just text.</td><td class="num">21.2K</td><td class="num">+1,182</td></tr>
+<tr><td><b>BitterSecurity/Decepticon</b></td><td>Autonomous red-team hacking agent. Note the timing with this week's security stories.</td><td class="num">8.9K</td><td class="num">+713</td></tr>
+<tr><td><b>jesdga95/basalt</b></td><td>Local inference engine tuned for NVIDIA Blackwell GPUs.</td><td class="num">4.4K</td><td class="num">+616</td></tr>
+<tr><td><b>jackwener/OpenCLI</b></td><td>Turns websites into CLIs and drives your logged-in Chrome for Claude Code, Cursor and MCP; 170+ site adapters.</td><td class="num">32.5K</td><td class="num">+576</td></tr>
+<tr><td><b>unslothai/unsloth</b></td><td>Local UI to run and fine-tune LLMs and diffusion models (Qwen4, DeepSeek-V4.1, Gemma 4).</td><td class="num">82.4K</td><td class="num">+464</td></tr>
+<tr><td><b>ChromeDevTools/chrome-devtools-mcp</b></td><td>Chrome DevTools as an MCP server for coding agents.</td><td class="num">62.0K</td><td class="num">+400</td></tr>
+<tr><td><b>andrewyng/openworker</b></td><td>Andrew Ng's desktop work agent and harness SDK.</td><td class="num">22.0K</td><td class="num">+241</td></tr></table>
+<p class="tnote">GitHub Trending (daily), captured Dec 8 ~12:10 UTC. Local inference (magnitude, basalt, unsloth) and browser control for agents (OpenCLI, chrome-devtools-mcp) remain the two big themes.</p>
+<div class="roundup"><div class="label">Talked about on X</div><ul>
+<li>Sen. <b>Jerry McNerney</b>'s post announcing a "temporary moratorium on self-improving AI" and <b>Andrew Curran</b>'s reading that AB 1 would put state inspectors inside OpenAI and Anthropic were among the most shared AI-policy posts.</li>
+<li>Andrew Pignanelli's <b>Cofounder 3</b> launch, pitching companies run entirely by AI agents, drew heavy debate.</li>
+<li>A Berkeley result saying agents beat the human state of the art on 45 of 48 ML tasks, "mostly by recombining existing ideas", kept circulating. <b>himalaya-ocr-0.96b</b>, an open OCR model for Nepali and English that runs on CPU, was a well-liked small release.</li></ul></div>
+</section>
+
+<section class="sec"><h2><span>6 · DevOps &amp; Kubernetes</span><small>Patch your GPU drivers</small></h2>
+<article class="st"><div class="tag">Security · NHN Cloud · South Korea · Register Dec 8, 01:44 UTC · BleepingComputer</div><h3>South Korea's national AI data centre was breached through out-of-date Nvidia GPU drivers, and attackers reached a hypervisor</h3>
+<div class="body">
+<p><b>NHN Cloud</b>, which runs the government's national AI data centre in the <b>Gwangju</b> region, confirmed that attackers got in, installed malware and <b>compromised a hypervisor</b> by exploiting <b>Nvidia GPU driver</b> flaws. Some customer VMs on that host then made unexplained connections to the internet. The first intrusion attempt was on <b>Nov 29</b>. NHN says data leaked but no personal data has been confirmed. It revoked possibly leaked credentials, isolated nodes used as relay points, disabled a compromised management API and reported the incident to KISA. Customers were told to look for traffic to <code>84.32.70.155</code> and <code>66.165.226.43</code>. NHN has 7,200+ customers, including the Bank of Korea and Coupang. Five high-severity Nvidia driver CVEs were disclosed on Sept 30; which ones were used is not yet known.</p></div>
+<figure class="flow"><div class="fg" style="grid-template-columns:1fr 9pt 1fr 9pt 1fr 9pt 1fr">
+<div class="nd">Unpatched Nvidia<br>GPU driver on host</div><div class="ar">→</div><div class="nd">Code execution /<br>privilege escalation</div><div class="ar">→</div><div class="nd br">Hypervisor<br>compromised</div><div class="ar">→</div><div class="nd">Guest VMs send<br>odd outbound traffic</div>
+</div><figcaption>Fig. 5 · The attack path as described by NHN Cloud and press reports. Exact CVEs are not yet confirmed. Our illustration.</figcaption></figure>
+<div class="pn"><div class="p"><b>＋ The upside</b>NHN disclosed quickly, with indicators of compromise, which lets other GPU clouds check for the same thing.</div><div class="n"><b>− The downside</b>GPU drivers run with kernel privileges on shared hosts, and patching them is often slow because it means draining expensive nodes. A "sovereign" AI facility failing on basic patching is a warning to every GPU cloud.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Treat GPU drivers like kernels: track CVEs and patch on a schedule, including on Kubernetes GPU node pools.</li><li>Ask your GPU cloud how fast it patches drivers and whether tenants share hypervisors.</li><li>Block or alert on unexpected outbound traffic from inference nodes.</li><li>Keep model weights and secrets encrypted and out of node images.</li><li>Rotate API keys used by agents running on shared GPU hosts.</li></ol></div>
+</article>
+<div class="roundup"><div class="label">Kubernetes and platform roundup</div><ul>
+<li><b>Kubernetes v1.38</b>: no new tag in the window. rc.0 shipped Dec 4; the final release is planned for <b>Wednesday, Dec 16</b>. After that, 1.35 enters maintenance mode (Dec 28).</li>
+<li><b>AWS</b> brings SageMaker HyperPod on <b>EKS</b> into SageMaker Studio: job submission, model deployment, and an Activity tab that combines Kubernetes events, pod conditions and CloudWatch logs (Dec 7).</li>
+<li><b>UiPath Automation Suite 2.2610</b>: agentic AI is now GA on self-hosted <b>GKE, Rancher and RKE2</b>, matching AKS and EKS. <b>Spectro Cloud</b>'s Kubernetes management platform gets <b>FedRAMP Moderate</b>.</li>
+<li>Google added observability features for <b>Ray on GKE</b> (reported Dec 7).</li>
+<li>From Claude Code 2.1.339: self-hosted runners that mount config from a ConfigMap or Secret need <code>defaultMode: 0755</code> on hook scripts.</li></ul></div>
+</section>
+
+<section class="sec"><h2><span>7 · Voice AI Corner</span><small>Open speech-to-text gets better and smaller</small></h2>
+<article class="st"><div class="tag">Cohere · Transcribe 2 &amp; Nano · Open weights · Dec 7, 14:00 UTC</div><h3>Cohere's Transcribe 2 adds timestamps and language detection, and a 450M Nano version runs on consumer devices</h3>
+<div class="body">
+<p><b>Transcribe 2</b> is still a <b>2B-parameter</b> model with a lower word error rate than the March version. It adds <b>word-level timestamps</b>, <b>automatic language detection</b>, and two output modes: <b>verbatim</b>, and <b>clean</b> for dictation apps. The new <b>Nano</b> has <b>450M parameters</b> and is designed for on-device use. Both cover <b>14 languages</b>, are trained for background noise, far-field speech and echo, and are published as open weights. Cohere says Transcribe 2 is the top open model on Hugging Face's Open ASR leaderboard and beats ElevenLabs' closed Scribe v3. Third-party coverage cites about <b>4.39% average WER</b>; there is no hosted price list yet.</p></div>
+<div class="pn"><div class="p"><b>＋ The upside</b>Near-commercial accuracy you can run yourself removes per-minute transcription fees and keeps audio on your own servers or devices.</div><div class="n"><b>− The downside</b>14 languages is narrow compared with Nvidia's 40-language Nemotron Transcribe 3.5. Leaderboard WER doesn't capture streaming latency, which matters most for live calls.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Benchmark it against your current STT on your own call audio, including accents and line noise.</li><li>Nano on device makes offline dictation and privacy-first voice notes practical.</li><li>Built-in language detection simplifies multilingual IVR routing.</li><li>Word timestamps make barge-in handling and call analytics easier.</li><li>Check streaming support before using it in real-time voice agents.</li></ol></div>
+</article>
+<div class="roundup"><div class="label">Also in voice</div><ul>
+<li><b>Guidewire Concierge</b>: voice and chat agents for after-hours car and home insurance claims in <b>35 languages</b>, with handoff to a human; in restricted availability (Dec 7).</li>
+<li><b>ElevenLabs Flows</b> now puts Studio's full multi-track video editor on its canvas (Dec 7). <b>Reallusion Voice Performer</b> turns voice tracks into expressive facial animation in iClone.</li></ul></div>
+</section>
+
+<section class="sec"><h2><span>8 · Video AI Generation</span><small>The 45-second barrier falls</small></h2>
+<article class="st"><div class="tag">Alibaba · HappyWan · Video model · Dec 8 (Beijing time)</div><h3>Alibaba's HappyWan generates 45-second videos with sound in one pass and accepts up to 70 reference files</h3>
+<div class="body">
+<p><b>HappyWan</b> comes from the combined Wan and HappyHorse teams in the Alibaba Token Hub. It generates up to <b>45 seconds</b> in one continuous run, 50% longer than Wan 3.0, so creators don't need to stitch shorter clips together, which often breaks character consistency. It accepts up to <b>70 references</b> per request (<b>50 images, 10 videos, 10 audio files</b>, against 20 for Wan 3.0) to keep products, actors, sets and voices consistent across cuts. It also generates <b>synchronised dialogue, music and readable on-screen text</b> in dozens of languages. It is available in the Qwen app and QwenWork and through <b>fal, Runware, Flova, Higgsfield and Runway</b>. Higgsfield revealed it as the anonymous "Black Falcon" from its arena. API prices start at <b>$0.05/s at 480p</b> and <b>$0.20/s at 1080p</b>. The weights are closed.</p></div>
+<div class="bars"><div class="label">Longest single-generation clip, seconds</div>
+<div class="bar hi"><span>Alibaba HappyWan</span><span class="t"><i style="width:100%"></i></span><span class="v">45</span></div>
+<div class="bar"><span>Alibaba Wan 3.0</span><span class="t"><i style="width:66.7%"></i></span><span class="v">30</span></div>
+<div class="bar"><span>ByteDance Seedance 2.5</span><span class="t"><i style="width:66.7%"></i></span><span class="v">30</span></div>
+<div class="bar"><span>Kuaishou Kling 4.0</span><span class="t"><i style="width:66.7%"></i></span><span class="v">30</span></div>
+<div class="bar"><span>Google Veo 3.1</span><span class="t"><i style="width:17.8%"></i></span><span class="v">8</span></div></div>
+<p class="tnote">Fig. 6 · Single-run limits as reported by SCMP and 36Kr. Extension features (e.g. Kling follow-up shots) can go longer.</p>
+<div class="pn"><div class="p"><b>＋ The upside</b>Longer single takes and many references solve the two biggest production problems: continuity and consistency. Launching on several platforms at once with low per-second prices puts pressure on Seedance, which holds about 69% of China's AI-drama market.</div><div class="n"><b>− The downside</b>It has not yet appeared on Artificial Analysis or LMArena; the "beats Seedance" claims come from blind tests organised by the vendor. Closed weights, and physical realism in complex motion is still an industry-wide weak spot.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>A 45-second ad or explainer in one call now costs about $9 at 1080p.</li><li>Use the 10 audio slots to keep a brand voice consistent across scenes.</li><li>Use fal or Runware for quick A/B tests against Seedance and Kling.</li><li>Native lip-synced dialogue brings video avatars closer to voice-agent output.</li><li>Keep human review for anything with fast motion or many characters.</li></ol></div>
+</article>
+<div class="roundup"><div class="label">Also in video</div><ul>
+<li><b>Sand.ai MAGI-2</b> adds native audio to 30-second generations; reviewers flag continuity and sound layering as open questions.</li>
+<li><b>Google Pomelli</b> now turns a few shop photos or phone clips into free promo videos in 202 countries (English only).</li>
+<li><b>Huawei</b> says its Atlas 150 generated MiniMax video faster than real-time playback.</li></ul></div>
+</section>
+
+<section class="sec srcs"><h2><span>Sources</span><small>Grouped by section</small></h2>
+<div class="src">
+<h4>Top Story</h4>
+<div>https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html</div>
+<div>https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185</div>
+<div>https://www.wsj.com/tech/ai/anthropic-and-openai-lock-down-cryptographic-research-after-fresh-findings-9b53f95a</div>
+<div>https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707</div>
+<h4>1 · Claude &amp; OpenAI</h4>
+<div>https://code.claude.com/docs/en/changelog#2-1-339</div>
+<div>https://claude.com/changelog/claude-tag-read-only-github-access</div>
+<div>https://www.anthropic.com/research/social-science-rct</div>
+<div>https://www.notebookcheck.net/Claude-drops-Sonnet-4-6-today-What-happens-to-your-chats-and-tasks.1471613.0.html</div>
+<div>https://www.theguardian.com/technology/2026/dec/08/openai-claims-century-old-mathematics-question-breakthrough</div>
+<div>https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026</div>
+<div>https://github.com/openai/codex/releases</div>
+<div>https://developers.openai.com/api/docs/changelog</div>
+<div>https://macaubusiness.com/checkmarx-to-bring-anthropics-claude-mythos-to-fusion-static-application-security-testing/</div>
+<div>https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html</div>
+<h4>2 · AI Tools</h4>
+<div>https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</div>
+<div>https://cursor.com/changelog/multiplayer-slack</div>
+<div>https://huggingface.co/blog/harness-adapters-for-all</div>
+<div>https://appdevelopermagazine.com/llamafile-0.10.7-adds-agentfile/</div>
+<div>https://www.dashlane.com/blog/meet-ai-advisor</div>
+<div>https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/</div>
+<h4>3 · Models</h4>
+<div>https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004</div>
+<div>https://pasqualepillitteri.it/en/news/40476/ant-group-releases-ling-3-2-flash-weights</div>
+<div>https://www.technology.org/2026/12/07/openeurollm-prelude-9b-fully-open-model-training-data-apache-2-0/</div>
+<div>https://openeurollm.eu/blog/prelude-announcement</div>
+<div>https://pasqualepillitteri.it/en/news/40384/mini-frontier-lab-meta-ai-agents</div>
+<div>https://www.theregister.com/ai-and-ml/2026/12/07/fujitsus-new-llm-architecture-promises-10x-speedup-for-context-heavy-tasks/5315120</div>
+<div>https://ai.info/news/minimax-open-sources-mflashkv-ssd-cache</div>
+<h4>4 · Big News</h4>
+<div>https://interoperable-context.org/letter</div>
+<div>https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/</div>
+<div>https://www.ktvu.com/news/california-senator-introduces-two-landmark-ai-bills</div>
+<div>https://www.neoteo.com/en/californias-two-ai-proposals-put-oversight-powers-in-focus-as-openai-and-anthropic-debate-progress-metrics</div>
+<div>https://www.slotkin.senate.gov/2026/12/07/slotkin-rolls-out-ai-plan-for-critical-ai-oversight-an-ai-bill-of-rights-and-corporate-accountability/</div>
+<div>https://ai.info/news/slotkin-frontier-ai-pause-china-chip-sales</div>
+<div>https://viktor.com/blog/viktor-series-b</div>
+<div>https://sifted.eu/articles/viktor-ai-startup-funding-round</div>
+<div>https://www.euronews.com/2026/12/08/who-decides-when-ai-should-slow-down-openai-and-anthropic-agree-on-measuring-not-on-the-li</div>
+<div>https://finance.yahoo.com/technology/ai/articles/openai-cfo-sarah-friar-reportedly-040939670.html</div>
+<div>https://ai.info/news/uk-ai-hardware-contracts-fractile-olix-lumai</div>
+<div>https://ai.info/news/iti-proposes-federal-frontier-ai-safety-law</div>
+<div>https://ai.info/news/ireland-dpc-ai-agents-private-messages-training</div>
+<div>https://www.silverfort.com/the-ai-attack-lab-report/</div>
+<div>https://www.forbes.com.au/news/entrepreneurs/general-inference-blackbird-seed-round/</div>
+<h4>5 · GitHub &amp; X</h4>
+<div>https://github.com/trending?since=daily</div>
+<div>https://x.com/SenMcNerney/status/2129988848595935464</div>
+<div>https://x.com/AndrewCurran_/status/2130004806043599149</div>
+<div>https://x.com/HimalayaAILabs/status/2129890814491000860</div>
+<h4>6 · DevOps &amp; Kubernetes</h4>
+<div>https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179</div>
+<div>https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/</div>
+<div>https://www.nhncloud.com/kr/support/notice/10363</div>
+<div>https://github.com/kubernetes/kubernetes/releases</div>
+<div>https://www.kubernetes.dev/resources/release/</div>
+<div>https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/</div>
+<div>https://securitybrief.com.au/story/uipath-extends-agentic-ai-tools-to-self-hosted-deployments</div>
+<div>https://itbrief.asia/story/google-adds-ray-observability-tools-for-gke-workloads</div>
+<h4>7 · Voice AI</h4>
+<div>https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/</div>
+<div>https://www.orcarouter.ai/blog/cohere-transcribe-2-0-launch</div>
+<div>https://www.guidewire.com/pl/about/press-center/press-releases/20261207/guidewire-launches-concierge-ai-agents-handle-claims-intake-after-hours-and-during-volume-spikes</div>
+<div>https://beforesandafters.com/2026/12/08/reallusion-launches-voice-performer-evolving-audio2face-into-expressive-facial-performance/</div>
+<h4>8 · Video AI</h4>
+<div>https://www.scmp.com/tech/big-tech/article/3377248/alibabas-happywan-model-stretches-ai-video-clips-45-seconds-topping-rivals</div>
+<div>https://www.yicaiglobal.com/news/alibaba-challenges-bytedances-ai-video-dominance-with-happywans-longer-cheaper-clips</div>
+<div>https://eu.36kr.com/en/p/4103348203952009</div>
+<div>https://ai.info/news/fal-alibaba-happywan-video-model-launch</div>
+<div>https://startupfortune.com/alibabas-happywan-makes-45-second-ai-videos-in-one-pass-but-keeps-its-weights-closed/</div>
+</div>
+<p class="note">Window: Dec 7, 12:07 UTC to Dec 8, 12:07 UTC. The NYT and WSJ encryption reports and the NYT agents feature were read through other outlets' coverage, not the paywalled originals. The OpenAI Poincaré preprint is dated Dec 4; we include it because mainstream coverage and expert reaction arrived in the window. Benchmarks are vendor-reported unless stated. All text is paraphrased, and all figures are our own illustrations. Left out as outside the window: Apple's reported AI-agent App Store (Gurman, Dec 6), the WSJ OpenAI revenue scoop (Dec 4–5), Microsoft Sico-GUI (Dec 4), Gemini 4 Live (Dec 2) and Cognition's raise (Dec 3).</p>
+</section>
+</body></html>
