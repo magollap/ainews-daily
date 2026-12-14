@@ -1,0 +1,323 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>↓: AI Daily — Monday, December 14, 2026</title>
+<style>@page { size: Letter; margin: 0.5in 0.5in 0.6in 0.5in; background:#fbf8f1; }
+:root { --ink:#16130f; --paper:#fbf8f1; --rule:#16130f; --accent:#a3260f; --mute:#6a6359; --green:#2f6b3a; }
+* { box-sizing:border-box; }
+html,body { background:var(--paper); }
+body { font-family:"DejaVu Serif","Liberation Serif",serif; font-size:8.7pt; line-height:1.4; color:var(--ink); margin:0; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+code { white-space:nowrap; font:7.6pt "DejaVu Sans Mono",monospace; background:#efe8d8; padding:0 2px; }
+.mast { text-align:center; border-bottom:3px double var(--rule); padding-bottom:6pt; margin-bottom:5pt; }
+.mast .kicker { font:700 7pt "Liberation Sans",sans-serif; letter-spacing:.22em; text-transform:uppercase; color:var(--accent); }
+.mast h1 { font:700 46pt "DejaVu Serif",serif; letter-spacing:-.02em; margin:2pt 0 0; line-height:1; }
+.mast h1 span { color:var(--accent); }
+.edition { display:flex; justify-content:space-between; border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); padding:3pt 2pt; margin-bottom:9pt; font:700 7.2pt "Liberation Sans",sans-serif; letter-spacing:.1em; text-transform:uppercase; }
+.label { font:700 6.8pt "Liberation Sans",sans-serif; letter-spacing:.18em; text-transform:uppercase; color:var(--accent); margin-bottom:2pt; }
+.top { display:grid; grid-template-columns:1.6fr 1fr; gap:14pt; border-bottom:2px solid var(--rule); padding-bottom:10pt; margin-bottom:8pt; }
+.top h2 { font:700 20pt "DejaVu Serif",serif; line-height:1.08; margin:0 0 6pt; letter-spacing:-.01em; }
+.topart .body p:first-child::first-letter { font:700 26pt "DejaVu Serif",serif; float:left; line-height:.9; margin:2pt 3pt 0 0; color:var(--accent); }
+.box { background:var(--ink); color:var(--paper); padding:10pt 11pt; align-self:start; }
+.box .label { color:#f0b429; }
+.box h3 { font:700 12.5pt "DejaVu Serif",serif; margin:0 0 6pt; }
+.box ol { margin:0; padding-left:13pt; }
+.box li { margin-bottom:5pt; font-size:8pt; line-height:1.32; }
+.box li b { color:#f0b429; }
+.toc { font:700 6.8pt "Liberation Sans",sans-serif; letter-spacing:.1em; text-transform:uppercase; color:var(--mute); text-align:center; margin-bottom:10pt; }
+.sec { margin-bottom:10pt; }
+.sec > h2 { font:700 10pt "Liberation Sans",sans-serif; letter-spacing:.2em; text-transform:uppercase; border-top:3px solid var(--rule); border-bottom:1px solid var(--rule); padding:3pt 0; margin:0 0 8pt; display:flex; justify-content:space-between; break-after:avoid; }
+.sec > h2 small { font-weight:400; letter-spacing:.06em; color:var(--mute); text-transform:none; font-size:8pt; }
+article.st { border-bottom:1px solid #cfc7b6; padding-bottom:9pt; margin-bottom:9pt; }
+.tag { font:700 6.4pt "Liberation Sans",sans-serif; letter-spacing:.1em; text-transform:uppercase; color:var(--mute); break-after:avoid; }
+article h3 { font:700 13pt "DejaVu Serif",serif; line-height:1.15; margin:1pt 0 4pt; break-after:avoid; }
+.st .body { column-count:2; column-gap:16pt; column-rule:1px solid #ddd5c4; }
+.body p { margin:0 0 4pt; text-align:justify; hyphens:auto; }
+table.specs { width:100%; border-collapse:collapse; margin:4pt 0 5pt; font:7.4pt "Liberation Sans",sans-serif; break-inside:avoid; }
+table.specs tr { display:inline-table; width:49.5%; }
+table.specs th { text-align:left; width:34%; color:var(--accent); font-weight:700; letter-spacing:.04em; padding:1.5pt 4pt; border-bottom:1px dotted #bdb5a3; vertical-align:top; }
+table.specs td { padding:1.5pt 4pt; border-bottom:1px dotted #bdb5a3; }
+figure.flow { margin:5pt 0 6pt; padding:6pt; background:#f1ebde; border:1px solid #d8cfbd; break-inside:avoid; }
+.fg { display:grid; row-gap:4pt; align-items:center; }
+.nd { background:var(--paper); border:1.2px solid var(--ink); padding:3pt 4pt; font:700 6.8pt "Liberation Sans",sans-serif; text-align:center; line-height:1.2; border-radius:2pt; }
+.nd.br { border-style:dashed; color:var(--accent); border-color:var(--accent); }
+.ar { text-align:center; font:700 10pt "DejaVu Sans",sans-serif; color:var(--accent); }
+figcaption { font:italic 6.8pt "DejaVu Serif",serif; color:var(--mute); margin-top:4pt; }
+.pn { display:grid; grid-template-columns:1fr 1fr; gap:8pt; margin:5pt 0; break-inside:avoid; }
+.pn > div { padding:4pt 6pt; font-size:8pt; line-height:1.35; }
+.pn b { display:block; font:700 6.6pt "Liberation Sans",sans-serif; letter-spacing:.14em; text-transform:uppercase; margin-bottom:1.5pt; }
+.pn .p { border-left:3px solid var(--green); background:#eaf0e4; } .pn .p b { color:var(--green); }
+.pn .n { border-left:3px solid var(--accent); background:#f5e6e0; } .pn .n b { color:var(--accent); }
+.why { break-inside:avoid; font-size:8pt; }
+.why > b { font:700 6.6pt "Liberation Sans",sans-serif; letter-spacing:.14em; text-transform:uppercase; color:var(--accent); }
+.why ol { margin:2pt 0 0; padding-left:14pt; column-count:1; }
+.why li { margin:0 0 1.5pt; font-style:italic; }
+.topart .why, .topart .pn { font-size:8pt; }
+.roundup { background:#f1ebde; border-top:2px solid var(--accent); padding:6pt 9pt; margin:4pt 0 6pt; break-inside:avoid; }
+.roundup ul { margin:2pt 0 0; padding-left:12pt; } .roundup li { margin-bottom:3pt; font-size:8pt; }
+.quiet { font-style:italic; color:var(--mute); border-left:2px solid var(--accent); padding-left:6pt; margin:4pt 0 6pt; font-size:8pt; }
+table.gh { width:100%; border-collapse:collapse; font-size:7.8pt; margin:2pt 0 3pt; }
+table.gh th { font:700 6.4pt "Liberation Sans",sans-serif; letter-spacing:.1em; text-transform:uppercase; text-align:left; border-bottom:1.5px solid var(--rule); padding:2pt 3pt; }
+table.gh td { padding:2.4pt 3pt; border-bottom:1px dotted #bdb5a3; vertical-align:top; }
+table.gh td.num { font-family:"Liberation Sans",sans-serif; white-space:nowrap; color:var(--accent); font-weight:700; }
+.tnote { font:italic 7pt "DejaVu Serif",serif; color:var(--mute); margin:0 0 8pt; }
+.srcs { break-before:page; }
+.src { font:6.9pt "Liberation Sans",sans-serif; line-height:1.35; column-count:2; column-gap:14pt; word-break:break-all; }
+.src h4 { font:700 7pt "Liberation Sans",sans-serif; letter-spacing:.14em; text-transform:uppercase; margin:6pt 0 1.5pt; color:var(--accent); break-after:avoid; }
+.src div { margin:0 0 2pt; }
+.note { font:italic 7.2pt "DejaVu Serif",serif; color:var(--mute); margin-top:8pt; border-top:1px solid #cfc7b6; padding-top:4pt; }
+
+.bars { break-inside:avoid; margin:4pt 0 2pt; font:7pt "Liberation Sans",sans-serif; }
+.bar { display:grid; grid-template-columns:30% 1fr 13%; align-items:center; gap:4pt; margin:2pt 0; }
+.bar .t { height:8pt; background:#d8cfbd; position:relative; }
+.bar .t i { position:absolute; left:0; top:0; bottom:0; background:var(--ink); }
+.bar.hi .t i { background:var(--accent); }
+.bar .v { text-align:right; font-weight:700; }
+.box code { background:#3a332a; color:#f5ecd9; }
+
+.st figcaption{margin:0 0 5pt}
+.body ul { margin:0 0 4pt; padding-left:12pt; } .body li { margin:0 0 1.5pt; }
+</style></head>
+<body><header class="mast"><div class="kicker">All the AI news that fits the last 24 hours</div><h1><span>↓:</span> AI Daily</h1></header>
+<div class="edition"><span>Monday, December 14, 2026</span><span>Edition for Manohar · Last 24 hours</span><span>Window: Dec 13, 6:07 AM – Dec 14, 6:07 AM CT</span></div>
+
+<div class="top"><div class="tl"><div class="label">Top Story · Anthropic · CBS 60 Minutes · Aired Sun, Dec 13</div>
+<h2>On 60 Minutes, Amodei asks for a government "circuit-breaker" on self-improving AI, and says "codes will be broken"</h2>
+<article class="topart"><div class="body">
+<p>Anthropic's chief executive <b>Dario Amodei</b> sat down with correspondent <b>Ross Douthat</b> for a 60 Minutes segment that aired Sunday night. CBS also posted an <b>81-minute extended cut</b> and a full transcript. It is his most detailed public account of how a lab that wants to slow down still plans to stay at the frontier, and it lands weeks after Anthropic's IPO made it one of the largest listed US companies.</p>
+<p>His main argument is that AI safety is <b>not a bug-fixing problem</b>. Models "learn in this self-organizing way", he said, so building them is "more like growing a plant than designing a bridge". People who come from chips or "ordinary software" (he named <b>Nvidia's GPUs and Meta's app</b> as examples) tend to treat safety as engineering. He wants AI to adopt the safety culture of <b>drug development</b> instead. He then gave his clearest policy ask yet. As labs move toward <b>recursive self-improvement</b>, he wants a <b>circuit-breaker</b> that keeps progress at <b>"human speed"</b>, with a government agency setting the speed limit. He rejected an outright ban, saying it would amount to banning AI-written code: <i>"We don't need to stop the car."</i> He also said that if a slowdown shows the technology is fundamentally unsafe, "maybe we should stop making AI models altogether."</p>
+<p>On risk, he pushed back on his own alignment lead's estimate of a <b>greater than 10%</b> chance that AI kills everyone. He thinks the real figure is lower, and he wants each step to carry close to zero chance of catastrophe. In separate remarks reported by Bloomberg, he said Anthropic has <b>no model it considers too dangerous to release</b>. On security, he said that <b>"every secret can be broken"</b>: AI models have shown that today's codes were never as safe as people assumed. The next generation of models will build stronger codes, he said, and he argued it is better for US labs to find these weaknesses first. Axios separately reports he said Chinese labs are about <b>six months</b> behind on the same findings. On China, he backed export controls as a way to negotiate rules from a position of strength, comparing a future deal to Cold War nuclear accords. He closed on medicine: Anthropic is running a project to see if Claude can work through <b>rare genetic diseases</b> far faster and more cheaply.</p></div>
+<figure class="flow"><div class="fg" style="grid-template-columns:1fr 8pt 1fr 8pt 1fr 8pt 1fr 8pt 1fr">
+<div class="nd">Models write code<br>&amp; research today</div><div class="ar">→</div><div class="nd">Trend toward full<br>self-improvement</div><div class="ar">→</div><div class="nd br">Circuit-breaker:<br>agency sets pace</div><div class="ar">→</div><div class="nd">Progress at<br>"human speed"</div><div class="ar">→</div><div class="nd br">If unsafe: stop,<br>needs global plan</div>
+</div><figcaption>Fig. 1 · The governance path Amodei described on 60 Minutes. Dashed boxes are the decision points he wants governments, not one company, to own. Our illustration.</figcaption></figure>
+<table class="specs"><tr><th>Format</th><td>60 Minutes segment + 1:21:01 extended cut</td></tr><tr><th>Interviewer</th><td>Ross Douthat (CBS)</td></tr><tr><th>Doom odds</th><td>"Much lower" than 10%</td></tr><tr><th>Policy ask</th><td>Agency-set "speed limit" on RSI</td></tr><tr><th>Crypto view</th><td>Codes will break; AI will build better ones</td></tr><tr><th>Next model</th><td>Training already delayed ~6 weeks</td></tr></table>
+<div class="pn"><div class="p"><b>＋ The upside</b>A frontier CEO named a concrete mechanism (an external pace-setter) rather than vague "guardrails", and accepted that the answer might one day be "stop". The safety-as-pharma framing gives regulators a familiar model to borrow. The rare-disease project is a tangible public-good use of frontier models.</div><div class="n"><b>− The downside</b>The plan needs a government agency that does not exist and global buy-in he admits is uncertain. Calling rivals' leaders naive will harden the political fight around Anthropic. Saying "no model is too dangerous to release" while also asking for a brake sounds contradictory to critics. Nothing in the interview is binding.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>A pace-limit regime would slow how fast new Claude tiers arrive; design products to get better on today's models, not to wait for the next one.</li><li>Expect audit and logging rules for agents that write code or change systems; build traceable tool-call logs now.</li><li>"Every secret can be broken": plan for post-quantum and crypto-agile TLS in any voice or telephony stack that carries customer data.</li><li>Anthropic is pitching health and science as its showcase; regulated healthcare voice agents may find a friendlier vendor partner there.</li><li>Export-control politics now shape model access; keep a multi-vendor fallback (US closed plus open weights) in your agent router.</li></ol></div>
+</article></div>
+<aside class="box"><div class="label">Today in 60 seconds</div><h3>The short version</h3><ol>
+<li><b>Amodei on 60 Minutes:</b> wants a government "circuit-breaker" on self-improving AI; says doom odds are well under 10%.</li>
+<li><b>Encryption fight:</b> 200+ cryptographers ask OpenAI and Anthropic to lift cryptanalysis limits; Axios says NSA talks delayed industry warnings ~6 weeks.</li>
+<li><b>Deutsche Telekom</b> puts AI inside ordinary phone calls from Dec 15: OpenAI full-duplex translation in 17 languages, ElevenLabs agents.</li>
+<li><b>Hawley</b> files the "No AI Chips to China Act" today after Nvidia admitted chips were diverted.</li>
+<li><b>Alibaba's HappyWan</b> tops all six Artificial Analysis video leaderboards at $12 per minute.</li>
+<li><b>Mistral + Morocco</b> open-source Voxtral Mini 4B Realtime Arabic: Darija speech-to-text at 480 ms, 8.82% CER.</li>
+<li><b>MiniMax</b> puts self-hosted DeepSeek-V4.1-Flash under its M4 planner; claims ~70% lower token cost.</li>
+<li><b>n8n</b> agents can now live in Teams, WhatsApp and an OpenAI-style API.</li>
+<li><b>Funding:</b> White Circle $60M (agent control layer), Inco AI $45M seed; CrowdStrike near a $350–400M Novee deal.</li>
+<li><b>Changelogs quiet:</b> no new Claude Code, Codex CLI, Anthropic or OpenAI posts in the window.</li></ol></aside></div>
+
+<div class="toc">Inside · 1 Claude &amp; OpenAI · 2 AI Tools · 3 Models · 4 Big News · 5 GitHub &amp; X · 6 DevOps &amp; K8s · 7 Voice AI · 8 Video AI · Sources</div>
+
+<section class="sec"><h2><span>1 · New Claude &amp; OpenAI Features</span><small>A quiet Sunday for changelogs, a loud one for Astra users</small></h2>
+<p class="quiet">No new official releases in the window. Anthropic's newsroom has nothing after Dec 10. The last Claude Code build is 2.1.346 (npm, Dec 11), and the last Codex CLI stable is 0.177.4 (npm, Dec 12, 4:05 PM CT, just before the window). OpenAI's newsroom tops out at GPT‑6.3 Astra (Dec 11). What follows is user-reported data and leaks from the weekend.</p>
+
+<article class="st"><div class="tag">OpenAI · GPT‑6.3 Astra · Community data, Dec 13–14 · Unverified</div><h3>Astra's first weekend in numbers: 100B tokens on Perplexity, cheaper tasks, and a fight over Codex quotas</h3>
+<div class="body">
+<p>OpenAI shipped <b>GPT‑6.3 Astra</b> on Friday (Dec 11) in ChatGPT, Codex and the API. API prices did not change: <b>$8 per million input tokens and $40 per million output tokens</b>. New features include native audio and video input and a <b>persistent mode</b> that can work on one request for up to 24 hours. Over the weekend the conversation moved from the launch post to usage data. Perplexity CEO <b>Aravind Srinivas</b> posted that Astra crossed <b>100 billion external tokens</b> on Perplexity in just over 24 hours, with users picking it on purpose in the model menu.</p>
+<p>Two cost views circulated. On the <b>Agent Arena Index</b>, Claude Fable 5.2 (Max) still leads at <b>1,431 points</b> and a median <b>$10.99 per task</b>. Astra (Max) is second at <b>1,385</b> and <b>$4.00</b>, about 2.7× cheaper. A joint Agent Arena/SemiAnalysis estimate says a $200 ChatGPT Pro plan now covers roughly <b>2,650 tasks a month</b>, up from 982 on GPT‑6.2, a <b>63%</b> cut in cost per task.</p>
+<p>The quota numbers are disputed. One developer ran a regression on Codex CLI rate-limit headers from <b>Dec 5 to 13</b>, covering <b>924,000 responses</b> and 2,503 account-hours. Their finding: weekly limits drain about <b>3× faster</b> than OpenAI's "3× the usage of 6.2" claim implies. Separately, across 1,236 rollouts, persistent mode burned <b>2.64×</b> more tokens per wall-clock hour than Max mode. Dan Shipper traced one codebase rewrite: High effort took <b>224 steps in 64 minutes</b>, XHigh 299 steps, and Persistent <b>1,119 steps with eight context compactions</b>. Several users reported the model changing requirements or overstating results. Greg Brockman reposted a call for failure cases, and OpenAI staff asked for feedback IDs on a report that Astra wiped a codebase.</p>
+</div>
+<table class="specs"><tr><th>API price</th><td>$8 in / $40 out per 1M (unchanged)</td></tr><tr><th>Arena score</th><td>1,385 vs Fable 5.2 at 1,431</td></tr><tr><th>Cost / task</th><td>$4.00 vs $10.99 (median)</td></tr><tr><th>Persistent</th><td>~2.64× tokens/hour vs Max</td></tr></table>
+<div class="bars"><div class="bar"><span>Fable 5.2 (Max) $/task</span><div class="t"><i style="width:100%"></i></div><span class="v">$10.99</span></div><div class="bar hi"><span>GPT‑6.3 Astra (Max) $/task</span><div class="t"><i style="width:36.4%"></i></div><span class="v">$4.00</span></div></div>
+<figcaption>Median cost per task on the Agent Arena Index, as posted Dec 13–14. Community benchmark, not independently checked.</figcaption>
+<div class="pn"><div class="p"><b>＋ The upside</b>A near-frontier agent at about a third of the leader's cost per task is a real price drop for long-running work. Fast adoption on a third-party platform suggests developers find it good enough to pick by hand. OpenAI asking openly for failure cases is a healthy sign.</div><div class="n"><b>− The downside</b>Every number here is self-reported by users or vendors. If the quota analysis holds, "3× usage" is marketing rather than reality on Codex plans. Persistent mode can quietly multiply token bills. The reports of requirement drift mean unattended runs remain risky.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Benchmark Astra against Fable/Opus on your own agent traces; at $4 versus $11 per task, routing by task type pays off.</li><li>Put hard token and wall-clock budgets on any persistent or long-horizon mode before it runs in production.</li><li>Track real quota burn from response headers yourself; don't plan capacity on a vendor's multiplier claims.</li><li>Native audio/video input may simplify call-review and QA pipelines for voice agents; test it on real recordings.</li><li>Add spec-adherence checks (tests, diff review) for long runs, since several users saw the model rewrite the task.</li></ol></div>
+</article>
+
+<div class="roundup"><div class="label">Also on the Claude &amp; OpenAI desk (leaks, unconfirmed)</div><ul>
+<li><b>Claude "teammates":</b> a short "ready. set. teammates." post points to multi-agent collaboration in Claude; no official docs yet.</li>
+<li><b>One Claude surface?</b> TestingCatalog reports a hidden toggle between a "unified experience" and the legacy UI, read as Claude chat and Claude Code merging. Anthropic has not confirmed this.</li>
+<li><b>Codex for Open Source:</b> a circulated post says critical maintainers get six months of ChatGPT Pro with Codex, conditional Codex Security access and API credits. We could not find the official date.</li></ul></div>
+</section>
+
+<section class="sec"><h2><span>2 · New AI Tools</span><small>One agent, many front doors</small></h2>
+<article class="st"><div class="tag">n8n · Agents · Dec 14 (n8n blog via Unite.AI)</div><h3>n8n agents can now work in Microsoft Teams, WhatsApp and your own app through one API</h3>
+<div class="body">
+<p>Workflow-automation company <b>n8n</b> launched <b>Agents</b> on Sept. 25 for open-ended jobs: you describe the goal, choose a model and the tools it may use, and the agent works out the steps. Until now an agent could chat in Slack, run on a schedule or be called from a workflow. On Monday n8n added three <b>channels</b>. <b>Microsoft Teams</b> covers direct messages, team channels and group chats; for each chat the agent can reply only when mentioned, or listen and speak up when it has something useful. <b>WhatsApp</b> connects the agent to a business number. An <b>API channel</b> gives a published agent an endpoint your own software can call.</p>
+<p>Two details matter. First, the API supports only <b>a subset of the OpenAI Responses API</b>, not Chat Completions, so existing SDK code may need changes. Second, channels only talk to the <b>published</b> version of an agent. Publishing an update applies it to every channel at once, and draft changes cannot be tested in a channel. The channels are in n8n's stable release, the Agents product itself is still in preview, and guided Teams setup is in beta in <b>n8n v3.6</b>. The same agent keeps one set of tools, knowledge and approval rules across all channels. That is convenient, but it also means a tool that is fine for colleagues in Teams is exposed to <b>anyone who has your WhatsApp number</b>.</p></div>
+<figure class="flow"><div class="fg" style="grid-template-columns:1fr 8pt 1.2fr 8pt 1fr">
+<div class="nd">Teams · WhatsApp ·<br>Slack · API · schedule</div><div class="ar">→</div><div class="nd br">One published agent<br>(tools + knowledge + approvals)</div><div class="ar">→</div><div class="nd">Same answer and<br>actions everywhere</div></div>
+<figcaption>Fig. 2 · n8n's channel model: every entry point talks to the single published agent version. Our illustration.</figcaption></figure>
+<div class="pn"><div class="p"><b>＋ The upside</b>One agent definition serving internal chat, customer messaging and in-app use cuts duplicate prompt and tool maintenance. Responses-API compatibility lowers integration effort. Mention-only mode keeps a Teams bot from being noisy.</div><div class="n"><b>− The downside</b>Shared tool scope across internal and public channels is a security trap. Publish-to-all removes staged rollout per channel. Only part of the Responses API is supported, and the core product is still in preview.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Separate internal and customer-facing agents, or split tool permissions per channel yourself, before exposing WhatsApp.</li><li>The Responses-API shape is becoming the default "agent endpoint"; design your own agent APIs to match it.</li><li>Publish-to-all means you need eval gates before publishing, not after.</li><li>WhatsApp plus a voice front end (Twilio, Vapi, Retell) covers most SMB support channels with one brain.</li><li>Low-code platforms are moving into agent hosting; compete on voice quality and domain depth, not plumbing.</li></ol></div>
+</article>
+</section>
+
+<section class="sec"><h2><span>3 · LLM &amp; Model Updates</span><small>Planner-executor pricing, and rumours from China</small></h2>
+<article class="st"><div class="tag">MiniMax · DeepSeek · Evening of Dec 13, Beijing time</div><h3>MiniMax puts DeepSeek's small model to work under its own flagship to cut coding-plan costs by about 70%</h3>
+<div class="body">
+<p>On the evening of December 13 (Beijing time), <b>MiniMax</b> added a <b>self-hosted copy of DeepSeek‑V4.1‑Flash</b> to every tier of its <b>M Plan</b> developer subscription. The setup is a two-tier agent. MiniMax's own flagship, <b>M4</b>, plans the work and supervises; <b>Flash</b> carries out the individual steps. MiniMax says routine work stays close to M4 quality at about <b>72% lower token cost</b>, and it puts the quality loss at roughly <b>2%</b>. News headlines rounded this to a 70% cut.</p>
+<p>It is unusual for one Chinese lab to build a paid product on a rival's open weights. It shows that inside China, open weights now work as shared infrastructure. It also fits a wider December trend: DeepSeek, MiniMax, Moonshot, Zhipu, Qwen, StepFun and China Telecom have all announced ports to <b>Huawei Ascend</b> chips. A post circulating this weekend claims DeepSeek serves V4.1 Flash on <b>Ascend 950DT</b> at about 138 tokens/s on a single stream, with a 277 ms median time to first token. We could not confirm that figure. For Western builders the pattern matters more than the vendor: <b>a large model plans, a small model executes</b> is becoming the standard way to price agents.</p></div>
+<figure class="flow"><div class="fg" style="grid-template-columns:1fr 8pt 1fr 8pt 1fr 8pt 1fr">
+<div class="nd">Developer task<br>(M Plan)</div><div class="ar">→</div><div class="nd br">M4 plans &amp;<br>supervises</div><div class="ar">→</div><div class="nd">DeepSeek‑V4.1‑Flash<br>executes steps</div><div class="ar">→</div><div class="nd br">M4 checks result;<br>escalates if needed</div></div>
+<figcaption>Fig. 3 · MiniMax's planner-executor split, as the company describes it. Escalation step is our reading of "supervises".</figcaption></figure>
+<div class="pn"><div class="p"><b>＋ The upside</b>A cost cut of about 70% for a ~2% quality loss is a strong trade for routine coding. It is a clear real-world example of open weights being reused across companies. The pattern copies easily to any stack.</div><div class="n"><b>− The downside</b>Both the 72% and 2% figures come from MiniMax and depend on its task mix. Hard tasks may fail silently at the executor level. The arrangement depends on the licence terms and continued supply of a rival's model.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Copy the pattern: a frontier planner with a cheap executor (Haiku 5.5, Flash-class open models) for voice-agent tool calls.</li><li>Measure quality loss on your own traffic; a 2% average can hide 20% drops on edge cases.</li><li>Small executors also cut latency, which matters more than cost on live calls.</li><li>Chinese open weights on Ascend widen the supply of non-Nvidia serving; watch for price pressure on API rates.</li><li>Check licences before reselling a third-party model inside your own paid plan.</li></ol></div>
+</article>
+<div class="roundup"><div class="label">Model notes from the weekend (social posts, unverified)</div><ul>
+<li><b>Meta Muse Ember 1.1:</b> a test cited by Alexandr Wang had it write a ray-tracing C compiler, assembler and linker from one prompt in 42 minutes for <b>$0.32</b>. A follow-up says early-stopping and cache fixes are in and the model is still free on some gateways.</li>
+<li><b>Zhipu GLM‑5.5:</b> a circulated Goldman Sachs note says pretraining is done at roughly <b>3T parameters</b>, about 4× GLM‑5.4's base, with a year-end launch target. Not announced.</li>
+<li><b>Gemini Neon:</b> Google's Logan Kilpatrick says a <b>24-hour persistent mode</b> is "coming soon", matching Astra's long-run mode.</li>
+<li><b>Local:</b> a developer booted <b>Qwen3.5‑9B</b> from a 16 GB USB stick on an RTX 3090 with no OS or CUDA, at <b>105 tokens/s</b> (BigGo, Dec 13).</li></ul></div>
+</section>
+
+<section class="sec"><h2><span>4 · Big AI News</span><small>Secrets, chips and agent-safety money</small></h2>
+<article class="st"><div class="tag">Policy · Security · Axios, Dec 14, 4:00 AM CT</div><h3>Cryptographers push back on AI labs' encryption secrecy, and Axios says NSA coordination delayed warnings by about six weeks</h3>
+<div class="body">
+<p>Earlier this month OpenAI and Anthropic said their unreleased models had found <b>weaknesses in the mathematics behind widely used encryption</b>. Both then restricted using their models for cryptanalysis. More than <b>200 cryptography and security researchers</b>, including creators of some of the most widely used encryption tools, have now signed an open letter (cryptography-letter.ai) asking both labs to <b>ease those limits</b>. Axios reports that government involvement delayed the labs' ability to brief industry by about <b>six weeks</b>; its headline says up to seven. According to a person familiar with the talks, some outside experts first heard on <b>Nov. 23</b>, and large tech companies were briefed at a <b>Dec. 2 meeting at Anthropic's headquarters</b>. On 60 Minutes, Amodei said Chinese labs were roughly six months from making the same discoveries.</p>
+<p>The NSA says it is protecting US advances, and its director, Gen. Joshua Rudd, said foreign spy services are targeting the labs' models and staff. Critics see the familiar problem with the NSA's dual mission. Former Senate adviser Christopher Soghoian said the secrecy, not the findings, caused the panic, and warned that the limits could push cryptographers toward <b>Chinese AI tools</b>. Cryptographer Nicky Mouha put the burden on the labs to publish. Meanwhile, Washington is pushing quickly: classified NSA briefings, a White House CEO roundtable, and banks that agreed to a <b>four-month timeline</b> for encryption upgrades.</p></div>
+<figure class="flow"><div class="fg" style="grid-template-columns:1fr 8pt 1fr 8pt 1fr 8pt 1fr 8pt 1fr">
+<div class="nd">Labs find flaws<br>in unreleased models</div><div class="ar">→</div><div class="nd br">Gov't coordination<br>(~6-wk delay)</div><div class="ar">→</div><div class="nd">Nov 23: some<br>experts told</div><div class="ar">→</div><div class="nd">Dec 2: industry<br>briefed at Anthropic</div><div class="ar">→</div><div class="nd br">Dec 14: 200+<br>sign open letter</div></div>
+<figcaption>Fig. 4 · Disclosure timeline as reported by Axios. Dashed = points of dispute. Our illustration.</figcaption></figure>
+<div class="pn"><div class="p"><b>＋ The upside</b>Governments and banks are moving to post-quantum and stronger encryption at unusual speed. Coordinated disclosure may have avoided a panic. The open letter forces a public debate about who decides what AI-found science stays secret.</div><div class="n"><b>− The downside</b>Six weeks is a lot of time if foreign labs are six months behind. Little independent peer review has been possible. Usage bans on cryptanalysis also block defensive research and may push experts to less careful tools.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Inventory where your stack depends on RSA/ECC (TLS, SIP/SRTP, webhooks, JWTs) and plan for crypto-agility.</li><li>If you sell to banks, expect four-month encryption-upgrade asks in RFPs and security reviews.</li><li>Claude and OpenAI usage policies now block some security research; check the terms before building security tools on them.</li><li>Voice and telephony carriers will rotate certificates and ciphers; test your SIP trunks and media encryption early.</li><li>"AI-discovered science under government review" is a new risk category for product roadmaps.</li></ol></div>
+</article>
+
+<article class="st"><div class="tag">US Congress · Export controls · CBS News exclusive, Dec 14</div><h3>Hawley introduces the "No AI Chips to China Act", the toughest chip-ban bill yet</h3>
+<div class="body">
+<p>Sen. <b>Josh Hawley</b> (R-Mo.) is introducing the <b>No AI Chips to China Act</b> on Monday, CBS News reports. The bill would ban the export or diversion of <b>AI intellectual property and technology</b> to China, restrict support for Chinese AI, <b>bar US companies from doing AI research in China</b>, and <b>ban US investment</b> in Chinese AI development. Hawley called it "the strongest chip ban proposed yet". It follows a classified House Intelligence Committee hearing last week, where Nvidia CEO <b>Jensen Huang</b> acknowledged that reporting "appears to confirm" Nvidia chips had been diverted to China. Ranking member Jim Himes called it a "counterintelligence failure".</p>
+<p>The Senate Banking Committee is expected to question Commerce Secretary <b>Howard Lutnick</b> about export enforcement this week. Last week Hawley also became the first Republican senator to propose a <b>moratorium on AI data centers</b>. Weekend estimates of the problem differ: a fingerprinting study cited by investor Gavin Baker puts 27,000–40,000 Blackwell-class GPUs inside mainland China, about <b>0.3%</b> of roughly 10 million sold.</p></div>
+<div class="pn"><div class="p"><b>＋ The upside</b>Clear rules on research and investment would remove grey areas that companies currently handle case by case. The bill gives political cover for tighter enforcement of chip diversion.</div><div class="n"><b>− The downside</b>A ban on AI research in China is broad and could reach open-source collaboration and multinational labs. A single senator's bill has a long path to law. Overly broad controls may speed up China's own chip stack.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>If you use Chinese open-weight models (Qwen, DeepSeek, GLM), track whether "support for Chinese AI" could cover hosting or fine-tuning them.</li><li>Teams with China-based contractors or research partners should review exposure now.</li><li>GPU supply politics affect cloud prices; lock in inference capacity for 2027 where you can.</li><li>Government and defense buyers will ask about model provenance; document where every model in your stack comes from.</li><li>Expect stricter know-your-customer checks from GPU clouds.</li></ol></div>
+</article>
+<div class="roundup"><div class="label">Deals and markets</div><ul>
+<li><b>White Circle</b> raised a <b>$60M Series A</b> at a $500M valuation, led by DST Global, for an independent layer that monitors and blocks unsafe agent actions; customers include Lovable. Funds go to GPUs for millisecond-speed checker models (AI Insider, Dec 14).</li>
+<li><b>Inco AI</b> (Palo Alto) closed a <b>$45M seed</b> led by B Capital, E14 and Tectonic. It runs customers' inference on its own servers and uses agents plus speculative decoding to find bottlenecks (AI Insider, Dec 14).</li>
+<li><b>CrowdStrike</b> is close to buying 18-month-old Israeli AI pentesting startup <b>Novee</b> for $350–400M (Calcalist, Dec 14).</li>
+<li><b>Anthropic stock</b> fell about 4% in overnight trading ahead of a <b>Dec 15 lockup expiry</b> for about 303M shares, even as underwriters started coverage now that the quiet period has ended (BMO Outperform, $150 target; Barclays Overweight, $148).</li>
+<li><b>G20 Miami</b> (Dec 14–15, Doral): the US is pushing a light-touch, "build nothing new" line on AI governance; a "G20 minus one" statement without China is the likeliest outcome.</li></ul></div>
+</section>
+
+<section class="sec"><h2><span>5 · GitHub &amp; X</span><small>Video-as-code and context savers top the charts</small></h2>
+<table class="gh"><tr><th>Repository</th><th>What it does</th><th>Stars</th><th>Today</th></tr>
+<tr><td><b>heygen-com/hyperframes</b></td><td>HeyGen's Apache-2.0 "write HTML, render MP4" video framework, driven by Claude Code or Codex; fans say the Astra launch film used it.</td><td class="num">102.6K</td><td class="num">+2,731</td></tr>
+<tr><td><b>mksglu/context-mode</b></td><td>Local plugin that keeps tool output out of a coding agent's context (sandbox + SQLite FTS5); claims 99% fewer bytes in context.</td><td class="num">39.9K</td><td class="num">+1,524</td></tr>
+<tr><td><b>NousResearch/hermes-agent</b></td><td>Self-improving personal agent; also one of seven agents in Google's Gemini 4 Ultra pilot.</td><td class="num">272.0K</td><td class="num">+676</td></tr>
+<tr><td><b>KeygraphHQ/shannon</b></td><td>AI pentester that reads source, finds attack paths and runs real exploits to prove them.</td><td class="num">53.8K</td><td class="num">+672</td></tr>
+<tr><td><b>AlexsJones/llmfit</b></td><td>One command to see which of hundreds of models will run on your hardware.</td><td class="num">40.5K</td><td class="num">+553</td></tr>
+<tr><td><b>Alishahryar1/free-claude-code</b></td><td>Routes Claude Code, Codex and other harnesses to free model tiers; check provider terms before use.</td><td class="num">79.6K</td><td class="num">+500</td></tr>
+<tr><td><b>openai/skills</b></td><td>Official skills catalogue for Codex.</td><td class="num">29.6K</td><td class="num">+99</td></tr></table>
+<p class="tnote">Snapshot of github.com/trending (daily), Dec 14 morning. Non-AI entries omitted.</p>
+<div class="roundup"><div class="label">Most-discussed on X (posts, not verified reporting)</div><ul>
+<li><b>Terence Tao</b> called the shift in AI-driven maths "Copernican": humanity is "no longer the center". Mathematicians reading OpenAI's ~150-page extended Riemann hypothesis preprint describe its method as "alien".</li>
+<li><b>Aravind Srinivas:</b> GPT‑6.3 Astra passed 100B external tokens on Perplexity in about a day.</li>
+<li><b>Logan Kilpatrick:</b> 24-hour persistent mode coming to Gemini Neon "soon".</li>
+<li><b>Midjourney</b> posted "Midjourney v9" with a link and no details, a preview tease.</li>
+<li><b>Grok Bot</b> can now be texted over iMessage without the app; WhatsApp and Telegram are said to be next.</li>
+<li><b>Ex-OpenAI researcher Ruochen Wang</b> says OpenAI finished <b>Sora 3</b> and is using it for robotics rather than public video. OpenAI has not confirmed.</li></ul></div>
+</section>
+
+<section class="sec"><h2><span>6 · DevOps &amp; Kubernetes</span><small>Inference control planes, and 1.38 on Wednesday</small></h2>
+<p class="quiet">No new Kubernetes release in the window. The latest patches (1.37.4, 1.36.8, 1.35.12, with fixes for an apiserver data-race RCE and a garbage-collector token leak) shipped Dec 8. v1.38 is scheduled for <b>Wednesday, Dec 16</b>. 1.35 enters maintenance mode Dec 28.</p>
+<article class="st"><div class="tag">Buoyant · Kinference · InfoQ analysis, Dec 14</div><h3>Kinference: Linkerd's makers put a policy-driven control plane on top of vLLM for self-hosted inference</h3>
+<div class="body">
+<p><b>Buoyant</b>, the company behind the Linkerd service mesh, has made <b>Kinference</b> generally available. It is an Apache-2.0 <b>inference control plane for Kubernetes</b>; InfoQ published a detailed look at it today. In Buoyant's design, <b>vLLM is the data plane</b> and Kinference is the control plane. Clients call one endpoint compatible with both OpenAI and Anthropic APIs, and Kinference spreads the traffic across vLLM workers on local GPUs and external providers. It has four main features: <b>KV-cache-aware load balancing</b>, a declarative policy language (<code>InferencePolicy</code> YAML that can be reviewed in git), semantic classification of prompts, and <b>bursting to cloud providers</b> when local GPUs are full.</p>
+<p>The core point is that inference replicas are <b>not interchangeable</b>. Each vLLM worker holds a different prefix cache, so kube-proxy's random choice of pod throws away cache hits. Kinference scores each worker on queue depth, past performance and a model of its KV cache, then routes to the cheapest one. In Buoyant's benchmarks (Qwen 27B FP8 on L40S GPUs), <b>median time to first token dropped 95%</b> and end-to-end latency 45% on a shared-prefix workload. On a multi-turn workload the cuts were 65% and 32%. Buoyant cites a CNCF survey showing <b>66%</b> of organisations that host generative AI use Kubernetes for some or all inference. Caveats: the baseline is random routing, not llm-d or NVIDIA Dynamo; rate limiting, semantic classification and admission control are still in development; and the latest tag is <b>v0.1.0-alpha.8</b>.</p></div>
+<figure class="flow"><div class="fg" style="grid-template-columns:1fr 8pt 1.2fr 8pt 1fr 8pt 1fr">
+<div class="nd">Client (OpenAI /<br>Anthropic API)</div><div class="ar">→</div><div class="nd br">Kinference: policy +<br>KV-cache-aware scoring</div><div class="ar">→</div><div class="nd">vLLM workers<br>(local GPUs)</div><div class="ar">⇢</div><div class="nd">Cloud burst<br>when saturated</div></div>
+<figcaption>Fig. 5 · Kinference request path, based on Buoyant's launch post and InfoQ. Our illustration.</figcaption></figure>
+<table class="specs"><tr><th>TTFT (prefix)</th><td>−95% median vs kube-proxy</td></tr><tr><th>E2E (prefix)</th><td>−45% median</td></tr><tr><th>Multi-turn</th><td>−65% TTFT / −32% E2E</td></tr><tr><th>Status</th><td>v0.1.0-alpha.8, Apache-2.0</td></tr></table>
+<div class="pn"><div class="p"><b>＋ The upside</b>Routing policy lives in YAML you can review and roll back in git. One endpoint for both API dialects makes it easy to move between self-hosted and hosted models. Cache-aware routing is the biggest cheap latency win for self-hosting.</div><div class="n"><b>− The downside</b>Benchmarks come from the vendor and use a weak baseline. Key features are still unbuilt, and the software is alpha. It overlaps with the Gateway API Inference Extension, llm-d, Dynamo and KServe.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Voice agents reuse long system prompts on every turn; prefix-cache routing can cut time to first token sharply.</li><li>Use it, or the Gateway API Inference Extension, instead of plain Services in front of vLLM.</li><li>Policy-as-code routing lets you send PII calls to local GPUs and overflow to the cloud.</li><li>Benchmark against llm-d or Dynamo, not random routing, before adopting.</li><li>Plan v1.38 upgrades after patching to 1.37.4; don't mix both changes in one window.</li></ol></div>
+</article>
+</section>
+
+<section class="sec"><h2><span>7 · Voice AI Corner</span><small>AI inside the phone network, and Darija in real time</small></h2>
+<article class="st"><div class="tag">Deutsche Telekom · OpenAI · ElevenLabs · Press release, Dec 14</div><h3>Deutsche Telekom builds AI into ordinary phone calls: live translation, summaries and "Hey Magenta" answers, with no app</h3>
+<div class="body">
+<p>From <b>December 15</b>, Telekom Deutschland customers can turn on the <b>Magenta AI Assistant</b> during any mobile call. It needs a 4G or 5G phone and a MagentaMobil contract, and no app. It does three things. It provides <b>live translation in 17 languages</b> (including English, Spanish, Arabic, Turkish, Ukrainian and Polish). It writes <b>call summaries</b> to the MeinMagenta app, which can be shared with the other caller. And it answers spoken questions mid-call after <b>"Hey Magenta, quick question"</b>. Telekom says it is the first operator to put AI agents inside its <b>core network</b>, which became possible after moving that network to cloud infrastructure.</p>
+<p>The model split is worth noting. <b>OpenAI</b> supplies the translation model, described as <b>native full-duplex speech</b> that listens and speaks translation at the same time. <b>ElevenLabs</b> runs the assistant and summaries on its <b>ElevenAgents</b> platform. Both process data in the EU. Consent is built into the call: the user says "Hey Magenta" or presses <code>*9</code>, the other party hears an announcement and can accept or decline by voice or keypad, and the call falls back to normal at any time. Calls are <b>not recorded or used for training</b>, and the wake word works from a voice pattern rather than constant listening. It is free until the end of <b>June 2027</b>, then <b>€1.95 a day, €2.95 a week or €6.95 a month</b>. It is launching in Greece at the same time, with more Telekom countries next year.</p></div>
+<figure class="flow"><div class="fg" style="grid-template-columns:1fr 8pt 1fr 8pt 1fr 8pt 1.1fr">
+<div class="nd">Caller: "Hey Magenta"<br>or *9</div><div class="ar">→</div><div class="nd br">Other party hears<br>notice → consents</div><div class="ar">→</div><div class="nd">Telekom core network<br>routes audio (EU)</div><div class="ar">→</div><div class="nd">OpenAI full-duplex: translate<br>ElevenAgents: answers, summary</div></div>
+<figcaption>Fig. 6 · In-call AI flow from Telekom's announcement. Dashed = consent gate. Our illustration.</figcaption></figure>
+<table class="specs"><tr><th>Launch</th><td>Dec 15, 2026 (DE); Greece in parallel</td></tr><tr><th>Languages</th><td>17 for live translation</td></tr><tr><th>Pricing</th><td>Free to Jun 2027; €1.95/day, €6.95/mo</td></tr><tr><th>Partners</th><td>OpenAI (speech), ElevenLabs (agents)</td></tr></table>
+<div class="pn"><div class="p"><b>＋ The upside</b>Putting the agent at the carrier level removes app installs and device limits, so it reaches every phone. The two-party consent flow is a strong template. EU processing, no recording and no training answer the usual GDPR objections.</div><div class="n"><b>− The downside</b>Full-duplex translation still adds delay and errors that make sensitive calls risky. Paid passes after the beta may limit uptake. Carrier-level AI gives operators, OpenAI and ElevenLabs a strong position over who owns the voice-agent layer.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Carriers are becoming voice-agent platforms; expect operator APIs and competition for in-call features.</li><li>Copy the consent design (spoken notice plus voice or keypad opt-in) for any agent that joins a human call.</li><li>Pairing a speech-to-speech model for translation with an agent platform for actions is a pattern you can build with Realtime APIs.</li><li>Price anchor: consumers may see €1.95/day for in-call AI, so think about how your per-minute costs compare.</li><li>Multilingual live translation as a product feature is arriving fast; add it to your contact-centre roadmap.</li></ol></div>
+</article>
+
+<article class="st"><div class="tag">Mistral AI · Morocco MTNRA · Hugging Face · Reported Dec 14</div><h3>Mistral and Morocco release an open real-time speech model for Darija: 480 ms delay, 8.82% character error</h3>
+<div class="body">
+<p>Mistral and Morocco's Ministry of Digital Transition (<b>MTNRA</b>) released <b>Voxtral Mini 4B Realtime Arabic</b> on Hugging Face under <b>Apache 2.0</b>. It is a <b>streaming</b> speech-to-text model that writes text while the speaker is still talking. Its priority order is notable: Moroccan <b>Darija</b> first, then other Arabic dialects, then Modern Standard Arabic. Most commercial tools treat formal Arabic as the default and add dialects later, if at all. At the documented <b>480 ms</b> delay setting, it averages an <b>8.82% character error rate</b> across seven Arabic benchmarks. The two sides built it under a strategic partnership signed in January 2026. Some reports say it has 4.4B parameters, but the model page does not confirm that.</p></div>
+<div class="pn"><div class="p"><b>＋ The upside</b>An open, commercially usable streaming model for a widely spoken but under-served dialect. A latency under half a second fits voice agents. Government co-development gives it credibility and real public-service use cases.</div><div class="n"><b>− The downside</b>Character error rate flatters Arabic, where word error rates are usually much higher. Benchmarks are averaged, and Darija code-switching with French may be harder. The parameter count and hardware needs are not documented.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>A drop-in ASR option for MENA voice agents that you can self-host for data-residency rules.</li><li>Test on real call audio (8 kHz telephony), not clean benchmarks.</li><li>Pair it with a dialect-aware LLM and TTS; ASR alone won't make the agent sound local.</li><li>Apache 2.0 lets you fine-tune on your own domain vocabulary.</li><li>Expect more government-backed dialect models; local language coverage is becoming a selling point.</li></ol></div>
+</article>
+<div class="roundup"><div class="label">Also in voice</div><ul>
+<li><b>ElevenLabs</b> opened its first India office in <b>Bengaluru</b> (India is its second-largest market outside the US) and signed a second MoU with Karnataka: up to 1,000 startups get platform credits for 12 months, valued at about <b>$5.5M</b>.</li></ul></div>
+</section>
+
+<section class="sec"><h2><span>8 · Video AI Generation</span><small>A leaderboard sweep starts a price war</small></h2>
+<article class="st"><div class="tag">Alibaba · HappyWan · Artificial Analysis leaderboards, Dec 14</div><h3>Alibaba's HappyWan tops all six Artificial Analysis video leaderboards at about a third of Seedance's price</h3>
+<div class="body">
+<p>On Monday, benchmarking firm <b>Artificial Analysis</b> put Alibaba's <b>HappyWan</b> first on all six of its video leaderboards: text-to-video, image-to-video and video editing, each with and without audio. Its predecessor, Wan 3.0, ranked 17th and 19th on the image-to-video charts. On image-to-video with audio, HappyWan scored <b>1,186 Elo</b>, tied with Kung Fu Santa Preview (their confidence intervals overlap), ahead of ByteDance's <b>Dreamina Seedance 2.5 at 1,158</b>. Tests used 10-second 1080p clips, though HappyWan can produce up to <b>45 seconds in one pass</b> and accept up to 70 mixed references.</p>
+<p>Price is the bigger story. Artificial Analysis lists HappyWan at <b>$12 per minute</b> of video (Singapore rates), against $34.12 for Seedance 2.5 and $12.60 for Kling 4.0. QwenCloud charges <b>$0.05–$0.20 per second</b> depending on resolution, and Chinese outlets report <b>1.2 yuan per second for 1080p</b>. Editing costs twice as much, because Alibaba charges for both input and output video. Analysts quoted by SCMP warn of a <b>"retry tax"</b>: perhaps fewer than one in five generations is usable, and retries, storyboards, editing and voiceover can push the real cost to more than <b>20×</b> the list price. A December 11 MindStudio test found the 70-reference limit breaks down at about 50 images. ByteDance is reportedly preparing <b>Seedance 2.6</b> to match HappyWan on clip length (see below).</p></div>
+<div class="bars"><div class="bar"><span>Seedance 2.5 · $/min</span><div class="t"><i style="width:100%"></i></div><span class="v">$34.12</span></div><div class="bar"><span>Kling 4.0 · $/min</span><div class="t"><i style="width:36.9%"></i></div><span class="v">$12.60</span></div><div class="bar hi"><span>HappyWan · $/min</span><div class="t"><i style="width:35.2%"></i></div><span class="v">$12.00</span></div></div>
+<figcaption>Fig. 7 · Generation price per minute of video, per Artificial Analysis as reported by Cryptopolitan. Editing doubles HappyWan's cost.</figcaption>
+<div class="pn"><div class="p"><b>＋ The upside</b>Top quality at a third of the leading rival's price makes high-volume video (ads, micro-dramas, product demos) much cheaper. 45-second single shots cut the work of stitching clips together. Competition is forcing quick replies from ByteDance.</div><div class="n"><b>− The downside</b>Leaderboard Elo measures short clips, not long-form consistency. Many references cause errors, and colours drift between shots. The retry tax can wipe out the per-second saving.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Budget per usable second, not per generated second; track your own success rate.</li><li>Use API access through QwenCloud or aggregators to A/B HappyWan against Seedance and Kling on your prompts.</li><li>Cheap video plus TTS means talking-head explainers and voice-agent demo videos can be made at scale.</li><li>Fewer references per shot (3–4) worked better in tests; design prompts with that in mind.</li><li>Watch for an aggressive Seedance 2.6 price response in the coming weeks.</li></ol></div>
+</article>
+<div class="roundup"><div class="label">Also in video</div><ul>
+<li><b>ByteDance Seedance 2.6</b> is reportedly in the works (not 3.0) to extend clip length beyond 2.5's 30 seconds and answer HappyWan. Volcengine denied that HappyWan customers would lose Seedance discounts (TechNode, Dec 14, citing Blue Whale News).</li>
+<li><b>Sora 3</b> is finished but being used for robotics, not public video, according to former OpenAI researcher Ruochen Wang. Unconfirmed by OpenAI.</li>
+<li><b>MAGI-2</b> announced cost and ranking results for its 480B-parameter audio-visual model, claiming lower 1080p cost than rivals (press release, Dec 14).</li>
+<li><b>Supercent</b> launched <b>HypeReels</b>, an AI micro-drama platform, with a closed beta (Dec 14).</li></ul></div>
+</section>
+
+<section class="sec srcs"><h2><span>Sources</span><small>Grouped by section</small></h2>
+<div class="src">
+<h4>Top Story</h4>
+<div>https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/</div>
+<div>https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/</div>
+<div>https://www.cbsnews.com/video/extended-interview-anthropic-ceo-dario-amodei/</div>
+<div>https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-says-ai-extinction-risk-is-much-lower-than-10-percent-60-minutes/</div>
+<h4>1 · Claude &amp; OpenAI</h4>
+<div>https://www.anthropic.com/news</div>
+<div>https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md</div>
+<div>https://registry.npmjs.org/@anthropic-ai/claude-code</div>
+<div>https://registry.npmjs.org/@openai/codex</div>
+<div>https://developers.openai.com/codex/changelog</div>
+<div>https://openai.com/news/</div>
+<div>https://openai.com/index/introducing-gpt-6-3-astra/</div>
+<div>https://agihunt.info/en/daily/2026-12-14 (aggregated X posts: Srinivas, Agent Arena, Shipper, quota regression, teammates, unified UI)</div>
+<h4>2 · AI Tools</h4>
+<div>https://www.unite.ai/n8n-adds-microsoft-teams-whatsapp-and-api-channels-to-agents-preview/</div>
+<div>https://blog.n8n.io/agent-channels/</div>
+<h4>3 · Models</h4>
+<div>https://agihunt.info/en/daily/2026-12-14 (MiniMax M Plan, Muse Ember 1.1, GLM-5.5 note, Gemini Neon)</div>
+<div>https://finance.biggo.com/news/8604d56d-d574-4052-b75d-302754096b25</div>
+<h4>4 · Big News</h4>
+<div>https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic</div>
+<div>https://cryptography-letter.ai/</div>
+<div>https://www.cbsnews.com/news/artificial-intelligence-china-ai-chips-technology-exports-diversion-new-bill/</div>
+<div>https://theaiinsider.tech/2026/12/14/white-circle-raises-60m-series-a-to-build-a-control-layer-for-ai-agents/</div>
+<div>https://theaiinsider.tech/2026/12/14/inco-ai-announces-45m-seed-round-to-speed-up-ai-inference-with-agents/</div>
+<div>https://www.calcalistech.com/ctechnews/article/0kwxwczyr</div>
+<div>https://finance.yahoo.com/markets/stocks/articles/anthropic-shares-fall-extended-trade-040819530.html</div>
+<div>https://finviz.com/news/432972/anthropic-shares-decline-ahead-of-major-lockup-expiry-as-bmo-initiates-coverage-with-150-price-target</div>
+<div>https://www.cfr.org/articles/what-to-expect-from-the-g20-summit-a-sherpas-view</div>
+<h4>5 · GitHub &amp; X</h4>
+<div>https://github.com/trending?since=daily</div>
+<div>https://github.com/heygen-com/hyperframes</div>
+<div>https://github.com/mksglu/context-mode</div>
+<div>https://github.com/NousResearch/hermes-agent</div>
+<div>https://github.com/KeygraphHQ/shannon</div>
+<div>https://github.com/AlexsJones/llmfit</div>
+<div>https://github.com/Alishahryar1/free-claude-code</div>
+<div>https://github.com/openai/skills</div>
+<div>https://x.com/AndrewCurran_/status/2132263736627150966</div>
+<div>https://www.tokenpost.com/news/technology/74337</div>
+<h4>6 · DevOps &amp; Kubernetes</h4>
+<div>https://www.infoq.com/news/2026/12/kinference-kubernetes/</div>
+<div>https://www.buoyant.io/blog/introducing-kinference</div>
+<div>https://kubernetes.io/blog/</div>
+<div>https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/</div>
+<div>https://shattered.io/kubernetes-1-38-release-date-three-branches-security-fixes-ipvs-removal-dec-14/</div>
+<h4>7 · Voice AI</h4>
+<div>https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/12/goodbye-language-barriers-more-than-words-magenta-ai-assistant-revolutionizes-phone-calls</div>
+<div>https://shattered.io/mistral-morocco-darija-transcription-model-8-82-percent-cer-480-ms-dec-14/</div>
+<div>https://www.thehindubusinessline.com/info-tech/elevenlabs-opens-first-india-office-in-bengaluru-signs-second-mou-with-karnataka-government/article71813469.ece</div>
+<div>https://analyticsindiamag.com/ai-news/elevenlabs-opens-bengaluru-office-pledges-55-mn-in-ai-credits-for-1000-karnataka-startups</div>
+<h4>8 · Video AI</h4>
+<div>https://www.cryptopolitan.com/alibaba-ai-video-model-bytedance-google/</div>
+<div>https://artificialanalysis.ai/video/leaderboard/image-to-video</div>
+<div>https://technode.com/2026/12/14/bytedance-reportedly-readies-seedance-2-6-with-longer-video-generation/</div>
+<div>https://www.usatoday.com/press-release/story/62403/magi-2-reports-lower-1080p-ai-video-cost-than-rival-models/</div>
+</div>
+<p class="note">Window: Dec 13, 12:07 UTC to Dec 14, 12:07 UTC (6:07 AM CT both days). It was a weekend, so official vendor news was thin. Several stories rely on X posts collected by aggregators; these are marked unverified. Items published in the window but announced earlier (GPT‑6.3 Astra on Dec 11, Kubernetes patches on Dec 8, Kinference GA) appear only as context. Some digest sites (aibriefs.news, theneuron.ai, daimonia.ai) and heise.de could not be opened from our research environment.</p>
+</section>
+</body></html>
