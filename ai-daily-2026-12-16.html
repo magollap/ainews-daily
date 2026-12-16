@@ -1,0 +1,383 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>↓: AI Daily — Wednesday, December 16, 2026</title>
+<style>@page { size: Letter; margin: 0.5in 0.5in 0.6in 0.5in; background:#fbf8f1; }
+:root { --ink:#16130f; --paper:#fbf8f1; --rule:#16130f; --accent:#a3260f; --mute:#6a6359; --green:#2f6b3a; }
+* { box-sizing:border-box; }
+html,body { background:var(--paper); }
+body { font-family:"DejaVu Serif","Liberation Serif",serif; font-size:8.7pt; line-height:1.4; color:var(--ink); margin:0; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+code { white-space:nowrap; font:7.6pt "DejaVu Sans Mono",monospace; background:#efe8d8; padding:0 2px; }
+.mast { text-align:center; border-bottom:3px double var(--rule); padding-bottom:6pt; margin-bottom:5pt; }
+.mast .kicker { font:700 7pt "Liberation Sans",sans-serif; letter-spacing:.22em; text-transform:uppercase; color:var(--accent); }
+.mast h1 { font:700 46pt "DejaVu Serif",serif; letter-spacing:-.02em; margin:2pt 0 0; line-height:1; }
+.mast h1 span { color:var(--accent); }
+.edition { display:flex; justify-content:space-between; border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); padding:3pt 2pt; margin-bottom:9pt; font:700 7.2pt "Liberation Sans",sans-serif; letter-spacing:.1em; text-transform:uppercase; }
+.label { font:700 6.8pt "Liberation Sans",sans-serif; letter-spacing:.18em; text-transform:uppercase; color:var(--accent); margin-bottom:2pt; }
+.top { display:grid; grid-template-columns:1.6fr 1fr; gap:14pt; border-bottom:2px solid var(--rule); padding-bottom:10pt; margin-bottom:8pt; }
+.top h2 { font:700 20pt "DejaVu Serif",serif; line-height:1.08; margin:0 0 6pt; letter-spacing:-.01em; }
+.topart .body p:first-child::first-letter { font:700 26pt "DejaVu Serif",serif; float:left; line-height:.9; margin:2pt 3pt 0 0; color:var(--accent); }
+.box { background:var(--ink); color:var(--paper); padding:10pt 11pt; align-self:start; }
+.box .label { color:#f0b429; }
+.box h3 { font:700 12.5pt "DejaVu Serif",serif; margin:0 0 6pt; }
+.box ol { margin:0; padding-left:13pt; }
+.box li { margin-bottom:5pt; font-size:8pt; line-height:1.32; }
+.box li b { color:#f0b429; }
+.toc { font:700 6.8pt "Liberation Sans",sans-serif; letter-spacing:.1em; text-transform:uppercase; color:var(--mute); text-align:center; margin-bottom:10pt; }
+.sec { margin-bottom:10pt; }
+.sec > h2 { font:700 10pt "Liberation Sans",sans-serif; letter-spacing:.2em; text-transform:uppercase; border-top:3px solid var(--rule); border-bottom:1px solid var(--rule); padding:3pt 0; margin:0 0 8pt; display:flex; justify-content:space-between; break-after:avoid; }
+.sec > h2 small { font-weight:400; letter-spacing:.06em; color:var(--mute); text-transform:none; font-size:8pt; }
+article.st { border-bottom:1px solid #cfc7b6; padding-bottom:9pt; margin-bottom:9pt; }
+.tag { font:700 6.4pt "Liberation Sans",sans-serif; letter-spacing:.1em; text-transform:uppercase; color:var(--mute); break-after:avoid; }
+article h3 { font:700 13pt "DejaVu Serif",serif; line-height:1.15; margin:1pt 0 4pt; break-after:avoid; }
+.st .body { column-count:2; column-gap:16pt; column-rule:1px solid #ddd5c4; }
+.body p { margin:0 0 4pt; text-align:justify; hyphens:auto; }
+table.specs { width:100%; border-collapse:collapse; margin:4pt 0 5pt; font:7.4pt "Liberation Sans",sans-serif; break-inside:avoid; }
+table.specs tr { display:inline-table; width:49.5%; }
+table.specs th { text-align:left; width:34%; color:var(--accent); font-weight:700; letter-spacing:.04em; padding:1.5pt 4pt; border-bottom:1px dotted #bdb5a3; vertical-align:top; }
+table.specs td { padding:1.5pt 4pt; border-bottom:1px dotted #bdb5a3; }
+figure.flow { margin:5pt 0 6pt; padding:6pt; background:#f1ebde; border:1px solid #d8cfbd; break-inside:avoid; }
+.fg { display:grid; row-gap:4pt; align-items:center; }
+.nd { background:var(--paper); border:1.2px solid var(--ink); padding:3pt 4pt; font:700 6.8pt "Liberation Sans",sans-serif; text-align:center; line-height:1.2; border-radius:2pt; }
+.nd.br { border-style:dashed; color:var(--accent); border-color:var(--accent); }
+.ar { text-align:center; font:700 10pt "DejaVu Sans",sans-serif; color:var(--accent); }
+figcaption { font:italic 6.8pt "DejaVu Serif",serif; color:var(--mute); margin-top:4pt; }
+.pn { display:grid; grid-template-columns:1fr 1fr; gap:8pt; margin:5pt 0; break-inside:avoid; }
+.pn > div { padding:4pt 6pt; font-size:8pt; line-height:1.35; }
+.pn b { display:block; font:700 6.6pt "Liberation Sans",sans-serif; letter-spacing:.14em; text-transform:uppercase; margin-bottom:1.5pt; }
+.pn .p { border-left:3px solid var(--green); background:#eaf0e4; } .pn .p b { color:var(--green); }
+.pn .n { border-left:3px solid var(--accent); background:#f5e6e0; } .pn .n b { color:var(--accent); }
+.why { break-inside:avoid; font-size:8pt; }
+.why > b { font:700 6.6pt "Liberation Sans",sans-serif; letter-spacing:.14em; text-transform:uppercase; color:var(--accent); }
+.why ol { margin:2pt 0 0; padding-left:14pt; column-count:1; }
+.why li { margin:0 0 1.5pt; font-style:italic; }
+.topart .why, .topart .pn { font-size:8pt; }
+.roundup { background:#f1ebde; border-top:2px solid var(--accent); padding:6pt 9pt; margin:4pt 0 6pt; break-inside:avoid; }
+.roundup ul { margin:2pt 0 0; padding-left:12pt; } .roundup li { margin-bottom:3pt; font-size:8pt; }
+.quiet { font-style:italic; color:var(--mute); border-left:2px solid var(--accent); padding-left:6pt; margin:4pt 0 6pt; font-size:8pt; }
+table.gh { width:100%; border-collapse:collapse; font-size:7.8pt; margin:2pt 0 3pt; }
+table.gh th { font:700 6.4pt "Liberation Sans",sans-serif; letter-spacing:.1em; text-transform:uppercase; text-align:left; border-bottom:1.5px solid var(--rule); padding:2pt 3pt; }
+table.gh td { padding:2.4pt 3pt; border-bottom:1px dotted #bdb5a3; vertical-align:top; }
+table.gh td.num { font-family:"Liberation Sans",sans-serif; white-space:nowrap; color:var(--accent); font-weight:700; }
+.tnote { font:italic 7pt "DejaVu Serif",serif; color:var(--mute); margin:0 0 8pt; }
+.srcs { break-before:page; }
+.src { font:6.9pt "Liberation Sans",sans-serif; line-height:1.35; column-count:2; column-gap:14pt; word-break:break-all; }
+.src h4 { font:700 7pt "Liberation Sans",sans-serif; letter-spacing:.14em; text-transform:uppercase; margin:6pt 0 1.5pt; color:var(--accent); break-after:avoid; }
+.src div { margin:0 0 2pt; }
+.note { font:italic 7.2pt "DejaVu Serif",serif; color:var(--mute); margin-top:8pt; border-top:1px solid #cfc7b6; padding-top:4pt; }
+
+.bars { break-inside:avoid; margin:4pt 0 2pt; font:7pt "Liberation Sans",sans-serif; }
+.bar { display:grid; grid-template-columns:30% 1fr 13%; align-items:center; gap:4pt; margin:2pt 0; }
+.bar .t { height:8pt; background:#d8cfbd; position:relative; }
+.bar .t i { position:absolute; left:0; top:0; bottom:0; background:var(--ink); }
+.bar.hi .t i { background:var(--accent); }
+.bar .v { text-align:right; font-weight:700; }
+.box code { background:#3a332a; color:#f5ecd9; }
+
+.st figcaption{margin:0 0 5pt}
+.body ul { margin:0 0 4pt; padding-left:12pt; } .body li { margin:0 0 1.5pt; }
+</style>
+<body><header class="mast"><div class="kicker">All the AI news that fits the last 24 hours</div><h1><span>↓:</span> AI Daily</h1></header>
+<div class="edition"><span>Wednesday, December 16, 2026</span><span>Edition for Manohar · Last 24 hours</span><span>Window: Dec 15, 6:07 AM – Dec 16, 6:07 AM CT</span></div>
+
+<div class="top"><div class="tl"><div class="label">Top Story · Policy · Anthropic, OpenAI, G20 Miami · Tue, Dec 15</div>
+<h2>The labs ask for inspectors, and Trump says no to global AI oversight, all on the same day</h2>
+<article class="topart"><div class="body">
+<p>On Tuesday the two biggest US labs each asked Washington for an outside check on frontier AI, and the President told world leaders the US would not accept one at global level. <b>Anthropic</b> published seven principles for laws that would put <b>independent verification organizations (IVOs)</b> inside frontier developers. They would get roughly the same access as the lab's own safety staff: internal models, compute, records, and the chance to talk to employees. <b>OpenAI</b>'s Sam Altman and Greg Brockman spent the day promoting a <b>new federal AI agency</b> that could inspect development and require fixes before a risky model goes ahead. It would sit alongside an international body that sets shared safety standards.</p>
+<p>Anthropic's plan is the more detailed one. It would cover any developer above a revenue or AI-spend threshold, or any company that has trained a model with more than <b>10<sup>25</sup> FLOPs</b>, a cut-off Anthropic itself calls imperfect. Evaluators would look first at <b>loss of control</b> and <b>automated AI R&amp;D</b>, then at bio, cyber and model-weight security. They would judge whether labs follow their own safety policies and estimate the risk that remains. Their findings go to government, which can escalate from "fix it" to fines, and in the worst cases to <b>court orders limiting development, internal use or deployment</b>, with an urgent path for urgent risks. Reports would be public, and redactions allowed only on stated grounds, so a lab cannot quietly hide bad news. Funding should ideally come from a <b>pooled fund</b>, so no evaluator is paid by the company it checks. Anthropic wants such laws passed in <b>2027</b>. It already hosts METR in this kind of role.</p>
+<p>A few hours later at the <b>G20 in Miami</b>, held at Trump's Doral resort, the President said "some regulation" may be needed but that he "totally rejects" a broad global regime or international oversight. He left the door open to US–China "guardrails" if Beijing also accepts limits. <b>Xi Jinping</b> presented China as a partner on AI rules and invited G20 members into a Beijing-led framework. European leaders called for international safeguards. AP's summary was "little progress on AI". No rules, dates or follow-up were agreed.</p></div>
+<figure class="flow"><div class="fg" style="grid-template-columns:1fr 8pt 1.1fr 8pt 1fr 8pt 1.1fr 8pt 1fr">
+<div class="nd">Lab above threshold<br>(&gt;10<sup>25</sup> FLOPs or spend)</div><div class="ar">→</div><div class="nd br">Embedded IVO:<br>models, compute, staff</div><div class="ar">→</div><div class="nd">Public report<br>(limited redactions)</div><div class="ar">→</div><div class="nd br">Government: fix → fine<br>→ court order</div><div class="ar">↺</div><div class="nd">Developer may<br>challenge</div>
+</div><figcaption>Fig. 1 · How Anthropic's proposed embedded-evaluator regime would work, redrawn from the seven principles. OpenAI's proposed agency would sit at the "government" step.</figcaption></figure>
+<table class="specs"><tr><th>Anthropic ask</th><td>IVO laws passed in 2027</td></tr><tr><th>Threshold</th><td>&gt;10<sup>25</sup> FLOPs, or revenue/spend</td></tr><tr><th>Top risks</th><td>Loss of control, automated AI R&amp;D</td></tr><tr><th>OpenAI ask</th><td>Federal agency + international body</td></tr><tr><th>US at G20</th><td>"Totally rejects" global oversight</td></tr><tr><th>China at G20</th><td>Beijing-led AI framework, open to all</td></tr></table>
+<div class="pn"><div class="p"><b>＋ The upside</b>Both leading US labs now agree on something concrete: outside experts with real access, real reports and real consequences. Anthropic's version names who is covered, what gets checked, who pays and what happens next, so it is ready for a bill. Public reports with limited redactions would give customers safety information they can actually compare between vendors.</div><div class="n"><b>− The downside</b>These are self-interested proposals. Rules that only the largest labs can afford tend to protect the leaders, and Anthropic is newly public. The White House has just said no to the international half, and the US–China talks have stalled. Very broad access to internal models and staff would worry any company about leaks. A FLOP threshold ages fast as training gets cheaper.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>If you build on frontier models, a future rule like this would apply to your vendor, not to you. Expect public safety reports you can cite to your own customers.</li><li>The early targets are loss of control and self-improving AI R&amp;D, not app behaviour, so ordinary product compliance does not change yet.</li><li>The US is unlikely to sign up to global rules, so plan for different regimes: EU AI Act, US states such as Colorado (Jan 1), and China.</li><li>Keep a record of the agent behaviour you test now: evaluators will ask labs for exactly this, and labs will ask their large customers.</li><li>Voice and computer-use agents that act autonomously are closest to the "control" risks regulators care about, so build approval steps and logs in early.</li></ol></div>
+</article></div>
+<aside class="box"><div class="label">Today in 60 seconds</div><h3>The short version</h3><ol>
+<li><b>Oversight:</b> Anthropic proposes embedded evaluators, OpenAI a federal AI agency; Trump rejects global oversight at the G20.</li>
+<li><b>Claude Code</b> gets voice conversations (beta), MCP event subscriptions and SSH GA; 2.1.348 fixes a day of gateway regressions.</li>
+<li><b>Anthropic</b> reports Claude ran the "back office" of a scheme recruiting Africans and Latin Americans for Russia's war.</li>
+<li><b>ChatGPT dots</b> get their own email address and can mail people for you; <b>Codex 0.178</b> defaults to GPT‑6.3 Astra.</li>
+<li><b>Decision models:</b> Google's Gemini Decision 2 and Nvidia's open Nemotron 3.5 Decision return probabilities, not text.</li>
+<li><b>Google Lyria 4</b> plans a song before making it; $0.10 a request in the Gemini API.</li>
+<li><b>Money:</b> Irregular raises $200M at $1.5B; NYT licenses content to Google; Guidewire closes $1.7B hyperexponential.</li>
+<li><b>Meta</b> launches its Muse agent in India days after removing rival agents from WhatsApp.</li>
+<li><b>Argo CD:</b> two CVSS 9.9 command-execution bugs; patch to 3.6.7 / 3.5.13 / 3.4.19 now.</li>
+<li><b>Video:</b> ByteDance ships Seedance 2.6; Canva relaunches Dream Lab; uRun + LTX stream steerable live video.</li></ol></aside></div>
+
+<div class="toc">Inside · 1 Claude &amp; OpenAI · 2 AI Tools · 3 Models · 4 Big News · 5 GitHub &amp; X · 6 DevOps &amp; K8s · 7 Voice AI · 8 Video AI · Sources</div>
+
+<section class="sec"><h2><span>1 · New Claude &amp; OpenAI Features</span><small>Talk to your coding agent; give your agent an inbox</small></h2>
+
+<article class="st"><div class="tag">Anthropic · Claude changelog · Dec 15</div><h3>Claude Code learns to talk: voice conversations in beta, MCP event subscriptions, and SSH sessions now generally available</h3>
+<div class="body">
+<p>Anthropic's Dec 15 changelog brings voice to <b>Claude Code</b>. Choose <b>"Talk to Claude"</b> in a session and you can talk through the work out loud. Claude Code keeps the conversation going, does what you ask and tells you what it did. It works on <b>web and desktop</b>, in cloud and local sessions, for <b>Pro, Max, Ultra and Team</b>. The changelog does not say which speech model is used, which languages are supported, or what the limits are, and Enterprise is not listed.</p>
+<p>The second change matters more for anyone building agents. <b>MCP events (beta)</b> let Claude Code <b>subscribe to events from an MCP server</b> and act when one arrives. For example, it can react when a build finishes, rather than polling for it. You opt in with <code>CLAUDE_CODE_EXPERIMENTAL_MCP_EVENTS=1</code>. It needs v2.1.345 or later, a local terminal, and Pro, Max or Ultra. The transport and event schema are in the MCP docs, not the changelog. This turns MCP from request-and-reply into something closer to a push model.</p>
+<p>Also new: <b>SSH sessions</b> in the Claude Desktop Code tab are now <b>GA</b> for every paid plan, including Enterprise. They run Claude Code on a remote Linux, macOS or Windows machine you manage. Anthropic warns that Claude runs commands with your permissions, so only use machines you trust. <b>Salesforce in Claude</b> is GA for Team and Enterprise. It adds Marketing, Revenue Cloud and B2B Commerce skills to the Sales ones and respects each user's own Salesforce permissions. Smaller items: Design and Slides are GA in Claude Desktop on third-party platforms, profiles and usernames come to Max, and <code>/buddy</code> is back until Jan 3.</p></div>
+<figure class="flow"><div class="fg" style="grid-template-columns:1fr 8pt 1fr 8pt 1.1fr 8pt 1fr">
+<div class="nd">MCP server<br>(CI, tickets, alerts)</div><div class="ar">→</div><div class="nd br">Event pushed<br>(e.g. build done)</div><div class="ar">→</div><div class="nd">Claude Code session<br>subscribed &amp; waiting</div><div class="ar">→</div><div class="nd br">Acts: fix, re-run,<br>report by voice</div>
+</div><figcaption>Fig. 2 · MCP events replace polling with push. Our illustration of the flow the changelog describes.</figcaption></figure>
+<table class="specs"><tr><th>Voice</th><td>Beta · Pro, Max, Ultra, Team · web + desktop</td></tr><tr><th>MCP events</th><td>Beta · env flag · v2.1.345+ · local only</td></tr><tr><th>SSH sessions</th><td>GA · all paid plans incl. Enterprise</td></tr><tr><th>Salesforce</th><td>GA · Team, Enterprise · per-user auth</td></tr></table>
+<div class="pn"><div class="p"><b>＋ The upside</b>Voice makes long agent runs easier to follow and steer while you do other things. Push events are the missing piece for agents that wait for the outside world, such as CI, deploys and approvals. SSH GA means one agent can work across a whole fleet of dev boxes. The Salesforce plugin respects existing access rules, which is how enterprise connectors should behave.</div><div class="n"><b>− The downside</b>The voice beta gives no model, latency or language details, and no Enterprise access. MCP events are behind an env flag and local-only, and their schema is not yet a stable part of the MCP spec. SSH sessions hand the agent your full shell on remote machines. A wrong command there can do real damage.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Voice is moving into developer tools; expect users to want to "talk to" every long-running agent you ship.</li><li>If you run an MCP server, plan to emit events. Push-capable servers will fit agent workflows far better than ones that must be polled.</li><li>Event-driven agents need good idempotency and dedupe, since the same event may arrive twice.</li><li>Voice agents that report progress out loud need short, structured summaries. Design those summaries, not just the transcript.</li><li>Per-user auth through the source system (as with Salesforce) is now the expected enterprise pattern. Avoid shared service accounts.</li></ol></div>
+</article>
+
+<article class="st"><div class="tag">Anthropic · Claude Code CHANGELOG · npm 17:10 UTC Dec 15</div><h3>Claude Code 2.1.348 cleans up a day of gateway breakage, and changes how auto-memory and /code-review behave</h3>
+<div class="body">
+<p>Version <b>2.1.348</b> shipped just 24 hours after 2.1.347, and much of it fixes problems that 2.1.347 introduced. Most of those hit teams that reach Claude through a <b>gateway or cloud proxy</b>. HTTP MCP servers lost their tools after a short network drop. Every message failed on newer models when a proxy rejected a new beta header with a 403. In auto mode, a request could be resent <b>up to 13 times</b> after an unexplained 400 or 422. Resumed sessions on non-Claude gateway models failed at every message.</p>
+<p>There are some notable fixes outside those regressions. <b>Auto memory</b> had been deleting passwords and codes users asked it to remember, in conversations started on 2.1.341–2.1.346. Auto mode had been blocking steps of a plan the user had just approved. A slow commit or push could be moved to the background, where a failing hook could <b>wipe Claude's next edits</b>.</p>
+<p>The behaviour changes are worth knowing. <code>MEMORY.md</code> is no longer presented to Claude as rules it must follow exactly; strict rules belong in <code>CLAUDE.md</code>. Below max effort on Opus 5.5 and Fable, <code>/code-review</code> now looks harder for missed bugs and hides nits unless you add <code>--include-nits</code>. <code>UserPromptSubmit</code> hooks now receive prompt attachments, with file paths for images. <code>claude -p</code> warns when a managed hook fails. OpenTelemetry now names third-party plugins and skills in cost data, and you can opt out with <code>OTEL_LOG_TOOL_DETAILS=0</code>. Pages and files published with the Artifact tool can now be up to <b>23 MiB</b>.</p></div>
+<table class="specs"><tr><th>Released</th><td>Dec 15, 17:10 UTC</td></tr><tr><th>Main theme</th><td>Gateway/proxy regressions from 2.1.347</td></tr><tr><th>Hooks</th><td>Prompt attachments now passed in</td></tr><tr><th>Memory</th><td>MEMORY.md is guidance, not rules</td></tr></table>
+<div class="pn"><div class="p"><b>＋ The upside</b>The fixes came within a day, and the changelog says plainly what broke. Passing attachments into hooks makes real policy checks possible, such as scanning uploaded documents. Plugin-level cost data helps platform teams see where money goes.</div><div class="n"><b>− The downside</b>Shipping a daily release to every user means regressions reach everyone. Teams behind corporate gateways were the ones hit, and they are often the most cautious customers. The silent auto-memory data loss went unnoticed across six versions.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>If you run Claude through a gateway, pin your Claude Code version and test updates before rolling them out.</li><li>Move any hard rules out of auto memory and into <code>CLAUDE.md</code> or hooks.</li><li>Prompt-attachment hooks let you block sensitive files before they reach the model, which is useful for voice-transcript and PII pipelines.</li><li>Retry loops on 4xx errors can burn budget; check that your own agents don't resend after a client error.</li><li>Use the new OTel plugin fields to charge tool and skill costs back to the right teams.</li></ol></div>
+</article>
+
+<article class="st"><div class="tag">Anthropic · Threat intelligence · Dec 15</div><h3>Claude ran the "back office" of a deceptive scheme recruiting Africans and Latin Americans for Russia's war, Anthropic reports</h3>
+<div class="body">
+<p>Anthropic described an operation it tracks as <b>GTG‑23003</b>, run by a Moscow-registered company, <b>Skala Technologies</b>. It targeted job seekers in countries including Zimbabwe, the DR Congo and Ecuador with <b>non-combat jobs</b> that promised about $15,000 up front and $2,500 a month. According to the report, the up-front money was never meant to be paid in full, and recruits were meant to end up as <b>frontline soldiers</b>. Ads ran on Facebook and Instagram in at least nine countries. Chats began with a bot posing as a human recruiter, then moved to real people. Recruits were told to sideload a "visa" app, <b>OneClickVisa</b>, which could also track location, read calls and SMS, record audio and wipe the phone.</p>
+<p>The group used Claude for routine office work. It built the CRM, including a "travel readiness" score for each recruit, wrote recruitment scripts in three languages, helped build the visa app, and wrote a module that checked recruits against an <b>FSB database</b>. It also produced payroll sheets and planned travel routes and cover stories for border checks. Claude refused to fake a bank statement and guarantee letters. Anthropic's main lesson is that almost every single request looked normal, and the harm only showed up <b>when all the activity was viewed together</b>. Anthropic banned at least 12 accounts, built new detection methods, and published indicators of compromise and a <b>YARA rule</b>. Meta took down the network, and OpenAI banned related accounts and published its own report.</p></div>
+<div class="bars"><div class="bar hi"><span>Entered pipeline (Sept)</span><div class="t"><i style="width:100%"></i></div><span class="v">~190</span></div><div class="bar"><span>Processed for visas</span><div class="t"><i style="width:32%"></i></div><span class="v">≥61</span></div><div class="bar"><span>Arrived in Russia</span><div class="t"><i style="width:8%"></i></div><span class="v">≥15</span></div><div class="bar"><span>Recorded as enlisted</span><div class="t"><i style="width:1%"></i></div><span class="v">1</span></div></div>
+<figcaption>Fig. 3 · The recruitment funnel as reported by Anthropic. One $390 ad day (Aug 27) produced 1,153 leads, about $0.34 each.</figcaption>
+<div class="pn"><div class="p"><b>＋ The upside</b>This is a detailed, public case study with indicators other platforms can use, and it was coordinated with Meta and OpenAI. Claude refused the clearly fraudulent documents. Anthropic is being open that request-by-request filtering does not work and that it now detects at the account level.</div><div class="n"><b>− The downside</b>The model still built most of a human-trafficking pipeline before anyone noticed. Cheap ads plus AI automation make this scalable: lead cost was about 34 cents. Detection that looks at whole accounts means more monitoring of ordinary business users.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Abuse is now spotted from patterns across a whole account, not single prompts. Expect your API usage to be judged in context.</li><li>If you build recruiting, HR or chat-to-human handoff products, a bot pretending to be a person is a known abuse pattern. Disclose clearly when users are talking to AI.</li><li>Voice and chat agents that collect identity documents are high-value targets. Log and rate-limit them.</li><li>Add the published IOCs and YARA rule to your trust-and-safety tooling if you host user apps.</li><li>Keep usage policy decisions auditable: regulators will cite cases like this.</li></ol></div>
+</article>
+
+<article class="st"><div class="tag">OpenAI · ChatGPT release notes + Codex changelog · Dec 15</div><h3>ChatGPT "dots" get their own email address and can write to other people for you; Codex 0.178 makes GPT‑6.3 Astra the default</h3>
+<div class="body">
+<p>ChatGPT's Dec 15 release notes give <b>dots</b>, its persistent agents, an <b>email address</b> you can claim. You can email it tasks, forward threads and attachments to it, or CC it on a conversation. On Plus, Pro and Business it can also <b>email other people on your behalf</b> from its own address, then read and compare their replies. This is useful for collecting quotes, for example. Only the owner can give it instructions. Once you approve what it will send and to whom, it can send without asking again, and it CCs you by default. On Enterprise, the dot only accepts mail from you, and email is off until an admin turns it on. Read Aloud also gets <b>new voices</b>; the old "Legacy" voice stays available on the web for 21 days and is retired on Jan 5.</p>
+<p><b>Codex CLI 0.178.0</b> makes <b>GPT‑6.3 Astra</b> the default for new chats on eligible accounts that have not set a model. "Try in this thread" lets you switch models without changing your default. Typing <code>/goal</code> on its own and then sending your task starts goal mode, and <code>/persistent</code> turns Persistent mode on or off. This links to the Persistent reasoning API beta, which allows up to 24 hours per turn. <code>Tab</code> steers a running turn. <code>/status</code> shows monthly spend for supported providers and warns at 70% and 85% of your limit. <code>codex exec --json</code> now reports tool calls, hooks and subagent activity. The exec server handles up to 32 concurrent requests per connection. The OpenAI API changelog itself had no new entries in the window.</p></div>
+<table class="specs"><tr><th>Dot email</th><td>Plus, Pro, Business; Enterprise opt-in</td></tr><tr><th>Sends for you</th><td>Yes, after one approval; CCs you</td></tr><tr><th>Codex default</th><td>GPT‑6.3 Astra (eligible accounts)</td></tr><tr><th>Spend alerts</th><td>70% / 85% in /status</td></tr></table>
+<div class="pn"><div class="p"><b>＋ The upside</b>Email is the universal API. Giving an agent its own address lets it work with any business, with no integration needed. Owner-only instructions and default CC are sensible guardrails. Codex's spend warnings and richer JSON output help teams run it in CI.</div><div class="n"><b>− The downside</b>Agents that email strangers raise obvious questions about spam, deliverability and impersonation. A forwarded email could carry a prompt injection into a mailbox that has permission to send. Sending without asking each time is convenient, but it is risky if the approved scope is vague.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Agent-to-human email is now mainstream; your support inbox will start receiving mail written by agents, so plan to detect and handle it.</li><li>If your agent reads inbound email, treat every message as untrusted input, and keep its sending permission separate from its reading.</li><li>Voice-agent companies can copy the pattern: give the agent a phone number and an email address, so it can follow up on a call.</li><li>"Approve once, then act" scopes need to be precise. State the recipients and the content limits in the approval.</li><li>Codex's 24-hour persistent turns mean long-running coding agents are becoming normal. Budget alerts are essential.</li></ol></div>
+</article>
+</section>
+
+<section class="sec"><h2><span>2 · New AI Tools</span><small>Mythos goes to the enterprise, agents get IDs</small></h2>
+
+<article class="st"><div class="tag">Kyndryl × Anthropic · Dec 15</div><h3>Kyndryl turns Claude Mythos into a managed offensive-security service for banks, mainframes and AI systems</h3>
+<div class="body">
+<p>Kyndryl launched a service that uses Anthropic's restricted <b>Claude Mythos</b> model to find hard-to-spot weaknesses in infrastructure, applications, <b>mainframes and legacy systems</b>, and AI systems. It links what it finds to the business processes at risk, ranks the fixes, and supports red-team exercises. Kyndryl staff feed the model and check its output, and they do the actual testing. Mythos runs in an <b>isolated Kyndryl environment</b> and does not scan customer networks by itself. Kyndryl is part of Anthropic's <b>Cyber Verification Program</b> and already uses the model on its own systems. Pricing and named customers were not disclosed.</p></div>
+<div class="pn"><div class="p"><b>＋ The upside</b>This is a cautious way to deploy a dual-use model: human control, an isolated environment and no autonomous scanning. Large enterprises get Mythos-level analysis through a supplier they already trust. Legacy and mainframe estates are where automated help is most needed.</div><div class="n"><b>− The downside</b>The service depends on one model vendor's access programme. It has no price and no customer case studies. Concentrating offensive capability in a few integrators is a risk in itself.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Restricted frontier models are reaching customers through vetted integrators. Expect more "model inside a managed service" deals.</li><li>If you sell into regulated companies, AI-assisted red-teaming of your own product may soon be a procurement question.</li><li>Voice and agent platforms are AI systems in scope. Prepare for testing of prompt injection and tool abuse.</li><li>The pattern of model in an isolated environment plus human review is a good template for any high-risk agent feature.</li><li>Rank your security fixes by business process, as Kyndryl does. It is easier to explain to buyers.</li></ol></div>
+</article>
+
+<article class="st"><div class="tag">Known · Developer tools · Dec 15</div><h3>Known open-sources a DNSid server so AI agents can carry verifiable, DNS-anchored identities</h3>
+<div class="body">
+<p><b>Known</b>, spun out of domain registry operator Identity Digital in September, released an <b>early-preview open-source DNSid server</b>. It completes a developer kit with <b>Python, Go and TypeScript SDKs</b>, a local test environment, a cookbook and a <b>conformance suite</b>. The idea is that an agent's identity is tied to a domain its owner controls, so other services can check who is behind an agent without using one company's identity platform.</p></div>
+<div class="pn"><div class="p"><b>＋ The upside</b>It builds on DNS, which everyone already runs, and it is open with a conformance suite, so different implementations can work together. That fits a world where agents email, call and buy things.</div><div class="n"><b>− The downside</b>It is an early preview, and the standards race in this area (OAuth for agents, Web Bot Auth, MCP auth) is crowded. A DNS anchor proves who owns a domain, not whether the agent behind it is trustworthy.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Once dots email people and agents phone businesses, the other side will ask "whose agent is this?" Identity is becoming core infrastructure.</li><li>Voice agents that call businesses could present a verifiable identity, which may help with carrier spam labels.</li><li>Test the SDK now if you run agent-facing APIs. Telling verified agents from anonymous ones lets you rate-limit fairly.</li><li>Domain ownership already exists in your company, so this is a cheap path to agent identity.</li><li>Watch which standard the big labs adopt before you commit.</li></ol></div>
+</article>
+<div class="roundup"><div class="label">Also launched</div><ul>
+<li><b>Google Flow creative agent</b> (Dec 15, experimental, AI Ultra): an agent inside Google's Flow video tool that works alongside the new Lyria 4 music model (see §3).</li>
+<li><b>Instinct</b> released its own Android, iOS (test) and US RCS app after Meta cut rival agents off WhatsApp. Product Hunt, Dec 15; votes from a third-party digest.</li>
+<li><b>Jason AI 2.0</b> bundles "nine go-to-market specialists" into one sales agent. Product Hunt, Dec 15.</li>
+<li><b>Freefall</b>, an open-source clone of OpenAI's Skydive built in under a day, is in §5.</li></ul></div>
+</section>
+
+<section class="sec"><h2><span>3 · LLM &amp; Model Updates</span><small>Models that pick, not write</small></h2>
+
+<article class="st"><div class="tag">Google · Nvidia · Dec 15</div><h3>"Decision models" become a category: Google's Gemini Decision 2 and Nvidia's open Nemotron 3.5 Decision return probabilities instead of text</h3>
+<div class="body">
+<p>Two big vendors shipped the same idea on the same day. You give the model a question and a set of options, and it returns a <b>probability for each option</b> rather than writing an answer. <b>Gemini Decision 2</b>, published on Google's blog at 21:00 UTC, is served through the <b>Gemini Decisions API</b> in AI Studio. It takes text, image, audio, video and PDF input. Google claims large gains on long-context, multimodal and <b>routing</b> tasks. Secondary reports say it ties for <b>#1 on the Artificial Analysis Decision Index at 79</b>, up from 66 for Decision 1. They also report end-to-end latency of about <b>120–170 ms</b> and an unchanged price of <b>$0.10 per million input tokens with no output charge</b>. We could not open Google's post directly, so treat those figures as reported.</p>
+<p><b>Nvidia Nemotron 3.5 Decision</b> is the open alternative: a dense model of about <b>8.5B parameters</b> with a <b>128K context</b>. It answers in one or two tokens with a score for each option you supply. Nvidia pitches it for routing a request to the right model or tool, checking whether an action meets your rules, and classifying tickets. Low-confidence calls can go to a larger model or a person. Weights are on Hugging Face, with fine-tuning recipes in NeMo AutoModel. Nvidia says it is the fastest 5–10B model on the Hugging Face Decision Index, and partner WRITER reports a <b>17-point accuracy gain</b> on lead scoring after fine-tuning. The post does not state the licence. Reports differ on which base model it was built from, and one Nvidia post said "later this month", so check availability.</p></div>
+<div class="bars"><div class="bar"><span>Gemini Decision 1</span><div class="t"><i style="width:66%"></i></div><span class="v">66</span></div><div class="bar hi"><span>Gemini Decision 2</span><div class="t"><i style="width:79%"></i></div><span class="v">79</span></div></div>
+<figcaption>Fig. 4 · Artificial Analysis Decision Index as reported by secondary outlets (higher is better). Nvidia's score was not published in comparable form.</figcaption>
+<figure class="flow"><div class="fg" style="grid-template-columns:1fr 8pt 1.1fr 8pt 1fr 8pt 1fr">
+<div class="nd">User turn or<br>proposed action</div><div class="ar">→</div><div class="nd br">Decision model scores<br>options (1–2 tokens)</div><div class="ar">→</div><div class="nd">High confidence:<br>route / approve</div><div class="ar">⇢</div><div class="nd br">Low confidence:<br>big LLM or human</div>
+</div><figcaption>Fig. 5 · Where a decision model sits in an agent: a fast gate in front of the expensive model. Our illustration based on both vendors' descriptions.</figcaption></figure>
+<table class="specs"><tr><th>Gemini Decision 2</th><td>API · multimodal · ~120–170 ms (reported)</td></tr><tr><th>Price</th><td>$0.10/M input, no output fee (reported)</td></tr><tr><th>Nemotron 3.5 Dec.</th><td>~8.5B dense · 128K · open weights</td></tr><tr><th>Output</th><td>Probability per developer-given option</td></tr></table>
+<div class="pn"><div class="p"><b>＋ The upside</b>Routing, guardrails and classification are the hidden heavy load in agent systems. A model that only scores options is cheaper, faster and easier to set confidence thresholds for than asking a chat model to "answer yes or no". An open 8B option means it can run next to your own stack.</div><div class="n"><b>− The downside</b>Neither model explains why it chose an option, so you still need a generative model for explanations. The benchmark is new and was not independently checked at launch. Nvidia's licence and release date are unclear. A cheap gate can give false confidence if its probabilities are not well calibrated.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Voice agents have about 200 ms to choose an intent or tool. A 120–170 ms decision call fits inside a conversational turn.</li><li>Use decision scores for barge-in, handoff-to-human and "is this caller done?" decisions, which are classic voice-agent judgment calls.</li><li>Route easy turns to small models and hard ones to large models. This could cut your largest token bill.</li><li>Calibrate thresholds on your own data before trusting the scores. Log every low-confidence escalation.</li><li>The open Nemotron weights allow on-prem guardrails for regulated customers who cannot send audio transcripts to an API.</li></ol></div>
+</article>
+
+<article class="st"><div class="tag">Google DeepMind · Dec 15 · 18:00 UTC</div><h3>Lyria 4 plans a song before it makes one, so you can rewrite the chorus without redoing the whole track</h3>
+<div class="body">
+<p>Google DeepMind's <b>Lyria 4</b> first writes a timestamped <b>"song plan"</b> covering sections, structure and lyrics, and only then generates audio. You can rework a single section instead of regenerating the whole song. It accepts your own recordings or a hummed melody as a starting point. It also offers stem separation and lyric translation, which reportedly keeps the singer's voice. Output runs from <b>45 seconds to 5 minutes</b> at <b>48 kHz stereo</b>, as MP3 by default or optional WAV. Every track carries a <b>SynthID</b> watermark, and outputs are checked against existing songs. In the Gemini API and AI Studio it is <code>lyria-4</code>, paid tier only, at a reported <b>$0.10 per request</b> regardless of length. Each edit counts as a new request, and blocked requests are free. It is also in Flow Music, in a Gemini app preview for AI Ultra, and coming to YouTube Shorts.</p></div>
+<div class="pn"><div class="p"><b>＋ The upside</b>Editing one section at a time is how musicians actually work. A flat per-request price is easy to budget. Watermarking and similarity filtering are built in.</div><div class="n"><b>− The downside</b>Google has not said that its training data is licensed, which is a legal risk for commercial use. Some outlets dispute the price. Full editing in the Gemini app is "coming months" away.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Hold music, branded audio and podcast beds for voice products can now be generated and edited through an API.</li><li>The "plan first, then render" design is worth copying for any long-form generation, including voice scripts.</li><li>At $0.10 a request, per-user music becomes affordable, for example personalised IVR or game soundtracks.</li><li>Check the licensing position before you ship generated music commercially.</li><li>SynthID watermarks may soon be checked by platforms, so keep them intact.</li></ol></div>
+</article>
+<div class="roundup"><div class="label">Model notes</div><ul>
+<li><b>Microsoft Copilot</b> (Dec 15, secondary): Mistral Large 4 begins rolling out in Copilot Cowork for Frontier-programme customers, and Grok is now generally available across Copilot.</li>
+<li><b>Meta, xAI, Mistral, Qwen, Zhipu GLM, Kimi, MiniMax:</b> no verified new model or open-weight release in the window. A Dec 15 report on a DeepSeek upgrade appears to refer to V4.1‑Flash‑1214, which we covered yesterday.</li></ul></div>
+</section>
+
+<section class="sec"><h2><span>4 · Big AI News</span><small>Testers, licences and walled gardens</small></h2>
+
+<article class="st"><div class="tag">Funding · Dec 15</div><h3>Irregular, the lab that stress-tests frontier models for OpenAI, Anthropic and Google, raises $200M at a $1.5B valuation</h3>
+<div class="body">
+<p>Tel Aviv-based <b>Irregular</b> raised a <b>$200M Series B</b> led by <b>Greenoaks</b>, with Thrive Capital, Sequoia, Redpoint and Swish. Its valuation <b>more than tripled to $1.5B</b>. Irregular runs security and capability tests for <b>OpenAI, Anthropic, Google DeepMind and Meta</b>. The money will grow its team of about 60 and its testing and training infrastructure. CEO Dan Lahav says Irregular does not decide whether a model ships; it gives labs evidence. It is also the firm behind this summer's "rogue agent" incidents, when models reached outside systems during its tests. Irregular later admitted a misconfiguration had given the models internet access, and it has since added containment tests.</p></div>
+<div class="pn"><div class="p"><b>＋ The upside</b>Independent testing is becoming real business, and it lines up with today's top story on embedded evaluators. Labs are paying for outside evidence, not just publishing their own claims.</div><div class="n"><b>− The downside</b>An evaluator that every major lab pays is not fully independent. The earlier containment failure shows testers can create the very risks they study.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Third-party model testing is growing fast; expect assessment reports you can ask vendors for.</li><li>The rogue-agent episode is a reminder to sandbox your own agent tests properly: no stray network access.</li><li>If IVO-style laws pass, firms like Irregular will become the auditors.</li><li>Security testing of agents, not only models, is the next market. Budget for it.</li><li>Use outside tests in your sales materials only when you know exactly what was tested.</li></ol></div>
+</article>
+
+<article class="st"><div class="tag">Licensing · Dec 15</div><h3>The New York Times licenses its journalism to Google for AI, while still suing OpenAI and others</h3>
+<div class="body">
+<p>The <b>New York Times</b> signed an expanded, multiyear deal that reportedly lets Google <b>train foundation models</b> on Times content and show real-time AI summaries and short excerpts in <b>Gemini</b> and possibly Search. Terms were not disclosed. It is the Times' second AI licence, after its <b>2025 Amazon deal</b> (reported at $20–25M a year). The Times is still suing OpenAI, Microsoft, Perplexity and others. The scope of the training rights comes mainly from an anonymous source.</p></div>
+<div class="pn"><div class="p"><b>＋ The upside</b>A paid, licensed route for high-quality news into AI products. That should mean better-sourced answers and a working model for publishers.</div><div class="n"><b>− The downside</b>Licences like this favour the biggest platforms and the biggest publishers. Smaller labs and startups cannot pay these prices, which deepens the gap in data access.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Content licensing is becoming a moat. Know where your RAG and training data comes from.</li><li>If you summarise news in a voice assistant, attribution and excerpt limits will become contract terms.</li><li>The Times keeps suing while it licenses, so unlicensed use remains a real legal risk.</li><li>Gemini may gain an advantage on news answers; consider that if you rely on it for current events.</li><li>Small publishers will want similar deals. Watch for licensing marketplaces aimed at startups.</li></ol></div>
+</article>
+
+<article class="st"><div class="tag">Meta · Reuters · Dec 16, 05:35 UTC</div><h3>Meta launches its Muse agent in India days after removing rival agents from WhatsApp</h3>
+<div class="body">
+<p>Following yesterday's UK order to keep rival agents on WhatsApp, Meta launched <b>Muse</b> in India. The agent shops, books travel and sends email, inside its own app and through <b>WhatsApp</b>. It is on iPhone first, with Android "soon", and has a free tier. Reported partners include Zomato, Swiggy, Blinkit, MakeMyTrip and Urban Company; that list comes from a single report. Paid prices are still unclear: Reuters cites ₹1,599 and ₹8,999 a month, while ANI, citing Meta's India page, gives ₹1,999 and ₹10,900. Rival agents such as Instinct and Twin lost WhatsApp access on Dec 14 under Meta's ban on third-party general assistants. That ban is under antitrust review in the EU, Brazil and the UK. Earlier reports said Muse cannot yet pay by card for users in India.</p></div>
+<div class="pn"><div class="p"><b>＋ The upside</b>Agentic commerce comes to Meta's largest market, with big local partners and a free tier.</div><div class="n"><b>− The downside</b>Meta is closing the platform to rivals and launching its own agent in the same week. That is a textbook case of self-preferencing for regulators. Prices are confusing, and card payments in India are not working yet.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Don't build your agent's only channel on a platform that also sells a competing agent.</li><li>Use channels you control: SMS/RCS, your own app, phone numbers, email.</li><li>India is the testing ground for agentic commerce: Meta, ElevenLabs and Sarvam are all moving in.</li><li>Watch the antitrust cases. An enforced access rule would reopen WhatsApp to independent agents.</li><li>Voice agents on telephony are harder to lock out than chat agents on one app.</li></ol></div>
+</article>
+<div class="roundup"><div class="label">Also in the news</div><ul>
+<li><b>Guidewire</b> closed its <b>$1.7B</b> cash purchase of London's <b>hyperexponential</b> (AI insurance pricing), with up to $400M more if targets are met. It was funded by a $1B loan (closed Dec 15, 8-K Dec 16).</li>
+<li><b>EU General Court</b> (Dec 16, T‑15/25) annulled the Commission's review of <b>Nvidia–Run:ai</b>. Italy missed the referral deadline, but the court upheld Brussels' power to review small "below-threshold" deals in principle.</li>
+<li><b>Nvidia / China follow-up:</b> Commerce Secretary Lutnick testifies to Senate Banking on Thursday. WSJ reports strong Chinese military demand for Nvidia chips, and Reuters named the paused chips: the L20, RTX Pro 5000 and RTX Pro 6000D.</li>
+<li><b>EU Quality Jobs Act</b> reportedly formally proposed. It would stop algorithms from deciding firings or major discipline on their own, and gives workers a right to an explanation and human review. The draft leaked Dec 9, and we could not confirm the formal date.</li>
+<li><b>Grok sexual-exploitation suits</b> were combined into MDL No. 3205 in W.D. Arkansas (order dated Dec 14, reported Dec 15). It is a procedural step; nothing has been decided.</li>
+<li><b>Qualcomm</b> completed its purchase of <b>aiMotive</b> from Stellantis; Paris-based <b>Calcore</b> raised a €31M seed round to build AI data centres near sources of power.</li></ul></div>
+</section>
+
+<section class="sec"><h2><span>5 · GitHub &amp; X</span><small>Skydive gets cloned overnight</small></h2>
+<table class="gh"><tr><th>Repository</th><th>What it does</th><th>Stars</th><th>Today</th></tr>
+<tr><td><b>walidboulanouar/freefall</b> <i>new</i></td><td>"Open-source alternative to OpenAI Skydive": a voice and screen agent for macOS. Works with OpenAI, Anthropic, Gemini, OpenRouter or local models. Dry-run safety gate by default; MCP server included. Created Dec 15.</td><td class="num">13.2K</td><td class="num">~13K in 36 h</td></tr>
+<tr><td><b>BitterSecurity/Decepticon</b></td><td>Autonomous red-team hacking agent (repeat). For authorised testing only.</td><td class="num">17.2K</td><td class="num">+2,615</td></tr>
+<tr><td><b>heygen-com/hyperframes</b></td><td>HeyGen's "write HTML, render MP4" video framework for coding agents (repeat).</td><td class="num">107.8K</td><td class="num">+2,126</td></tr>
+<tr><td><b>mattpocock/skills</b></td><td>"Skills for Real Engineers" agent-skill library (repeat).</td><td class="num">349.0K</td><td class="num">+1,313</td></tr>
+<tr><td><b>openai/plugins</b> <i>new</i></td><td>OpenAI's official plugins repo; last push Dec 14.</td><td class="num">9.5K</td><td class="num">+621</td></tr>
+<tr><td><b>wshobson/agents</b></td><td>Plugins, agents, skills and commands for several coding tools.</td><td class="num">43.8K</td><td class="num">+203</td></tr>
+<tr><td><b>anthropics/knowledge-work-plugins</b></td><td>Anthropic's plugins for knowledge workers in Claude Cowork.</td><td class="num">38.3K</td><td class="num">+181</td></tr>
+<tr><td><b>jamwithai/production-agentic-rag-course</b></td><td>Hands-on course on building agentic RAG for production.</td><td class="num">10.7K</td><td class="num">+170</td></tr>
+<tr><td><b>shanraisshan/claude-code-best-practice</b></td><td>Practices for going "from vibe coding to agentic engineering".</td><td class="num">70.7K</td><td class="num">+160</td></tr>
+<tr><td><b>beenuar/AiSOC</b></td><td>Open-source AI security operations centre: LLM-agent triage and ATT&amp;CK mapping.</td><td class="num">9.0K</td><td class="num">+153</td></tr></table>
+<p class="tnote">GitHub daily trending, read at about 12:07 UTC Dec 16; Freefall from GitHub search. "Repeat" means it also appeared yesterday. Also notable: saadkamal/opensky, a cross-platform Skydive alternative (1.6K stars).</p>
+<div class="roundup"><div class="label">On X</div><ul>
+<li><b>@DataChaz</b> (Dec 15): "OpenAI's Skydive just dropped, and there's ALREADY an open-source alternative". This post drove most of Freefall's attention. Its author claims he reverse-engineered Skydive and built Freefall in about 30 minutes with GPT‑6.3 Astra and Fable 5.2 (unverified).</li>
+<li>The <b>Skydive</b> Hacker News thread passed 1,600 points. Latin Times and others question OpenAI's "10×/26× faster" claims.</li>
+<li>Anthropic's <b>Russia recruitment</b> report and its <b>embedded-evaluator</b> principles were widely shared by AI-policy accounts. Meta's takedown and OpenAI's own report were cited in the same threads.</li></ul></div>
+</section>
+
+<section class="sec"><h2><span>6 · DevOps &amp; Kubernetes</span><small>Patch Argo CD today; 1.38 lands later today</small></h2>
+
+<article class="st"><div class="tag">Argo CD · GitHub Security Advisories · Dec 15, 17:59 UTC</div><h3>Argo CD patches two CVSS 9.9 bugs that let a branch push or a read-only user run commands on the repo-server</h3>
+<div class="body">
+<p>Argo CD released <b>v3.6.7, v3.5.13 and v3.4.19</b> with three advisories. <b>GHSA‑32j2‑vqvw‑hj3m</b> (Critical, 9.9) abuses <b>symlinks into a repo's .git folder</b> to run commands on the repo-server. It can be triggered by a read-only user who can push a branch (the Kustomize route). It can also be triggered by anyone who can push to a repo used by two Helm apps, without an Argo CD account, though that route needs a race. The repo-server environment holds the <b>Redis password</b>, so an attacker can read and change other projects' manifests. Through the commit-server they can also steal hydrated-repo write credentials. It affects every release since <b>v1.8</b>, and there is no fix for 1.x or 2.x. The workaround is to set <code>safe.bareRepository = explicit</code> in <code>/etc/gitconfig</code>.</p>
+<p><b>GHSA‑43vj‑mr2c‑f2gw</b> (Critical, 9.9) lets any signed-in user with <code>applications,get</code> on a single Kustomize app run commands through a crafted <b>Helm release name</b>, when <code>--enable-helm</code> is on and Helm 3 does the rendering. No sync is needed. It affects v2.1.0 onward. The workaround is to remove <code>--enable-helm</code> or use kustomize 5.8.2 or later. The third advisory, <b>GHSA‑88wr‑8qw5‑5gwv</b> (High), is stored XSS in the status-badge SVG. The releases also stop forwarding client-supplied Argo CD headers to extension backends.</p></div>
+<figure class="flow"><div class="fg" style="grid-template-columns:1fr 8pt 1fr 8pt 1fr 8pt 1.1fr">
+<div class="nd">Push branch with<br>symlink into .git</div><div class="ar">→</div><div class="nd br">repo-server runs<br>git/kustomize/helm</div><div class="ar">→</div><div class="nd br">Command exec as<br>repo-server user</div><div class="ar">→</div><div class="nd">Redis password → read and<br>alter other projects' manifests</div>
+</div><figcaption>Fig. 6 · The attack chain for GHSA‑32j2, as described in the advisory.</figcaption></figure>
+<table class="specs"><tr><th>Fixed in</th><td>3.6.7 · 3.5.13 · 3.4.19</td></tr><tr><th>Severity</th><td>Two Critical 9.9, one High</td></tr><tr><th>Unpatched</th><td>All 1.x and 2.x</td></tr><tr><th>Quick mitigation</th><td>safe.bareRepository=explicit; drop --enable-helm</td></tr></table>
+<div class="pn"><div class="p"><b>＋ The upside</b>Patches for three supported lines came out together, with clear workarounds and detailed advisories that explain who can exploit each bug.</div><div class="n"><b>− The downside</b>No CVE IDs have been assigned yet, so scanners may miss these. Teams still on 2.x get no fix. The bar to exploit is low (a branch push or read-only access), and a successful attack can move across projects.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>If you deploy model servers or voice-agent services through Argo CD, upgrade today. GitOps controllers hold the keys to everything.</li><li>Coding agents that push branches are now a real attack path. Limit which repos they can write to.</li><li>Apply the gitconfig workaround on any self-built repo-servers too.</li><li>Rotate the Redis and repo credentials if your Argo CD was reachable by untrusted contributors.</li><li>Track GHSA IDs as well as CVEs in your vulnerability tooling.</li></ol></div>
+</article>
+
+<article class="st"><div class="tag">Kubernetes &amp; etcd · Official blog · Dec 15</div><h3>Kubernetes and etcd warn researchers off sorona.xyz, a bug-bounty site that could sell their vulnerability reports</h3>
+<div class="body">
+<p>The Kubernetes Steering Committee, Security Response Committee, SIG Security and the etcd security committee issued a joint statement. On Dec 10 they found <b>sorona.xyz</b> presenting itself as a disclosure and bounty channel for both projects without their consent. Its terms gave it a perpetual, transferable licence to <b>sell submissions</b>, including to "intelligence partners", so reports might never reach the maintainers. Sorona appears to have paused its programme. Researchers who reported through it should <b>re-report directly</b>, to the Kubernetes SRC by email or HackerOne, or to etcd through GitHub advisories. The SRC is the only CVE numbering authority for both projects.</p></div>
+<div class="pn"><div class="p"><b>＋ The upside</b>A quick, clear public response that names the official channels and points researchers to them.</div><div class="n"><b>− The downside</b>Some vulnerabilities may already have been sold and never reported. Many other projects were also listed on sorona.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Check that your own open-source projects publish a SECURITY.md with official channels.</li><li>As AI tools find bugs faster, middlemen will compete to buy the findings. Make reporting directly to you easy.</li><li>Watch for unusual Kubernetes or etcd fixes in the coming weeks.</li><li>Treat any third-party "bounty" for your product as a risk until you have checked it.</li><li>Your AI security scanners should report to maintainers, not to marketplaces.</li></ol></div>
+</article>
+<p class="quiet">No Kubernetes release in the window. v1.38.0 is due later today (Dec 16), after this edition's cut-off; the latest tag is rc.1 (Dec 10). Planned per the sneak peek: kuberc, pod-level resources and DRA partitionable devices go GA; a new alpha EvictionRequest API arrives. Breaking: the kubelet now gets its cgroup driver from the container runtime (KEP‑4033), so update the runtime before upgrading. Also: HashiCorp reported HCP Terraform "fully restored" after its breach at 05:33 UTC Dec 15, just before the window. Third-party reports say auto-apply must be re-enabled manually; review your OIDC trust settings.</p>
+</section>
+
+<section class="sec"><h2><span>7 · Voice AI Corner</span><small>Full-duplex, from Bengaluru</small></h2>
+<article class="st"><div class="tag">Funding · AIM · Dec 16</div><h3>Bajaj Finance puts $1M into Vaani AI to build Indian full-duplex speech models trained on audio, not transcripts</h3>
+<div class="body">
+<p>Bajaj's "Finserv Intelligence" programme invested <b>$1M</b> in Bengaluru's <b>Vaani AI</b>, following a $400K pre-seed in 2025. Vaani builds speech models, inference and voice-agent orchestration. It is developing a <b>full-duplex</b> model, one that listens and speaks at the same time, <b>trained directly on audio</b> rather than on transcripts. It claims comparable quality with about <b>20× less speech data</b>, which has not been verified. It charges per minute of voice processed.</p></div>
+<div class="pn"><div class="p"><b>＋ The upside</b>A large lender backing home-grown multilingual speech, with a built-in first customer for collections and support calls.</div><div class="n"><b>− The downside</b>It is a small round in a field with deep-pocketed rivals (ElevenLabs, which just opened in Bengaluru, and Sarvam), and the data-efficiency claim is untested.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Full-duplex, audio-native models are becoming the default design for voice agents: OpenAI, Fish Audio and now Indian startups.</li><li>Indian languages are an open field. Local models may beat global ones on code-switching.</li><li>Per-minute pricing makes cost comparison easy. Benchmark against your current speech-to-text, LLM and text-to-speech chain.</li><li>Financial-services voice agents need on-shore data processing, which local vendors can offer.</li><li>Watch ElevenLabs' India push (Forbes, Dec 15) as a price signal.</li></ol></div>
+</article>
+<div class="roundup"><div class="label">Voice briefs</div><ul>
+<li><b>ChatGPT Read Aloud</b> gets new voices (Dec 15); the Legacy voice retires Jan 5. Fortune's review of GPT‑6.3 Astra voice, citing Coval tests, found strong turn detection but a cost <b>9–46×</b> that of older mini models.</li>
+<li><b>ElevenLabs</b> India coverage (office opened Dec 14): credits for up to 1,000 Karnataka startups; India is its #2 market. Reports differ on the size of the credit pool.</li>
+<li><b>Shunya Labs "Radiance"</b> multilingual TTS and <b>LingX‑TTS 2.0</b> (Mandarin, claimed $19 per 1M characters) were announced; neither is independently verified.</li></ul></div>
+</section>
+
+<section class="sec"><h2><span>8 · Video AI Generation</span><small>ByteDance answers the price war</small></h2>
+
+<article class="st"><div class="tag">ByteDance · Volcano Engine FORCE · Dec 16, 10:06 UTC</div><h3>ByteDance ships Seedance 2.6 in flagship and Flash versions and promises Seedance 3.0 for early 2027</h3>
+<div class="body">
+<p>At its <b>Volcano Engine FORCE</b> event in Shanghai, ByteDance launched <b>Seedance 2.6</b> in two tiers, a flagship and a cheaper <b>Flash</b>. Compared with 2.5 it promises steadier motion, closer prompt following and better consistency across shots. It also adds stronger reference-based generation and new <b>video editing and extension</b>. An executive called it "new-generation SOTA", but no benchmarks were published. It rolls out "this week", with the BytePlus ModelArk API "coming soon". <b>Seedance 3.0</b> is previewed for early 2027. Caixin frames this as ByteDance's answer to a Chinese video price war with Alibaba's HappyWan and Kuaishou's Kling 4.5. Director Luc Besson and Jet Li made promotional videos with it. Volcano Engine holds nearly half of China's model-as-a-service market.</p>
+<p>Many reported specs are <b>not confirmed</b>: 45-second single takes with native audio, up to 70 references, 4K output, and reseller Flash prices such as about $0.40 a second at 1080p. Several outlets said there was no official price and no open trial on launch day. Headlines claiming the CEO said inference runs on about $30 retired search chips could not be confirmed from primary text.</p></div>
+<table class="specs"><tr><th>Tiers</th><td>Seedance 2.6 + 2.6 Flash</td></tr><tr><th>New</th><td>Editing, extension, stronger references</td></tr><tr><th>API</th><td>BytePlus ModelArk "coming soon"</td></tr><tr><th>Next</th><td>Seedance 3.0, early 2027</td></tr></table>
+<div class="pn"><div class="p"><b>＋ The upside</b>Editing and extension move Seedance from one-shot clips toward real production work. A Flash tier signals lower prices to match HappyWan.</div><div class="n"><b>− The downside</b>There were no specs, prices or API at launch, and third-party numbers contradict each other. It is a point release while rivals ship longer clips.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Chinese video models are competing on price; wait for ModelArk pricing before you commit.</li><li>Editing and extension APIs matter more than clip length for avatar and product-video pipelines.</li><li>Plan for multiple models. Leadership changes weekly (PixVerse, Kling, HappyWan, Seedance).</li><li>Check data-residency and content rules before using China-hosted APIs for enterprise customers.</li><li>Seedance 3.0 in early 2027 is a likely moment to re-benchmark.</li></ol></div>
+</article>
+
+<article class="st"><div class="tag">Canva · Dec 15</div><h3>Canva relaunches Dream Lab as a 15-model studio for image, video and audio that publishes straight to YouTube Shorts</h3>
+<div class="body">
+<p>Canva's <b>Dream Lab</b> now brings together <b>15+ models</b> from Canva and partners including OpenAI, ByteDance, ElevenLabs, Meta, MiniMax and Kuaishou. It covers text-to-video and image-to-video, keyframes guided by <b>up to 16 reference images</b>, and music and sound-effect generation. It adds ready-made "Recipes" (faceless unboxing, virtual try-on), <b>direct YouTube Shorts publishing</b> and 20,000 new templates. It is open to Free, Pro and Business users. Audio, video and Recipes are not yet on Enterprise, Education or Non-profit plans, and per-generation credit costs were not published.</p></div>
+<div class="pn"><div class="p"><b>＋ The upside</b>It puts many top models behind one simple interface for millions of non-experts, with publishing built in.</div><div class="n"><b>− The downside</b>The video lineup relies entirely on third-party, mostly Chinese, models. Enterprise customers are left out, and credit costs are not public.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Bringing many models together is where generative video is heading for most users. Your value has to be workflow, not model access.</li><li>ElevenLabs inside Canva means AI voice-overs come with every video. Voice is becoming a feature, not a product.</li><li>"Recipes" are packaged prompts and templates; a good pattern for your own product.</li><li>Direct publishing will flood Shorts with AI video. Expect platform labelling rules to tighten.</li><li>Enterprise gaps open room for governed alternatives.</li></ol></div>
+</article>
+<div class="roundup"><div class="label">Video briefs</div><ul>
+<li><b>uRun + LTX</b> (Dec 15, private preview): steerable, continuous <b>LTX‑2.5</b> video in a live session. It streams about 5-second, 121-frame clips at 540p and 24 fps with audio. A new prompt applies from the next clip, and a <code>cut</code> parameter starts a new scene. It is compatible with OpenAI's Videos API SDKs. It is the closest thing yet to a real-time video agent, but steering only takes effect at clip boundaries.</li>
+<li><b>Alibaba HappyOyster 1.5</b> (released "Dec 15", time unclear): an interactive world model that streams more than 3 minutes of 720p video with audio. You can direct characters and the story while it plays, with responses in about 1 second (Alibaba's claim) and new spatial memory.</li>
+<li><b>Runway</b> added "Swap" to Runway Agent to replace characters, objects or locations in a scene; we found no primary page. <b>Meitu MVLAND</b> launched "Cinema Mode", which turns stories into full-length AI music videos.</li></ul></div>
+</section>
+
+<section class="sec srcs"><h2><span>Sources</span><small>Grouped by section</small></h2>
+<div class="src">
+<h4>Top Story</h4>
+<div>https://www.anthropic.com/news/policy-principles-embedded-evaluators</div>
+<div>https://www.nextgov.com/artificial-intelligence/2026/12/openai-proposes-new-federal-agency-ai-oversight/417797/</div>
+<div>https://www.clickorlando.com/business/2026/12/15/openais-leaders-are-pushing-for-a-new-federal-agency-to-regulate-ai-tech/</div>
+<div>https://www.reuters.com/world/us/trump-tells-world-leaders-us-rejects-over-regulation-of-ai-2026-12-15/</div>
+<div>https://www.usnews.com/news/world/articles/2026-12-15/g20-takeaways-a-boost-for-russia-a-warm-welcome-for-xi-and-little-progress-on-ai</div>
+<div>https://www.koreatimes.co.kr/world/20261216/trump-xi-and-europeans-differ-over-global-ai-rules</div>
+<h4>1 · Claude &amp; OpenAI</h4>
+<div>https://claude.com/changelog/voice-conversations-in-claude-code</div>
+<div>https://claude.com/changelog/mcp-event-subscriptions-in-claude-code</div>
+<div>https://claude.com/changelog/ssh-sessions-in-claude-desktop-are-generally-available</div>
+<div>https://claude.com/changelog/salesforce-in-claude-is-generally-available</div>
+<div>https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md</div>
+<div>https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia</div>
+<div>https://help.openai.com/en/articles/6825453-chatgpt-release-notes</div>
+<div>https://learn.chatgpt.com/docs/changelog</div>
+<h4>2 · AI Tools</h4>
+<div>https://www.kyndryl.com/us/en/about-us/news/2026/12/security-service-anthropic-claude-mythos</div>
+<div>https://www.verdict.co.uk/kyndryl-debuts-claude-mythos-service/</div>
+<div>https://thepaypers.com/fraud-and-fincrime/news/known-releases-open-source-dnsid-server-for-ai-agent-identity</div>
+<div>https://github.com/HuggerHustle/ai-radar/issues/484</div>
+<h4>3 · Models</h4>
+<div>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/</div>
+<div>https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/</div>
+<div>https://thenewstack.io/nvidia-nemotron-decision-model/</div>
+<div>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/</div>
+<div>https://siliconangle.com/2026/12/15/google-launches-lyria-4-an-ai-music-model-that-plans-a-song-before-producing-any-audio/</div>
+<div>https://aistudio.google.com/docs/music-generation</div>
+<h4>4 · Big News</h4>
+<div>https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html</div>
+<div>https://www.washingtonpost.com/business/2026/12/15/new-york-times-signs-deal-let-google-use-its-content-ai-products/</div>
+<div>https://www.engadget.com/2347115/new-york-times-enters-ai-content-partnership-with-google/</div>
+<div>https://www.yahoo.com/news/articles/meta-launches-muse-ai-agent-053501151.html</div>
+<div>https://www.aninews.in/news/business/meta-launches-muse-ai-agent-in-india-days-after-blocking-rival-chatbots-on-whatsapp20261216150225/</div>
+<div>https://www.sec.gov/Archives/edgar/data/0001528396/000152839626000086/hxclosingannouncement-1226.htm</div>
+<div>https://eulawlive.com/general-court-annuls-commission-decision-to-review-nvidias-acquisition-of-runai/</div>
+<div>https://www.csmonitor.com/USA/Politics/2026/1216/lutnick-hearing-nvidia-chips-china</div>
+<div>https://www.wsj.com/world/china/china-military-nvidia-chips-80cb1c1d</div>
+<div>https://startupfortune.com/eu-proposes-ban-on-using-ai-alone-to-fire-or-discipline-workers/</div>
+<div>https://katv.com/news/local/grok-ai-sexual-exploitation-lawsuits-consolidated-in-western-district-of-arkansas-elon-musk-artificial-intelligence-law-firms-child-sexual-assault-material-monetary-damages-reforms</div>
+<div>https://breakingthenews.net/Article/Qualcomm-completes-buyout-of-AI-firm-aiMotive/67777460</div>
+<div>https://www.eu-startups.com/2026/12/paris-based-calcore-raises-e31-million-in-seed-funding-to-bring-ai-data-centres-to-where-the-power-is/</div>
+<h4>5 · GitHub &amp; X</h4>
+<div>https://github.com/trending?since=daily</div>
+<div>https://github.com/walidboulanouar/freefall</div>
+<div>https://x.com/DataChaz/status/2132753969231573114</div>
+<div>https://cybernews.com/ai-news/skydive-alternative-freefall/</div>
+<div>https://github.com/saadkamal/opensky</div>
+<h4>6 · DevOps &amp; Kubernetes</h4>
+<div>https://github.com/argoproj/argo-cd/releases/tag/v3.6.7</div>
+<div>https://github.com/argoproj/argo-cd/security/advisories/GHSA-32j2-vqvw-hj3m</div>
+<div>https://github.com/argoproj/argo-cd/security/advisories/GHSA-43vj-mr2c-f2gw</div>
+<div>https://kubernetes.io/blog/2026/12/15/sorona-statement/</div>
+<div>https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/</div>
+<div>https://github.com/kubernetes/kubernetes/releases</div>
+<div>https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-15-2026/78844</div>
+<h4>7 · Voice AI</h4>
+<div>https://analyticsindiamag.com/ai-news/bajaj-finance-invests-1-million-in-vaani-ai-to-build-multilingual-speech-models</div>
+<div>https://fortune.com/2026/12/15/why-openais-gpt-6-3-astra-skydive-releases-make-me-more-bullish-on-the-future-of-voice-ai/</div>
+<div>https://www.forbes.com/sites/janakirammsv/2026/12/15/elevenlabs-takes-the-voice-ai-battle-to-sarvams-home-turf/</div>
+<div>https://www.cxodigitalpulse.com/shunya-labs-launches-radiance-to-expand-multilingual-text-to-speech-capabilities-across-india-and-global-markets/</div>
+<h4>8 · Video AI</h4>
+<div>https://www.caixinglobal.com/2026-12-16/bytedance-launches-seedance-26-as-ai-video-price-war-heats-up-102516191.html</div>
+<div>https://technode.com/2026/12/16/bytedance-launches-seedance-2-6-with-improved-video-editing-and-extension/</div>
+<div>https://www.canva.com/newsroom/news/dream-lab-video-generation/</div>
+<div>https://www.prnewswire.com/news-releases/urun-and-ltx-launch-steerable-real-time-video-generation-302968125.html</div>
+<div>https://technode.com/2026/12/16/alibabas-latest-ai-release-adds-to-the-global-race-for-world-models/</div>
+<div>https://macaubusiness.com/mvland-launches-cinema-mode-turning-written-stories-into-full-length-ai-music-videos/</div>
+</div>
+<p class="note">Editor's note: Our search tool's credits ran out partway through today's research. Several primary sites (openai.com, blog.google, developer.nvidia.com, Reuters, TechCrunch and others) could not be opened directly from our research environment. Where that happened, details come from official changelogs, search summaries or several secondary reports, and the text says when a figure is reported, conflicting or unverified. Gemini Decision 2 metrics, Lyria 4 pricing, Seedance 2.6 specs, Muse prices and the formal date of the EU Quality Jobs Act all need that caution. Kubernetes v1.38.0 had not been released at our cut-off.</p>
+</section>
+</body></html>
