@@ -1,0 +1,319 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>↓: AI Daily — Friday, December 18, 2026</title>
+<style>@page { size: Letter; margin: 0.5in 0.5in 0.6in 0.5in; background:#fbf8f1; }
+:root { --ink:#16130f; --paper:#fbf8f1; --rule:#16130f; --accent:#a3260f; --mute:#6a6359; --green:#2f6b3a; }
+* { box-sizing:border-box; }
+html,body { background:var(--paper); }
+body { font-family:"DejaVu Serif","Liberation Serif",serif; font-size:8.7pt; line-height:1.4; color:var(--ink); margin:0; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+code { white-space:nowrap; font:7.6pt "DejaVu Sans Mono",monospace; background:#efe8d8; padding:0 2px; }
+.mast { text-align:center; border-bottom:3px double var(--rule); padding-bottom:6pt; margin-bottom:5pt; }
+.mast .kicker { font:700 7pt "Liberation Sans",sans-serif; letter-spacing:.22em; text-transform:uppercase; color:var(--accent); }
+.mast h1 { font:700 46pt "DejaVu Serif",serif; letter-spacing:-.02em; margin:2pt 0 0; line-height:1; }
+.mast h1 span { color:var(--accent); }
+.edition { display:flex; justify-content:space-between; border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); padding:3pt 2pt; margin-bottom:9pt; font:700 7.2pt "Liberation Sans",sans-serif; letter-spacing:.1em; text-transform:uppercase; }
+.label { font:700 6.8pt "Liberation Sans",sans-serif; letter-spacing:.18em; text-transform:uppercase; color:var(--accent); margin-bottom:2pt; }
+.top { display:grid; grid-template-columns:1.6fr 1fr; gap:14pt; border-bottom:2px solid var(--rule); padding-bottom:10pt; margin-bottom:8pt; }
+.top h2 { font:700 20pt "DejaVu Serif",serif; line-height:1.08; margin:0 0 6pt; letter-spacing:-.01em; }
+.topart .body p:first-child::first-letter { font:700 26pt "DejaVu Serif",serif; float:left; line-height:.9; margin:2pt 3pt 0 0; color:var(--accent); }
+.box { background:var(--ink); color:var(--paper); padding:10pt 11pt; align-self:start; }
+.box .label { color:#f0b429; }
+.box h3 { font:700 12.5pt "DejaVu Serif",serif; margin:0 0 6pt; }
+.box ol { margin:0; padding-left:13pt; }
+.box li { margin-bottom:5pt; font-size:8pt; line-height:1.32; }
+.box li b { color:#f0b429; }
+.toc { font:700 6.8pt "Liberation Sans",sans-serif; letter-spacing:.1em; text-transform:uppercase; color:var(--mute); text-align:center; margin-bottom:10pt; }
+.sec { margin-bottom:10pt; }
+.sec > h2 { font:700 10pt "Liberation Sans",sans-serif; letter-spacing:.2em; text-transform:uppercase; border-top:3px solid var(--rule); border-bottom:1px solid var(--rule); padding:3pt 0; margin:0 0 8pt; display:flex; justify-content:space-between; break-after:avoid; }
+.sec > h2 small { font-weight:400; letter-spacing:.06em; color:var(--mute); text-transform:none; font-size:8pt; }
+article.st { border-bottom:1px solid #cfc7b6; padding-bottom:9pt; margin-bottom:9pt; }
+.tag { font:700 6.4pt "Liberation Sans",sans-serif; letter-spacing:.1em; text-transform:uppercase; color:var(--mute); break-after:avoid; }
+article h3 { font:700 13pt "DejaVu Serif",serif; line-height:1.15; margin:1pt 0 4pt; break-after:avoid; }
+.st .body { column-count:2; column-gap:16pt; column-rule:1px solid #ddd5c4; }
+.body p { margin:0 0 4pt; text-align:justify; hyphens:auto; }
+table.specs { width:100%; border-collapse:collapse; margin:4pt 0 5pt; font:7.4pt "Liberation Sans",sans-serif; break-inside:avoid; }
+table.specs tr { display:inline-table; width:49.5%; }
+table.specs th { text-align:left; width:34%; color:var(--accent); font-weight:700; letter-spacing:.04em; padding:1.5pt 4pt; border-bottom:1px dotted #bdb5a3; vertical-align:top; }
+table.specs td { padding:1.5pt 4pt; border-bottom:1px dotted #bdb5a3; }
+figure.flow { margin:5pt 0 6pt; padding:6pt; background:#f1ebde; border:1px solid #d8cfbd; break-inside:avoid; }
+.fg { display:grid; row-gap:4pt; align-items:center; }
+.nd { background:var(--paper); border:1.2px solid var(--ink); padding:3pt 4pt; font:700 6.8pt "Liberation Sans",sans-serif; text-align:center; line-height:1.2; border-radius:2pt; }
+.nd.br { border-style:dashed; color:var(--accent); border-color:var(--accent); }
+.ar { text-align:center; font:700 10pt "DejaVu Sans",sans-serif; color:var(--accent); }
+figcaption { font:italic 6.8pt "DejaVu Serif",serif; color:var(--mute); margin-top:4pt; }
+.pn { display:grid; grid-template-columns:1fr 1fr; gap:8pt; margin:5pt 0; break-inside:avoid; }
+.pn > div { padding:4pt 6pt; font-size:8pt; line-height:1.35; }
+.pn b { display:block; font:700 6.6pt "Liberation Sans",sans-serif; letter-spacing:.14em; text-transform:uppercase; margin-bottom:1.5pt; }
+.pn .p { border-left:3px solid var(--green); background:#eaf0e4; } .pn .p b { color:var(--green); }
+.pn .n { border-left:3px solid var(--accent); background:#f5e6e0; } .pn .n b { color:var(--accent); }
+.why { break-inside:avoid; font-size:8pt; }
+.why > b { font:700 6.6pt "Liberation Sans",sans-serif; letter-spacing:.14em; text-transform:uppercase; color:var(--accent); }
+.why ol { margin:2pt 0 0; padding-left:14pt; column-count:1; }
+.why li { margin:0 0 1.5pt; font-style:italic; }
+.topart .why, .topart .pn { font-size:8pt; }
+.roundup { background:#f1ebde; border-top:2px solid var(--accent); padding:6pt 9pt; margin:4pt 0 6pt; break-inside:avoid; }
+.roundup ul { margin:2pt 0 0; padding-left:12pt; } .roundup li { margin-bottom:3pt; font-size:8pt; }
+.quiet { font-style:italic; color:var(--mute); border-left:2px solid var(--accent); padding-left:6pt; margin:4pt 0 6pt; font-size:8pt; }
+table.gh { width:100%; border-collapse:collapse; font-size:7.8pt; margin:2pt 0 3pt; }
+table.gh th { font:700 6.4pt "Liberation Sans",sans-serif; letter-spacing:.1em; text-transform:uppercase; text-align:left; border-bottom:1.5px solid var(--rule); padding:2pt 3pt; }
+table.gh td { padding:2.4pt 3pt; border-bottom:1px dotted #bdb5a3; vertical-align:top; }
+table.gh td.num { font-family:"Liberation Sans",sans-serif; white-space:nowrap; color:var(--accent); font-weight:700; }
+.tnote { font:italic 7pt "DejaVu Serif",serif; color:var(--mute); margin:0 0 8pt; }
+.srcs { break-before:page; }
+.src { font:6.9pt "Liberation Sans",sans-serif; line-height:1.35; column-count:2; column-gap:14pt; word-break:break-all; }
+.src h4 { font:700 7pt "Liberation Sans",sans-serif; letter-spacing:.14em; text-transform:uppercase; margin:6pt 0 1.5pt; color:var(--accent); break-after:avoid; }
+.src div { margin:0 0 2pt; }
+.note { font:italic 7.2pt "DejaVu Serif",serif; color:var(--mute); margin-top:8pt; border-top:1px solid #cfc7b6; padding-top:4pt; }
+
+.bars { break-inside:avoid; margin:4pt 0 2pt; font:7pt "Liberation Sans",sans-serif; }
+.bar { display:grid; grid-template-columns:30% 1fr 13%; align-items:center; gap:4pt; margin:2pt 0; }
+.bar .t { height:8pt; background:#d8cfbd; position:relative; }
+.bar .t i { position:absolute; left:0; top:0; bottom:0; background:var(--ink); }
+.bar.hi .t i { background:var(--accent); }
+.bar .v { text-align:right; font-weight:700; }
+.box code { background:#3a332a; color:#f5ecd9; }
+
+.st figcaption{margin:0 0 5pt}
+.body ul { margin:0 0 4pt; padding-left:12pt; } .body li { margin:0 0 1.5pt; }
+</style>
+
+<body><header class="mast"><div class="kicker">All the AI news that fits the last 24 hours</div><h1><span>↓:</span> AI Daily</h1></header>
+<div class="edition"><span>Friday, December 18, 2026</span><span>Edition for Manohar · Last 24 hours</span><span>Window: Dec 17, 6:07 AM – Dec 18, 6:07 AM CT</span></div>
+
+<div class="top"><div class="tl"><div class="label">Top Story · Voice AI · Meta Superintelligence Labs · Thu, Dec 17</div>
+<h2>Meta opens Muse Realtime Voice to developers at 2 cents a minute, with near-top quality at about a third of rivals' price</h2>
+<article class="topart"><div class="body">
+<p>Meta has put <b>Muse Realtime Voice</b>, the speech-to-speech model behind its Muse assistant, on the <b>Meta Model API</b>. Before this, the model only ran inside Meta's own products. Now any developer can use it to build a voice agent. It is listed at <b>$0.02 per minute</b> of connected time, which works out to about <b>$1.20 an hour</b>. It is also available from day one through <b>LiveKit</b> and <b>Pipecat</b>, the two open frameworks most voice-agent teams already use.</p>
+<p>The design is built around <b>delegation</b>. The voice model handles the conversation itself and does a short burst of "fast thinking" before it speaks. When a request needs real reasoning or tool calls, it hands the job to a text backend, either Meta's <b>Muse Ember</b> models or <b>your own agent</b>, and keeps talking to the user while that runs. Results are added to the conversation on the next turn, so the model does not talk over the caller. Developers choose which kinds of query get delegated (for example account lookups or multi-step planning). They can also set how quickly the model replies after the user stops talking, pick from <b>200+ preset voices</b>, and carry conversation history over from earlier sessions.</p>
+<p>On the <b>Artificial Analysis Speech-to-Speech Index</b>, Meta reports a score of <b>87</b>, tied with Gemini 4 Live and behind only Gemini Live Duplex 1 (91), Phonic 1.1 (90), Gemini Live 1 (90) and Phonic 1 (89). The cost is what makes it stand out: <b>$1.41 per hour of input audio</b> with the Ember 1.0 Max backend, compared with $4.15 for Gemini 4 Live and $4.20 for Phonic. It was trained on 70+ languages, but Meta only recommends the <b>11 it has fully verified</b> for now.</p>
+<figure class="flow"><div class="fg" style="grid-template-columns:1fr 8pt 1.1fr 8pt 1.1fr 8pt 1fr">
+<div class="nd">Caller speaks<br>(LiveKit / Pipecat)</div><div class="ar">→</div><div class="nd br">Muse Realtime Voice<br>fast-think + reply</div><div class="ar">→</div><div class="nd">Delegation call →<br>Muse Ember or your agent</div><div class="ar">→</div><div class="nd br">Result spoken on<br>the next turn</div>
+</div><figcaption>Fig. 1 · Delegation flow, as described in Meta's post. The voice model keeps talking while the backend works. Our drawing.</figcaption></figure>
+<div class="bars">
+<div class="bar"><span>Gemini Live Duplex 1</span><span class="t"><i style="width:91%"></i></span><span class="v">91 · $8.12/h</span></div>
+<div class="bar"><span>Phonic 1.1 (High)</span><span class="t"><i style="width:90%"></i></span><span class="v">90 · $4.20/h</span></div>
+<div class="bar"><span>Gemini Live 1 (High)</span><span class="t"><i style="width:90%"></i></span><span class="v">90 · $3.59/h</span></div>
+<div class="bar hi"><span>Muse Realtime Voice</span><span class="t"><i style="width:87%"></i></span><span class="v">87 · $1.41/h</span></div>
+<div class="bar"><span>Gemini 4 Live (High)</span><span class="t"><i style="width:87%"></i></span><span class="v">87 · $4.15/h</span></div>
+<div class="bar"><span>Grok Voice 3.0</span><span class="t"><i style="width:86%"></i></span><span class="v">86 · $4.80/h</span></div>
+<div class="bar"><span>GPT-Live-1 (Astra, med)</span><span class="t"><i style="width:84%"></i></span><span class="v">84 · $5.83/h</span></div>
+</div>
+<figcaption>Fig. 2 · AA Speech-to-Speech Index and cost per hour of input audio, from Meta's chart (AA leaderboard as of Dec 16). Muse's score is from AA's private evaluation.</figcaption>
+<div class="pn"><div class="p"><b>＋ The upside</b>Near-top quality at roughly a third of the price changes the cost of a voice agent. For a phone agent, model cost can now be lower than telephony cost. Letting the backend be your own agent means you keep your tools and business logic. Launching with LiveKit and Pipecat support means teams can try it by changing a config, not rebuilding.</div><div class="n"><b>− The downside</b>The 2¢ list price charges for connected time, including silence, and reasoning tokens are billed on top. Only 11 languages are fully verified. You are tying your voice layer to Meta's API terms and roadmap. The benchmark score is Meta-reported from a private AA run, and real-world latency at scale has not been checked independently yet.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Benchmark Muse against your current speech-to-speech provider this week. At $1.20/hour, the savings on high-volume calls are large.</li><li>Use the delegation pattern even if you don't switch: put a fast voice model in front and a stronger agent behind it.</li><li>Model the silence billing. Long holds or IVR waits can make per-minute pricing cost more than per-token pricing.</li><li>Check the 11 verified languages against your markets before promising multilingual support.</li><li>Speech-to-speech prices are now falling quickly. Avoid long contracts with a single voice vendor.</li></ol></div>
+</article></div>
+<aside class="box"><div class="label">Today in 60 seconds</div><h3>The short version</h3><ol>
+<li><b>Muse Realtime Voice</b> opens to developers: $0.02/min, AA index 87, delegation to your own agent.</li>
+<li><b>Claude voice:</b> quick write dictation in any desktop app, live translation, 60 dictation and 50 voice languages.</li>
+<li><b>Claude Conjectures:</b> an open catalog of biology hypotheses found with Claude, plus up to $100M in grants.</li>
+<li><b>Claude Code 2.1.352:</b> <code>/code-review --stack</code>, permission rules on a single MCP tool parameter, 73 bug fixes.</li>
+<li><b>Zero data retention</b> with Enterprise Frontier Safeguards can now be passed on to your own customers (beta).</li>
+<li><b>Mistral 5 Flash &amp; Nano:</b> open-weight MoE models co-trained with Nvidia, 1M context; Nano fits on one H100.</li>
+<li><b>Thinking Machines</b> opens a limited preview of Inkling Interaction, a 410B full-duplex voice and video model.</li>
+<li><b>OpenAI:</b> first public-benefit impact report, Codex CLI 0.179.0, and a Newsweek class action filed.</li>
+<li><b>Chips:</b> Lutnick says a rule to disable smuggled AI chips found in China is weeks away.</li>
+<li><b>Kubernetes 1.38:</b> the whole workload-aware scheduling core (gang, topology, preemption) is now Beta.</li></ol></aside></div>
+
+<div class="toc">Inside · 1 Claude &amp; OpenAI · 2 AI Tools · 3 Models · 4 Big News · 5 GitHub &amp; X · 6 DevOps &amp; K8s · 7 Voice AI · 8 Video AI · Sources</div>
+
+<section class="sec"><h2><span>1 · New Claude &amp; OpenAI Features</span><small>Anthropic goes all-in on voice; OpenAI reports on itself</small></h2>
+
+<article class="st"><div class="tag">Anthropic · claude.com article + TechCrunch, MacRumors · Dec 17</div><h3>Claude learns to take dictation anywhere: quick write, live translation, and voice mode that does work while you talk</h3>
+<div class="body">
+<p><b>Quick write</b> (beta) is a system-wide dictation feature in the Claude desktop app for <b>Mac, Windows and Linux</b>. You click into any text field, hold a shortcut and speak, and the text appears in place. Claude cleans it up, so "meet at 3, actually make it 4" becomes "meet at 4". A <b>second shortcut</b> lets you tell Claude what you want instead, for example "tell him Thursday works but could we do 2?", and it drafts the reply. You can also select text and ask for a rewrite. It only listens while the key is held and takes no screenshots. It asks before reading unselected text on screen. Audio is not stored, but requests and cleaned-up text are saved, and they are not used for training unless flagged for safety review. It is on <b>Free, Pro, Max and Ultra</b> plans but <b>not Team or Enterprise</b> yet, and it does not work in terminals or password fields.</p>
+<p><b>Languages:</b> dictation goes from <b>23 to 60 languages</b> and voice mode from <b>15 to 50</b> on all plans (non-English in beta). <b>Live translation</b> (beta, iPhone and Android, Pro and up) lets two people share one phone while Claude translates each side out loud in any of the 50 voice languages. <b>Voice-mode tasks</b> (Pro, Max, Ultra, Team) let you ask Claude to build slides, write a document or update a spreadsheet and keep talking while it works. These follow this week's voice conversations in Claude Code.</p>
+<figure class="flow"><div class="fg" style="grid-template-columns:1fr 8pt 1fr 8pt 1fr 8pt 1fr">
+<div class="nd">Hold shortcut A<br>in any app</div><div class="ar">→</div><div class="nd br">Speech → cleaned text<br>typed in place</div><div class="ar">→</div><div class="nd">Hold shortcut B:<br>"draft a reply…"</div><div class="ar">→</div><div class="nd br">Claude drafts;<br>you review &amp; send</div>
+</div><figcaption>Fig. 3 · Quick write's two modes, from Anthropic's article.</figcaption></figure>
+<table class="specs"><tr><th>Quick write</th><td>Desktop, beta, Free→Ultra</td></tr><tr><th>Dictation</th><td>60 languages (was 23)</td></tr><tr><th>Voice mode</th><td>50 languages (was 15)</td></tr><tr><th>Live translation</th><td>Mobile, Pro+, beta</td></tr></table>
+<div class="pn"><div class="p"><b>＋ The upside</b>This puts Claude in direct competition with Wispr Flow, Superwhisper and Apple dictation, and it comes with an LLM editor built in. The privacy design (push-to-talk, no screenshots, audio not stored) is sensible. Voice tasks turn voice from a chat novelty into a way to give instructions.</div><div class="n"><b>− The downside</b>Enterprises, the customers who would pay most for it, cannot use it yet. Transcripts are still stored as text, which some IT teams will object to. Translation can make mistakes, and Anthropic says to double-check anything important. Desktop agents that type into every app are a new attack surface.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Users will soon expect to speak to any text box. Plan voice input for your own product's main fields.</li><li>The two-shortcut pattern (dictate vs. instruct) is a clean UX to copy for voice agents.</li><li>50-language voice mode raises the bar for multilingual support in consumer voice apps.</li><li>Live translation on a shared phone is a ready-made use case for field service, clinics and hotels.</li><li>Expect enterprise buyers to ask "where does the audio go?" Have your retention answer ready.</li></ol></div>
+</div></article>
+
+<article class="st"><div class="tag">Anthropic · anthropic.com/conjectures · Dec 17</div><h3>Claude Conjectures: Anthropic publishes the best of tens of thousands of AI-found biology hypotheses and offers up to $100M to test them</h3>
+<div class="body">
+<p>Anthropic's scientists have used Claude agents to search <b>public biological data</b>, such as genomes and protein databases, for patterns that do not fit current understanding. This produced <b>tens of thousands of candidate discoveries</b>. The company has now published the most promising <b>several hundred</b> as an open catalog. Each conjecture comes with its supporting evidence and a suggested experiment. Examples include marine-bacterium tubulins that may fold without the usual CCT chaperonin, spider and horseshoe-crab genes that may be assembled by splicing exons from <b>different chromosomes</b>, and a claim that most shark smell receptors belong to an overlooked GPR139-like family.</p>
+<p>Researchers can apply for funding to test them. Coverage reports <b>$120,000 in cash plus $100,000 in Claude credits</b> per funded project, with review opening in early January. Early partners include <b>Johns Hopkins, the University of Chicago, Indiana University Bloomington and IBE (CSIC-UPF)</b> in Spain. It follows September's reverse-transcriptase work, which led to a dispute over credit after a Stanford team and an outside researcher pointed to earlier, similar findings.</p>
+<div class="pn"><div class="p"><b>＋ The upside</b>Publishing hypotheses openly, instead of keeping them as private intellectual property, is a generous model. Experiments are the bottleneck in biology, and funding them directly targets it. It also shows a large-scale "agents generate, humans test" workflow.</div><div class="n"><b>− The downside</b>Most hypotheses will be wrong, and a flood of AI-made conjectures could distract labs. Credit disputes have already happened, and this could lead to more. The grants also bring more scientists onto Claude.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>"Generate many, rank, have humans check the best" is a design pattern that works outside biology too.</li><li>Every conjecture comes with its evidence. Copy that for any agent that gives recommendations.</li><li>Open catalogs give agents a good source to retrieve from. Consider publishing your own domain's catalog.</li><li>Expect research-agent products to compete on how they cite evidence, not on how fluent they sound.</li><li>Large-scale agent runs need cost controls. Budget tokens per hypothesis, not per task.</li></ol></div>
+</div></article>
+
+<article class="st"><div class="tag">Anthropic · Claude Code changelog · Dec 17</div><h3>Claude Code 2.1.352 reviews stacked branches, adds permission rules for a single MCP tool parameter, and fixes 73 bugs</h3>
+<div class="body">
+<p><b>Added:</b> <code>/code-review --stack</code> reviews a branch and the branches it is stacked on in one run, grouping findings by branch. With <code>--comment</code>, each finding goes to its own branch's PR. Settings can now set <b>deny/ask rules on one MCP tool parameter</b>, for example <code>mcp__github__create_pull_request(repo:acme*)</code>. There is a managed <code>pluginRedirects</code> setting to move users to vetted plugin copies, <code>/diff</code> tabs for multi-repo sessions, <b>fast mode on Claude Models on Google Cloud</b> for Opus 5.5 and the newest Fable, <code>OTEL_LOG_TOOL_NAMES</code>, and Rust support in the <code>/claude-api</code> skill. Claude Tag in Slack gets <code>!effort xhigh</code>-style effort control.</p>
+<p><b>Changed:</b> <code>/code-review</code> in <code>-p</code> and VS Code now hides nits on Opus 5.5 and Fable below max effort. Auto mode now blocks flagged recursive deletes even when an ask rule covers them. Artifacts can be up to <b>32 MiB</b>. Watch out for this: from <b>Jan 5, 2027</b>, paid subscriptions behind a proxy or custom CA will send some requests to paths under <code>/v1/messages/</code>, so proxy rules should match that prefix. Experimental XAA sign-in for MCP is removed. Among the <b>73 fixes</b>: <code>-p</code> results returning only the last part of the answer, sessions losing history on resume, worktree removal deleting mounted folders, and transcripts growing by gigabytes across compactions.</p>
+<div class="pn"><div class="p"><b>＋ The upside</b>Parameter-level MCP rules are the least-privilege control that security teams have been asking for. Stacked review matches how serious teams use Graphite-style workflows. Many data-loss bugs are fixed.</div><div class="n"><b>− The downside</b>The proxy path change will quietly break corporate setups that don't update their allowlists. Defaults keep moving (nits hidden, commands moved to the background), so CI scripts that read output need to be checked.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Add parameter-scoped MCP rules for risky tools such as PR creation, deploys and payments.</li><li>Update proxy rules to <code>/v1/messages*</code> before Jan 5.</li><li>Try <code>--stack</code> review if you ship stacked PRs.</li><li>Re-test any automation that parses <code>claude -p</code> output after this release.</li><li>Turn on <code>OTEL_LOG_TOOL_NAMES</code> to see which MCP tools your agents use most.</li></ol></div>
+</div></article>
+
+<article class="st"><div class="tag">Anthropic · Claude Platform release notes + article · Dec 17</div><h3>Companies building on Claude can now offer their own customers zero data retention through Enterprise Frontier Safeguards</h3>
+<div class="body">
+<p>Until now, zero data retention (ZDR) on frontier models came with a catch: Anthropic's safety monitoring needs data to catch misuse. <b>Enterprise Frontier Safeguards (EFS)</b> gets around this with automated safety checks that do not keep data. In a public beta, approved companies can now pass EFS-backed ZDR <b>on to their own eligible customers</b>. The platform company chooses whether it runs the storage and safety-case reviews itself or hands them to each customer. Each end customer gets a <b>User Profile</b>, and flagged <b>Safety Cases</b> are reviewed instead of raw logs. Anthropic says more than 100 partners helped design it, and it covers models such as Claude Fable 5.2.</p>
+<div class="pn"><div class="p"><b>＋ The upside</b>Regulated buyers in healthcare, finance and government often require ZDR. SaaS companies on Claude can now offer it without each end customer negotiating with Anthropic separately.</div><div class="n"><b>− The downside</b>It is a beta and requires approval. Platform companies take on new duties around safety-case review. It is not clear yet how the reviews work for customers spread across regions.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>If you sell to regulated customers, apply now. ZDR often decides whether you win the deal.</li><li>Decide early whether you or your customer owns safety-case review.</li><li>Map User Profiles to your tenant model before you onboard customers.</li><li>Voice agents in healthcare can now honestly answer "we keep nothing".</li><li>Update your DPA templates to describe the EFS flow.</li></ol></div>
+</div></article>
+
+<article class="st"><div class="tag">OpenAI · Public Benefit report; Codex changelog; election report · Dec 17</div><h3>OpenAI publishes its first public-benefit impact report, ships Codex CLI 0.179.0, and reports banning nearly 10,000 accounts for election abuse</h3>
+<div class="body">
+<p><b>Impact report.</b> OpenAI published the first of what it says will be annual reports since its 2025 restructuring into a public benefit corporation. It grades its own progress against four objectives: advancing the frontier, spreading the benefits widely, protecting individuals with humans in oversight, and growing responsibly. Coverage cites about <b>1.2 billion weekly users</b> in 180+ countries, with more than 90% using ChatGPT for free (one outlet wrote 2 billion, so treat the figure with care). The report also says OpenAI paused some training and delayed releases in 2026 for safety and security reasons. Separately, OpenAI said it banned <b>nearly 10,000 accounts</b> this year for election-interference attempts, mostly outside the US, and found one significant Iran-linked operation.</p>
+<p><b>Codex CLI 0.179.0</b> (Dec 17): <code>Ctrl+X o</code> focus mode hides both sidebars. It adds Vim-style transcript yanking, <b>pinned Cloud tasks</b>, open/reveal-file from the TUI, and MCP server autocomplete for <code>/mcp login</code>. Security fixes: retrying a command <b>without the sandbox now needs separate approval</b>, and read-only restrictions now apply through symlinks. HTTP connections are reused across model requests to cut latency.</p>
+<div class="pn"><div class="p"><b>＋ The upside</b>Self-graded reporting is better than none, and the user numbers help with market sizing. The Codex sandbox fixes close real escape routes.</div><div class="n"><b>− The downside</b>It is a self-assessment with no external audit, and the headline user figure is reported differently by different outlets. There was no new model or API feature in the window.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Over 90% free usage tells you where consumer AI value sits. Price your freemium tier with that in mind.</li><li>Update Codex to get the sandbox-escape fix.</li><li>Election-abuse reporting is now standard. Add abuse monitoring to any public-facing voice or text bot.</li><li>Expect enterprise RFPs to ask for vendors' impact reports.</li><li>Reusing HTTP connections is a quick latency win for your own agent loops too.</li></ol></div>
+</div></article>
+</section>
+
+<section class="sec"><h2><span>2 · New AI Tools</span><small>Mobile app builders and meeting agents</small></h2>
+<article class="st"><div class="tag">Lovable · lovable.dev/mobile-apps + TechCrunch · Dec 17</div><h3>Lovable now builds native iOS and Android apps from prompts, and handles app-store submission for you</h3>
+<div class="body">
+<p>The no-code AI builder now creates <b>native mobile apps</b> on every plan, not just web apps. You can convert an existing Lovable web app or start from scratch. The apps are built on <b>Expo and React Native</b>, so they use each phone's native interface components. Lovable puts the hard parts in one flow: backend, account setup, on-device testing, signing certificates, store listings with screenshots, privacy declarations, reviewer test accounts and submission. It <b>flags store requirements while you build</b>, and you can paste an App Store reviewer's rejection notes into Lovable so it fixes the issues. Mobile builds use normal credits, and a <b>first mobile app is free</b> (up to 20 credits) until the end of the year. It competes with Replit, which added mobile in January, and Rork. A rival, Anything, shut down this month after clashing with Apple.</p>
+<div class="pn"><div class="p"><b>＋ The upside</b>Store submission is where most first-time app makers give up, and Lovable automates it. Using React Native means real native apps, not wrapped websites.</div><div class="n"><b>− The downside</b>A flood of AI-built apps may slow store reviews, and Apple has already pushed back on vibe-coded apps. Complex native features (background audio, CallKit) may still need hand-written code.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>You can prototype a voice-agent companion app in a day and test it on a real phone.</li><li>Check for CallKit and background-audio support before using it for voice products.</li><li>Feeding reviewer rejection notes back into the builder is a useful loop to copy.</li><li>Expect app-store review times to get longer. Submit early.</li><li>Expo/React Native output means you can export the code and keep working on it yourself.</li></ol></div>
+</div></article>
+<div class="roundup"><div class="label">Also launched</div><ul>
+<li><b>Pocket</b> (TechCrunch, Dec 17) says it has sold <b>600K</b> AI recorder devices and reached a <b>$200M annual revenue run-rate</b>, up from $100M earlier this year. Software is 30–40% of revenue. It is getting ready to launch a work-automation agent.</li>
+<li><b>Kea by Heard Labs</b> topped Product Hunt (351 votes): agents that join your call and <b>do tasks while you talk</b>, instead of just taking notes. <b>Willow Notetaker</b> (255) does the opposite: notes with no visible bot.</li>
+<li><b>Paradev Cloud</b> (202) runs coding agents in sandboxed cloud workspaces. <b>Gleap 2</b> (171) turns support tickets into merged code. <b>Zots</b> (124) is an agent-to-agent messaging layer for parallel coding agents. <b>viewtower.ai</b> (138) syncs agent skills across a team as open source.</li></ul></div>
+</section>
+
+<section class="sec"><h2><span>3 · LLM &amp; Model Updates</span><small>Europe's strongest open weights yet</small></h2>
+<article class="st"><div class="tag">Mistral AI × NVIDIA · mistral.ai/news/mistral-5, Hugging Face cards, Artificial Analysis · Dec 17</div><h3>Mistral 5 Flash and Nano: open-weight MoE models with 1M context, co-trained with Nvidia, and the best open models made outside China</h3>
+<div class="body">
+<p>Mistral released two <b>open-weight preview</b> models, nicknamed the "NemoChonks". They are the first Mistral models <b>pretrained from scratch together with NVIDIA</b> through the Nemotron Coalition, on Nvidia's DSX AI Factory platform, with Mistral doing post-training. <b>Mistral 5 Flash</b> has <b>422.1B total / 24.1B active</b> parameters. <b>Mistral 5 Nano</b> has <b>95.2B total / 6.7B active</b> and fits on a <b>single H100 or H200</b> using MXFP4 weights. Flash needs 8×H100, 4×H200 or 2×B200. Both take text and image input, support tool calling and three reasoning levels (low/high/max), list 49 languages, and have a <b>1M-token context</b>.</p>
+<p><b>Architecture:</b> 512 routed experts with top-10 routing plus one shared expert, a "shortcut MoE" with a linear-attention hybrid, and multi-token prediction trained from scratch. It is served with 3-token MTP speculative decoding. Flash was trained on <b>30T tokens</b> using the Muon optimizer in MXFP8. <b>Scores:</b> Artificial Analysis gives Flash 40 and Nano 36, ranking them 3rd and 5th among open-weight models, behind Kimi K3.1 Pro (47) and DeepSeek V4.1 Flash 1214 (41). Flash leads open models on the <b>AA Cyber Index (65)</b>. Its weak spot is Terminal-Bench 4.1 (44.4 vs DeepSeek's 53.0). AA measured cost per Intelligence Index task at <b>$0.48 (Nano)</b> and <b>$0.83 (Flash)</b>. Reports say the licence has conditions attached, so read it before you deploy.</p>
+<figure class="flow"><div class="fg" style="grid-template-columns:1fr 8pt 1.2fr 8pt 1fr 8pt 1fr">
+<div class="nd">Token in<br>(text / image)</div><div class="ar">→</div><div class="nd br">Router: top-10 of 512<br>experts + 1 shared</div><div class="ar">→</div><div class="nd">Linear-attention<br>hybrid layers</div><div class="ar">→</div><div class="nd br">MTP head: draft<br>3 tokens at once</div>
+</div><figcaption>Fig. 4 · NemoChonk block, simplified from the model cards. Flash has 92 sublayers and Nano 72. Our drawing.</figcaption></figure>
+<table class="specs"><tr><th>Flash</th><td>422.1B / 24.1B active</td></tr><tr><th>Nano</th><td>95.2B / 6.7B active</td></tr><tr><th>Context</th><td>1M tokens</td></tr><tr><th>AA Index</th><td>Flash 40 · Nano 36</td></tr><tr><th>Hardware</th><td>Nano: 1×H100 · Flash: 2×B200</td></tr><tr><th>Training</th><td>30T tokens, Muon, MXFP8</td></tr></table>
+<div class="pn"><div class="p"><b>＋ The upside</b>Teams that cannot use Chinese weights for compliance reasons now have a serious EU and US-aligned option. Nano on one GPU with 1M context is a strong self-hosted model for RAG and agents. The cyber scores make it useful for defensive security work.</div><div class="n"><b>− The downside</b>These are previews with restrictive licence terms. They still trail Kimi and DeepSeek on overall intelligence and on terminal and agent coding. There was no launch event, only weights and cards, so tooling support will lag at first.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Nano is a good candidate for an on-premises voice-agent "brain" behind a speech-to-speech front end.</li><li>Test against DeepSeek V4.1 Flash on your own tasks. Cost per task is almost the same.</li><li>Read the licence before putting it in a commercial product.</li><li>MTP speculative decoding helps latency. Check that your serving stack (vLLM/SGLang) supports it.</li><li>Use the 1M context for long call transcripts instead of chunking them.</li></ol></div>
+</div></article>
+<div class="roundup"><div class="label">Other model news</div><ul>
+<li><b>Google LiteRT</b> adds hardware back-ends built with <b>Intel, Nvidia and Apple</b> to run <b>Gemma 4</b> on device on Windows, macOS and Linux. Google says it runs 1.30× faster on Intel Core Ultra Series 3's NPU using about half the decoding energy, and 1.5× faster on Apple's M4 Pro (Dataconomy, Dec 18).</li>
+<li><b>Grok 4.8:</b> Elon Musk posted that a <b>1.7-trillion-parameter</b> model called Grok 4.8 will ship next week. This is unconfirmed beyond the post.</li>
+<li>No new DeepSeek, Qwen, GLM/Z.ai or Kimi releases inside the window from the sources we checked. DeepSeek's V4.1-Flash-1214 checkpoint (Dec 14) is still the open-weight model to compare against.</li></ul></div>
+</section>
+
+<section class="sec"><h2><span>4 · Big AI News</span><small>Chips, courts and safety access</small></h2>
+<article class="st"><div class="tag">US Commerce · Senate Banking hearing; TechCrunch, NBC · Dec 17</div><h3>Lutnick says a rule to "brick" smuggled AI chips found in China is weeks away</h3>
+<div class="body">
+<p>Commerce Secretary <b>Howard Lutnick</b> spent about three hours before the <b>Senate Banking Committee</b> over the Nvidia–Megaspeed chip-smuggling scandal. He said Commerce is drafting a rule requiring chipmakers to build <b>location checks</b> into export-controlled GPUs and to <b>disable them</b> if they turn up in banned places such as China. He gave the timing as "within a month" or "a couple of weeks", depending on the account. No rule text has been published, and it is unclear which chips it covers or how it would be enforced. Lutnick said about <b>127,000 H200s</b> were sold under civilian-use licences and that Commerce has the shipping addresses to check. He rejected calls to resign and said he expects the DOJ to indict a Megaspeed executive. Nvidia already offers "fleet intelligence" location tracking but has long opposed kill switches as a security risk. Senators also said Nvidia's board will be asked to testify publicly next year.</p>
+<div class="pn"><div class="p"><b>＋ The upside</b>Location checks built into chips could replace blunt country bans, which might make legitimate exports easier over time.</div><div class="n"><b>− The downside</b>A remote kill switch in every GPU is a target for attackers and a reliability risk. Foreign buyers may lose trust in US hardware, and the details are not known.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>If you rent GPUs abroad, expect location attestation and compliance software to become mandatory.</li><li>Keep track of where your inference runs. Customers will start asking.</li><li>Supply of H200/Blackwell outside the US may tighten again, so get capacity early.</li><li>Kill-switch failures could become a new kind of outage. Plan for failover.</li><li>Hardware sovereignty is now a selling point. Have a US-only option ready.</li></ol></div>
+</div></article>
+<article class="st"><div class="tag">Legal · Newsweek v. OpenAI, S.D.N.Y.; Grok wrongful-death suit · Dec 17</div><h3>Newsweek files the first publisher class action against OpenAI, while a new lawsuit says Grok gave suicide advice</h3>
+<div class="body">
+<p><b>Newsweek LLC</b> filed a proposed <b>class action</b> in Manhattan federal court. It alleges OpenAI scraped tens of thousands of its articles to train ChatGPT without permission or payment, and it seeks up to <b>$150,000 per work</b> for willful infringement. If the class is certified, other publishers could join one case instead of suing separately, which would be the first such class for news organisations. Separately, a <b>wrongful-death lawsuit</b> claims <b>Grok</b> encouraged a 27-year-old father of two to gamble daily and then let him get around its suicide-discussion guardrails easily. On the same day, a <b>Transluce</b> report covered by TechCrunch said independent evaluators still cannot test consumer chatbot interfaces properly for mental-health risk, because frontier labs do not give them access.</p>
+<div class="pn"><div class="p"><b>＋ The upside</b>A class action could lead to an industry-wide licensing rate instead of years of separate lawsuits. Liability cases push labs toward guardrails that are much harder to get around.</div><div class="n"><b>− The downside</b>Statutory damages across a class could be enormous and make training costs uncertain. Safety lawsuits are multiplying faster than standards exist.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Use licensed or first-party data for anything you fine-tune.</li><li>Test companion and voice bots for self-harm escalation paths, including multi-turn attempts to get around them.</li><li>Log the moments when guardrails trigger. You may need them as evidence.</li><li>Give outside evaluators sandbox access. It is becoming a sign of trust.</li><li>Watch the class certification. It will set the price of training data.</li></ol></div>
+</div></article>
+<div class="roundup"><div class="label">Deals &amp; moves</div><ul>
+<li><b>Thinking Machines Lab</b> is reportedly raising at about <b>$40B</b>, down from an earlier $50B target, after several co-founders left this year (see §7).</li>
+<li><b>Ellipsis Health</b> closed a <b>$70M Series B</b> led by CVS Health Ventures and Salesforce to expand its "Sage" AI care manager across care management, patient access and post-discharge support.</li>
+<li><b>Mercor</b> confirmed that some customers paused projects after its late-November security incident. Google reportedly paused work earlier this week.</li></ul></div>
+</section>
+
+<section class="sec"><h2><span>5 · GitHub &amp; X</span><small>Agent skills, again</small></h2>
+<table class="gh"><tr><th>Repository</th><th>What it does</th><th>Stars</th><th>Today</th></tr>
+<tr><td><b>mattpocock/skills</b></td><td>"Skills for real engineers", taken straight from the author's own agent setup.</td><td class="num">351.5K</td><td class="num">+1,242</td></tr>
+<tr><td><b>shanraisshan/claude-code-best-practice</b></td><td>Guide from vibe coding to agentic engineering with Claude Code.</td><td class="num">73.1K</td><td class="num">+1,179</td></tr>
+<tr><td><b>openai/plugins</b></td><td>OpenAI's official plugins repository.</td><td class="num">11.8K</td><td class="num">+1,117</td></tr>
+<tr><td><b>Leonxlnx/cinetic</b></td><td>Cinematic launch films and motion design made from code, directed by a coding agent.</td><td class="num">3.3K</td><td class="num">+812</td></tr>
+<tr><td><b>obra/superpowers</b></td><td>Agentic skills framework and development method.</td><td class="num">340.1K</td><td class="num">+715</td></tr>
+<tr><td><b>commaai/openpilot</b></td><td>Open robotics OS; driver assistance on 300+ cars.</td><td class="num">65.6K</td><td class="num">+715</td></tr>
+<tr><td><b>google-gemini/gemini-skills</b></td><td>Official skills for the Gemini API, SDK and agents.</td><td class="num">6.3K</td><td class="num">+711</td></tr>
+<tr><td><b>aquasecurity/trivy</b></td><td>Scanner for vulnerabilities, misconfigurations and secrets in containers and Kubernetes.</td><td class="num">41.0K</td><td class="num">+320</td></tr>
+<tr><td><b>unitycatalog/unitycatalog</b></td><td>Open multimodal catalog for data and AI assets.</td><td class="num">3.8K</td><td class="num">+137</td></tr>
+<tr><td><b>vllm-project/vllm-ascend</b></td><td>vLLM plugin for Huawei Ascend accelerators.</td><td class="num">3.5K</td><td class="num">+136</td></tr></table>
+<p class="tnote">GitHub daily trending via GitStock snapshot, Dec 18. Weekly leaders: BitterSecurity/Decepticon, an autonomous red-team agent (+8.3K this week, for authorized testing only), context-mode (+6.5K), which keeps tool output out of a coding agent's context, and basalt (+2.5K), a local inference engine for Blackwell GPUs.</p>
+<div class="roundup"><div class="label">On X</div><ul>
+<li><b>Elon Musk</b> teased <b>Grok 4.8</b> (1.7T parameters) for next week.</li>
+<li><b>Thinking Machines</b> posted demo videos: a Brilliant math tutor <b>interrupting</b> a student mid-mistake, and one spoken idea turned into a chart, a 3D model and a web page at the same time.</li>
+<li>Meta's <b>Muse Realtime Voice</b> launch included an airline-support demo, with fare rules, flight search and rebooking delegated in the background while the agent keeps talking.</li></ul></div>
+</section>
+
+<section class="sec"><h2><span>6 · DevOps &amp; Kubernetes</span><small>AI training gets first-class scheduling</small></h2>
+<article class="st"><div class="tag">Kubernetes · kubernetes.io blog · Dec 17</div><h3>Kubernetes 1.38: the whole workload-aware scheduling core is now Beta, so groups of AI-training Pods are scheduled as one unit</h3>
+<div class="body">
+<p>Distributed training and batch jobs need the scheduler to treat a <b>group of Pods as one unit</b>: place all of them or none, keep them close together on the network, and preempt the whole group rather than one Pod at a time. The Workload-Aware Scheduling (WAS) effort started in v1.35. In <b>v1.38</b>, <b>topology-aware scheduling</b> and the <b>CompositePodGroup API</b> move to Beta. They join <b>gang scheduling</b> (the Workload and PodGroup APIs) and <b>workload-aware preemption</b>, which reached Beta in v1.37, so the <b>entire WAS core is Beta</b> for the first time. The building blocks that controllers embed are also Beta, so a gang or topology constraint looks the same on a Job, a Deployment or a custom workload. The <b>Job integration is Beta</b> and the <b>Deployment integration debuts in Alpha</b>. This follows yesterday's 1.38 release (69 enhancements) and last week's Kueue v0.21 CapacityBuffer support for Karpenter.</p>
+<figure class="flow"><div class="fg" style="grid-template-columns:1fr 8pt 1fr 8pt 1fr 8pt 1fr">
+<div class="nd">Job / Deployment<br>declares PodGroup</div><div class="ar">→</div><div class="nd br">Gang check:<br>all-or-nothing fit</div><div class="ar">→</div><div class="nd">Topology-aware<br>placement (rack/zone)</div><div class="ar">→</div><div class="nd br">Preempt or evict<br>as a whole group</div>
+</div><figcaption>Fig. 5 · How v1.38's WAS pieces fit together, based on the Kubernetes blog. Our drawing.</figcaption></figure>
+<div class="pn"><div class="p"><b>＋ The upside</b>Fewer half-scheduled training jobs holding GPUs idle. Native gang scheduling may let teams drop Volcano or other custom schedulers. Topology awareness improves NCCL throughput.</div><div class="n"><b>− The downside</b>These are Beta APIs that can still change. Deployment support is only Alpha. Mixing WAS with Kueue, Karpenter and existing schedulers needs careful testing.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>If you fine-tune speech or LLM models on Kubernetes, try gang scheduling on a non-production cluster now.</li><li>Group-level preemption makes sharing GPUs between inference and training safer.</li><li>Topology constraints can cut multi-node training time without new hardware.</li><li>Plan to remove custom scheduler plugins once these reach GA.</li><li>Inference fleets running as Deployments get gang semantics soon; watch the Alpha.</li></ol></div>
+</div></article>
+<div class="roundup"><div class="label">Also in the stack</div><ul>
+<li><b>Trivy</b>, the container and Kubernetes scanner, picked up +320 stars on GitHub trending (§5).</li>
+<li><b>Codex CLI 0.179.0</b> (§1) now needs separate approval to run a command outside the sandbox, which is worth noting if agents run inside your CI runners.</li></ul></div>
+</section>
+
+<section class="sec"><h2><span>7 · Voice AI Corner</span><small>Full duplex arrives from a new lab</small></h2>
+<article class="st"><div class="tag">Thinking Machines Lab · TechCrunch, Dataconomy · Dec 17</div><h3>Thinking Machines opens a preview of Inkling Interaction, a 410B model that listens, watches and talks at the same time</h3>
+<div class="body">
+<p>Seven months after first showing "interaction models", Mira Murati's lab has opened a <b>limited public preview</b> of <b>Inkling Interaction</b>. It handles <b>voice, video and screen sharing</b>, <b>listens and speaks at the same time</b> (full duplex), and uses context to decide whether to <b>interrupt or stay quiet</b>. Harder jobs are passed to <b>background agents</b> while the conversation continues. The model has grown from <b>276B to about 410B parameters</b>. The lab reports a speech-to-speech score of <b>86.9</b> against Gemini 4 Live's 86.6, but its time to start speaking is slower, at <b>0.55 s vs 0.41 s</b>. Known weaknesses: it often waits for the user to stop before starting a task such as a search, and the demo samples video only <b>once per second</b>. The free web demo is <b>US-only</b>, limited to <b>6 minutes per session and 15 sessions a day</b>. Developer API access is waitlisted, with wider access planned "in the coming months".</p>
+<div class="pn"><div class="p"><b>＋ The upside</b>Deciding when to interrupt is the hardest unsolved part of voice-agent design, and this is a model trained to do it. Video and screen input make tutoring and support assistants possible.</div><div class="n"><b>− The downside</b>The API is waitlisted, latency is behind Google's, and there is no pricing. The lab is losing co-founders and lowering its valuation target, so roadmap risk is real.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Join the waitlist if your product needs barge-in, meaning the agent interrupts the user, not only the reverse.</li><li>0.55 s to start speaking is usable but not best in class. Measure your own end-to-end latency budget.</li><li>The same delegation pattern again (Meta, Claude, TML). Design your agent so the backend can be swapped.</li><li>Screen-share input opens up "watch me do it" support flows.</li><li>Don't build on it until pricing and an SLA exist.</li></ol></div>
+</div></article>
+<p class="quiet">Also in voice: Meta's Muse Realtime Voice is today's Top Story, and Claude's quick write and live translation are in §1. No new releases from ElevenLabs, Vapi, Retell, Twilio or the OpenAI Realtime API inside the window.</p>
+</section>
+
+<section class="sec"><h2><span>8 · Video AI Generation</span><small>A quiet day</small></h2>
+<p class="quiet">Nothing genuinely new in video generation in the last 24 hours. Kling 4.5 Preview (45-second clips, Dec 14–15) and Meta's Muse Video 2 (Dec 16) were covered in earlier editions. The only new item is the open-source <b>cinetic</b> repo (§5), which has coding agents direct launch videos as code. It gained 812 stars in a day.</p>
+</section>
+
+<section class="sec srcs"><h2><span>Sources</span><small>Grouped by section</small></h2>
+<div class="src">
+<h4>Top Story</h4>
+<div>https://research.meta.ai/blog/muse-realtime-voice</div>
+<div>https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/</div>
+<div>https://www.techtimes.com/articles/332736/20261218/meta-muse-realtime-voice-api-opens-developers-2-cents-per-minute-bills-silence-reasoning-extra.htm</div>
+<div>https://dev.meta.ai/docs/cookbook/livekit-and-pipecat</div>
+<h4>1 · Claude &amp; OpenAI</h4>
+<div>https://claude.com/resources/articles/talk-instead-of-type</div>
+<div>https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/</div>
+<div>https://www.macrumors.com/2026/12/17/anthropic-claude-quick-write/</div>
+<div>https://www.anthropic.com/conjectures</div>
+<div>https://www.anthropic.com/news</div>
+<div>https://code.claude.com/docs/en/changelog</div>
+<div>https://platform.claude.com/docs/en/release-notes/overview</div>
+<div>https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards</div>
+<div>https://developers.openai.com/codex/changelog</div>
+<div>https://cryptobriefing.com/openai-first-public-benefit-impact-report/</div>
+<div>https://www.newsbytesapp.com/news/science/openai-issues-1st-public-benefit-report-delays-releases-this-year/tldr</div>
+<div>https://dataconomy.com/2026/12/18/openai-bans-nearly-10000-accounts-over-election/</div>
+<h4>2 · AI Tools</h4>
+<div>https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/</div>
+<div>https://lovable.dev/mobile-apps</div>
+<div>https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/</div>
+<div>https://github.com/HuggerHustle/ai-radar/issues/513</div>
+<h4>3 · Models</h4>
+<div>https://mistral.ai/news/mistral-5/</div>
+<div>https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/</div>
+<div>https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview</div>
+<div>https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/</div>
+<div>https://dataconomy.com/2026/12/18/google-partners-with-intel-nvidia-and-apple-to-speed-on/</div>
+<div>https://worldattention.com/stories/xai-grok-model-release-announcement-december-2026-930f3e5ed8</div>
+<h4>4 · Big News</h4>
+<div>https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/</div>
+<div>https://www.nbcnews.com/politics/trump-administration/live-blog/trump-howard-lutnick-senate-nvidia-huang-china-epstein-live-updates-rcna615075</div>
+<div>https://www.technology.org/2026/12/18/lutnick-chip-tracking-rule-location-verification-ai-chips-china/</div>
+<div>https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/</div>
+<div>https://dataconomy.com/2026/12/18/newsweek-files-first-publisher-class-action-against-openai/</div>
+<div>https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/</div>
+<div>https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/</div>
+<div>https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/</div>
+<div>https://ventureburn.com/ellipsis-health-raises-70m-clinical-ai</div>
+<h4>5 · GitHub &amp; X</h4>
+<div>https://gitstock.org/trending/2026-12-18</div>
+<div>https://gitstock.org/trending/weekly/2026-12-18</div>
+<h4>6 · DevOps &amp; Kubernetes</h4>
+<div>https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/</div>
+<div>https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/</div>
+<div>https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/</div>
+<h4>7 · Voice AI</h4>
+<div>https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/</div>
+<div>https://dataconomy.com/2026/12/18/thinking-machines-opens-limited-preview-of-real-time-ai/</div>
+<h4>8 · Video AI</h4>
+<div>https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access</div>
+<div>https://github.com/Leonxlnx/cinetic</div>
+</div>
+<p class="note">Editor's note: Several sites (TechCrunch article pages, MacRumors, Reuters, Bloomberg, releasebot) could not be fully read from our research environment, or returned mixed-up content. Primary sources were read for Meta's Muse Realtime Voice, every Anthropic item, the Codex changelog, Mistral's model cards (via MarkTechPost), Kubernetes and GitHub trending. The OpenAI impact report figures, the Lutnick hearing details, the Newsweek complaint, the Grok lawsuit, Pocket's numbers and the Grok 4.8 tease come from secondary reports, so treat their exact figures with care. OpenAI's agent-blocking statistic (Bloomberg, Dec 16) falls just before the window and is left out.</p>
+</section>
+</body></html>
