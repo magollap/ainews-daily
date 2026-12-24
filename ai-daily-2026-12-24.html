@@ -1,0 +1,321 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>↓: AI Daily — Thursday, December 24, 2026</title>
+<style>@page { size: Letter; margin: 0.5in 0.5in 0.6in 0.5in; background:#fbf8f1; }
+:root { --ink:#16130f; --paper:#fbf8f1; --rule:#16130f; --accent:#a3260f; --mute:#6a6359; --green:#2f6b3a; }
+* { box-sizing:border-box; }
+html,body { background:var(--paper); }
+body { font-family:"DejaVu Serif","Liberation Serif",serif; font-size:8.7pt; line-height:1.4; color:var(--ink); margin:0; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+code { white-space:nowrap; font:7.6pt "DejaVu Sans Mono",monospace; background:#efe8d8; padding:0 2px; }
+.mast { text-align:center; border-bottom:3px double var(--rule); padding-bottom:6pt; margin-bottom:5pt; }
+.mast .kicker { font:700 7pt "Liberation Sans",sans-serif; letter-spacing:.22em; text-transform:uppercase; color:var(--accent); }
+.mast h1 { font:700 46pt "DejaVu Serif",serif; letter-spacing:-.02em; margin:2pt 0 0; line-height:1; }
+.mast h1 span { color:var(--accent); }
+.edition { display:flex; justify-content:space-between; border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); padding:3pt 2pt; margin-bottom:9pt; font:700 7.2pt "Liberation Sans",sans-serif; letter-spacing:.1em; text-transform:uppercase; }
+.label { font:700 6.8pt "Liberation Sans",sans-serif; letter-spacing:.18em; text-transform:uppercase; color:var(--accent); margin-bottom:2pt; }
+.top { display:grid; grid-template-columns:1.6fr 1fr; gap:14pt; border-bottom:2px solid var(--rule); padding-bottom:10pt; margin-bottom:8pt; }
+.top h2 { font:700 20pt "DejaVu Serif",serif; line-height:1.08; margin:0 0 6pt; letter-spacing:-.01em; }
+.topart .body p:first-child::first-letter { font:700 26pt "DejaVu Serif",serif; float:left; line-height:.9; margin:2pt 3pt 0 0; color:var(--accent); }
+.box { background:var(--ink); color:var(--paper); padding:10pt 11pt; align-self:start; }
+.box .label { color:#f0b429; }
+.box h3 { font:700 12.5pt "DejaVu Serif",serif; margin:0 0 6pt; }
+.box ol { margin:0; padding-left:13pt; }
+.box li { margin-bottom:5pt; font-size:8pt; line-height:1.32; }
+.box li b { color:#f0b429; }
+.toc { font:700 6.8pt "Liberation Sans",sans-serif; letter-spacing:.1em; text-transform:uppercase; color:var(--mute); text-align:center; margin-bottom:10pt; }
+.sec { margin-bottom:10pt; }
+.sec > h2 { font:700 10pt "Liberation Sans",sans-serif; letter-spacing:.2em; text-transform:uppercase; border-top:3px solid var(--rule); border-bottom:1px solid var(--rule); padding:3pt 0; margin:0 0 8pt; display:flex; justify-content:space-between; break-after:avoid; }
+.sec > h2 small { font-weight:400; letter-spacing:.06em; color:var(--mute); text-transform:none; font-size:8pt; }
+article.st { border-bottom:1px solid #cfc7b6; padding-bottom:9pt; margin-bottom:9pt; }
+.tag { font:700 6.4pt "Liberation Sans",sans-serif; letter-spacing:.1em; text-transform:uppercase; color:var(--mute); break-after:avoid; }
+article h3 { font:700 13pt "DejaVu Serif",serif; line-height:1.15; margin:1pt 0 4pt; break-after:avoid; }
+.st .body { column-count:2; column-gap:16pt; column-rule:1px solid #ddd5c4; }
+.body p { margin:0 0 4pt; text-align:justify; hyphens:auto; }
+table.specs { width:100%; border-collapse:collapse; margin:4pt 0 5pt; font:7.4pt "Liberation Sans",sans-serif; break-inside:avoid; }
+table.specs tr { display:inline-table; width:49.5%; }
+table.specs th { text-align:left; width:34%; color:var(--accent); font-weight:700; letter-spacing:.04em; padding:1.5pt 4pt; border-bottom:1px dotted #bdb5a3; vertical-align:top; }
+table.specs td { padding:1.5pt 4pt; border-bottom:1px dotted #bdb5a3; }
+figure.flow { margin:5pt 0 6pt; padding:6pt; background:#f1ebde; border:1px solid #d8cfbd; break-inside:avoid; }
+.fg { display:grid; row-gap:4pt; align-items:center; }
+.nd { background:var(--paper); border:1.2px solid var(--ink); padding:3pt 4pt; font:700 6.8pt "Liberation Sans",sans-serif; text-align:center; line-height:1.2; border-radius:2pt; }
+.nd.br { border-style:dashed; color:var(--accent); border-color:var(--accent); }
+.ar { text-align:center; font:700 10pt "DejaVu Sans",sans-serif; color:var(--accent); }
+figcaption { font:italic 6.8pt "DejaVu Serif",serif; color:var(--mute); margin-top:4pt; }
+.pn { display:grid; grid-template-columns:1fr 1fr; gap:8pt; margin:5pt 0; break-inside:avoid; }
+.pn > div { padding:4pt 6pt; font-size:8pt; line-height:1.35; }
+.pn b { display:block; font:700 6.6pt "Liberation Sans",sans-serif; letter-spacing:.14em; text-transform:uppercase; margin-bottom:1.5pt; }
+.pn .p { border-left:3px solid var(--green); background:#eaf0e4; } .pn .p b { color:var(--green); }
+.pn .n { border-left:3px solid var(--accent); background:#f5e6e0; } .pn .n b { color:var(--accent); }
+.why { break-inside:avoid; font-size:8pt; }
+.why > b { font:700 6.6pt "Liberation Sans",sans-serif; letter-spacing:.14em; text-transform:uppercase; color:var(--accent); }
+.why ol { margin:2pt 0 0; padding-left:14pt; column-count:1; }
+.why li { margin:0 0 1.5pt; font-style:italic; }
+.topart .why, .topart .pn { font-size:8pt; }
+.roundup { background:#f1ebde; border-top:2px solid var(--accent); padding:6pt 9pt; margin:4pt 0 6pt; break-inside:avoid; }
+.roundup ul { margin:2pt 0 0; padding-left:12pt; } .roundup li { margin-bottom:3pt; font-size:8pt; }
+.quiet { font-style:italic; color:var(--mute); border-left:2px solid var(--accent); padding-left:6pt; margin:4pt 0 6pt; font-size:8pt; }
+table.gh { width:100%; border-collapse:collapse; font-size:7.8pt; margin:2pt 0 3pt; }
+table.gh th { font:700 6.4pt "Liberation Sans",sans-serif; letter-spacing:.1em; text-transform:uppercase; text-align:left; border-bottom:1.5px solid var(--rule); padding:2pt 3pt; }
+table.gh td { padding:2.4pt 3pt; border-bottom:1px dotted #bdb5a3; vertical-align:top; }
+table.gh td.num { font-family:"Liberation Sans",sans-serif; white-space:nowrap; color:var(--accent); font-weight:700; }
+.tnote { font:italic 7pt "DejaVu Serif",serif; color:var(--mute); margin:0 0 8pt; }
+.srcs { break-before:page; }
+.src { font:6.9pt "Liberation Sans",sans-serif; line-height:1.35; column-count:2; column-gap:14pt; word-break:break-all; }
+.src h4 { font:700 7pt "Liberation Sans",sans-serif; letter-spacing:.14em; text-transform:uppercase; margin:6pt 0 1.5pt; color:var(--accent); break-after:avoid; }
+.src div { margin:0 0 2pt; }
+.note { font:italic 7.2pt "DejaVu Serif",serif; color:var(--mute); margin-top:8pt; border-top:1px solid #cfc7b6; padding-top:4pt; }
+
+.bars { break-inside:avoid; margin:4pt 0 2pt; font:7pt "Liberation Sans",sans-serif; }
+.bar { display:grid; grid-template-columns:30% 1fr 13%; align-items:center; gap:4pt; margin:2pt 0; }
+.bar .t { height:8pt; background:#d8cfbd; position:relative; }
+.bar .t i { position:absolute; left:0; top:0; bottom:0; background:var(--ink); }
+.bar.hi .t i { background:var(--accent); }
+.bar .v { text-align:right; font-weight:700; }
+.box code { background:#3a332a; color:#f5ecd9; }
+
+.st figcaption{margin:0 0 5pt}
+.body ul { margin:0 0 4pt; padding-left:12pt; } .body li { margin:0 0 1.5pt; }
+.fg { margin-bottom:9pt; }
+article h3 { break-inside:avoid; }
+.nd { font-size:6.4pt; padding:3pt 2pt; }
+.st table.specs tr { display:table-row; width:auto; } .st table.specs th { width:32%; }
+.st .why { break-inside:auto; } .why li { break-inside:avoid; } .why > b { break-after:avoid; }
+.src { font-size:6.3pt; line-height:1.28; } .src div { margin:0 0 1.2pt; } .src h4 { margin:4pt 0 1pt; }
+.note { font-size:7pt; margin-top:5pt; }
+.top { gap:8pt 14pt; }
+.top h2 { font-size:18.5pt; }
+.top .wide { grid-column:1/-1; }
+.top .wide .why { font-size:7.8pt; line-height:1.32; }
+.top .wide .why ol { column-count:2; column-gap:18pt; }
+.top .tr .pn { grid-template-columns:1fr; gap:5pt; margin:7pt 0 0; font-size:7.8pt; }
+.top .tr .pn > div { font-size:7.7pt; }
+.box li { margin-bottom:4.4pt; }
+.whole { break-inside:avoid; }
+.edition { font-size:6.6pt; letter-spacing:.07em; }
+</style>
+<style>.top .wide .pn{margin:0 0 4pt} .top{padding-bottom:6pt} .roundup{break-inside:auto} .roundup .label{break-after:avoid}</style></head><body><header class="mast"><div class="kicker">All the AI news that fits the last 24 hours</div><h1><span>↓:</span> AI Daily</h1></header>
+<div class="edition"><span>Thursday, December 24, 2026</span><span>Edition for Manohar · Last 24 hours</span><span>Window: Dec 23, 6:07 AM – Dec 24, 6:07 AM CT</span></div>
+
+<div class="top"><div class="tl"><div class="label">Top Story · AI Policy · OpenAI · Wed, Dec 23</div>
+<h2>Altman wants a US agency that could cap how smart AI gets</h2>
+<article class="topart"><div class="body">
+<p>OpenAI chief executive <b>Sam Altman</b> used a post on X on Wednesday to ask Washington for a new federal AI agency. It would set <b>common capability limits</b> for the most advanced systems. A company that wanted to go past a limit would first have to prove its safeguards with a <b>safety case</b>, and the agency could <b>inspect</b> how models are being built.</p><p>The boldest part is the long-term goal. Altman wrote that the agency will eventually have to limit <b>how smart AI can be relative to people</b>, with the limit rising as human ability grows. He also said OpenAI has slowed its own capability work substantially. He did not say by how much, or since when.</p><p>The scope is narrow. The rules would cover only the <b>handful of companies</b> building the most advanced AI, and only systems that could reasonably cause catastrophic harm. The agency would have a second job too: giving people everywhere access to the technology.</p><p>This is a proposal, not a bill, and only Congress can create an agency. OpenAI pitched the idea in Washington in mid-December to a mixed reception. Senator Mark Warner said he doubted it would happen, and Senators Welch and Bennet asked OpenAI to back their own bill. Early reports said neither Anthropic's Dario Amodei nor Elon Musk had responded to the new post.</p>
+<figure class="flow"><div class="fg" style="grid-template-columns:1fr 8pt 1fr 8pt 1fr 8pt 1fr"><div class="nd">Lab reaches a<br>shared limit</div><div class="ar">→</div><div class="nd br">Safety case:<br>show it is safe<br>to go further</div><div class="ar">→</div><div class="nd">Agency reviews<br>and inspects</div><div class="ar">→</div><div class="nd br">Approved:<br>lab may pass<br>the limit</div></div><figcaption>Fig. 1 · How the proposed limits would work, as described in press coverage. Our drawing.</figcaption></figure>
+
+</div></article></div>
+<div class="tr"><aside class="box"><div class="label">Today in 60 seconds</div><h3>The short version</h3><ol>
+<li><b>Sam Altman</b> wants a federal agency that can inspect AI labs and limit how capable models get.</li>
+<li><b>ChatGPT and Codex</b> can now make sound effects, ambience, music and speech on paid plans. There is no API yet.</li>
+<li><b>GPT-5.6 Sol and Terra</b> were due to leave ChatGPT and Codex on Wednesday. The API is not affected.</li>
+<li><b>OpenAI Agents SDK 0.30.0</b> lets you steer an agent while it runs. Upgrade in the right order.</li>
+<li><b>GLM-5.4</b> weights are out: 754B parameters, a 780 GB download and a custom licence.</li>
+<li><b>Trump</b> warns the chip export bill could start a trade war. China is said to be weighing rare earth curbs.</li>
+<li><b>Palo Alto Networks</b> is buying Terra Security, whose AI agents run penetration tests.</li>
+<li><b>Anthropic</b> shares jump 10.9% to $152.91, winning back most of a two-day loss.</li>
+<li><b>Karpenter 1.16.0</b> can reboot a drifted Kubernetes node in place. It has breaking changes.</li>
+<li><b>ElevenLabs' default voices</b> expire in one week, on December 31. Check your voice IDs.</li></ol></aside>
+</div>
+<div class="wide"><div class="pn"><div class="p"><b>＋ The upside</b>A frontier lab is asking for outside inspection and binding limits on itself. The narrow scope would leave startups and most open research alone.</div><div class="n"><b>− The downside</b>The companies being regulated would help write the rules. The coverage we found doesn't explain how to measure “smart” against people, or how a US limit would bind labs abroad.</div></div><div class="why"><b>Why it matters for builders</b><ol><li>Nothing changes in your stack today. This is a post on X, and Congress is home for the holidays.</li><li>If the idea spreads, new top models may arrive more slowly. Don't build a roadmap around the next big jump.</li><li>Safety cases are becoming standard. Write a short one for your own agent before big customers ask.</li><li>Look at the stated scope. An app built on someone else's model would not be covered, but your supplier would be.</li><li>For voice agents, existing rules on consent, robocalls and disclosure still matter far more than this proposal.</li></ol></div></div></div>
+<div class="toc">Inside · 1 Claude &amp; OpenAI · 2 AI Tools · 3 Models · 4 Big News · 5 GitHub &amp; X · 6 DevOps &amp; K8s · 7 Voice AI · 8 Video AI · Sources</div>
+
+<section class="sec"><h2><span>1 · New Claude &amp; OpenAI Features</span><small>ChatGPT finds its voice, and old models say goodbye</small></h2>
+<article class="st"><div class="tag">OpenAI · ChatGPT and Codex · Release notes and system card, via press · Dec 23–24</div><h3>ChatGPT and Codex can now make sound effects, music and speech from a prompt</h3>
+<div class="body">
+<p>OpenAI has added <b>sound generation</b> to <b>Work</b> in ChatGPT and to <b>Codex</b>. You describe a sound, and it produces sound effects, background ambience, instrumental music or synthetic speech. It can also <b>layer several of these</b> into one stereo mix. That suits game prototypes, product videos and app sounds.</p>
+<p>It is available on <b>all paid plans, starting with Go</b>, on the web and in the desktop app. You need a model with higher reasoning, because it doesn't run in Instant. In the Codex command line it comes as a plugin called <b>Sound</b>. There is <b>no API</b>, so you can't build it into your own product yet.</p>
+<p>OpenAI set some limits. The tool refuses songs, music in a named artist's style and voice cloning, and you can't give it audio as input. One outlet says it supports vocals while others say it can't sing, so test that yourself. Every clip carries a <b>SynthID</b> watermark, which is harder to detect in very short clips and mixed audio.</p>
+<table class="specs"><tr><th>Makes</th><td>Effects, ambience, instrumentals, speech</td></tr><tr><th>Plans</th><td>All paid plans, from Go</td></tr><tr><th>Where</th><td>Web, desktop app, Codex</td></tr><tr><th>API</th><td>None</td></tr><tr><th>Watermark</th><td>SynthID on every clip</td></tr></table>
+<div class="pn"><div class="p"><b>＋ The upside</b>A coding agent can now add sound to the thing it is building, without a trip to a sound library. The watermark and the refusals lower the copyright risk.</div><div class="n"><b>− The downside</b>We found no published limits on clip length or details of file formats. Without an API, each clip has to be made by hand or inside Codex.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Use it for prototypes, demo videos and interface sounds before you pay for a sound library.</li><li>Read the commercial-use terms before you ship a generated clip in a paid product.</li><li>For phone agents, try it for hold music and connection tones, then listen to the result over a real phone line.</li><li>Don't plan a live voice feature around it. With no API, you still need a normal text-to-speech provider.</li><li>Keep the original files. Mixing can weaken the watermark, so your own records are better proof of origin.</li></ol></div>
+</div></article>
+<article class="st"><div class="tag">OpenAI · Model release notes, via search · Scheduled for Dec 23, 10 AM PT</div><h3>GPT-5.6 Sol and Terra were due to leave ChatGPT and Codex on Wednesday, but not the API</h3>
+<div class="body">
+<p>OpenAI planned to retire <b>GPT-5.6 Sol</b> from Chat, and both <b>Sol and Terra</b> from ChatGPT Work and Codex, starting at 10 AM Pacific on December 23. OpenAI described this as a target, and we found no separate confirmation that it finished on time.</p>
+<p>In Codex, the next message in an old thread should move Sol to <b>GPT-6.2 Sol</b>. One guide says Terra moves to <b>GPT-6.1 Terra</b>, which we could not confirm. <b>GPT-5.6 Luna</b> stays in Work and Codex. The change applies when you sign in with ChatGPT. API calls, and Codex sessions that use an API key, are <b>not affected</b>.</p>
+
+<div class="pn"><div class="p"><b>＋ The upside</b>Threads move on their own, so nobody loses their history. API users aren't rushed into a migration.</div><div class="n"><b>− The downside</b>A long-running thread can change behaviour halfway through. Setups that named the old models may need an edit.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Search your Codex config files and scripts for <code>gpt-5.6</code> and update what you find.</li><li>Re-run your key prompts on the new model. The same prompt can give a different style or length.</li><li>Teams that mix ChatGPT sign-in and API keys may now be on different models. Agree on one.</li><li>Production voice agents on the API can stay put for now, but add a migration test to your January plan.</li><li>Record the model name with every agent run, so you can explain a sudden change.</li></ol></div>
+</div></article>
+<article class="st"><div class="tag">OpenAI Agents SDK for Python · GitHub release notes · Dec 24</div><h3>OpenAI's Agents SDK 0.30.0 lets you correct an agent while it is still working</h3>
+<div class="body">
+<p>The headline feature is <b>live input</b>. You create a <code>RunInputQueue</code>, pass it into the run, and call <code>add_input()</code> for a follow-up or <code>steer()</code> for a correction. Until now you usually had to wait or cancel. A second feature, in beta, lets a run <b>stop at a reasoning deadline</b> such as 24 hours and resume later.</p>
+<p>New tracing hooks report when a model call or tool starts. You can also choose the format in which <b>input guardrails</b> see the user's message. No public API was removed.</p>
+<p>The <b>upgrade order matters</b>, though. Version 0.29.0 can't resume runs saved in the new state format (schema 1.29). Upgrade the workers that <b>read</b> saved runs before the ones that <b>write</b> them. Manual compaction and sandbox restores also behave differently. The project's own MCP dependency moved from 1.30.0 to 2.3.0, although the notes say the supported ranges haven't changed.</p>
+<figure class="flow"><div class="fg" style="grid-template-columns:1fr 8pt 1fr 8pt 1fr 8pt 1fr"><div class="nd">Agent run<br>in progress</div><div class="ar">→</div><div class="nd br">steer(“use the<br>new address”)</div><div class="ar">→</div><div class="nd">Queue holds<br>the update</div><div class="ar">→</div><div class="nd">Same run<br>continues with<br>the correction</div></div><figcaption>Fig. 2 · Live input in 0.30.0. Our drawing, based on the release notes.</figcaption></figure>
+<div class="pn"><div class="p"><b>＋ The upside</b>Steering fixes a daily annoyance with long agent runs. Both big features are opt-in, so existing code should mostly behave as before.</div><div class="n"><b>− The downside</b>A mixed fleet can fail to resume saved runs, and rolling back is awkward. Encrypted Redis sessions may need extra permissions.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Upgrade workers that read saved runs first, and keep them in place if you roll back.</li><li>Use <code>steer()</code> for “actually, change that” moments instead of cancelling and starting again.</li><li>If a hosted MCP call times out, check whether the tool already ran before you retry it.</li><li>Text agents behind a voice call can now take a caller's correction in the middle of a task.</li><li>Save <code>pending_input</code> separately from the run state, or a crash may lose the user's last message.</li></ol></div>
+</div></article>
+<div class="roundup"><div class="label">Also from the labs</div><ul><li><b>Claude Code 2.1.358</b> (Dec 23, 9:45 PM CT) changes auto mode on Windows. When a Git Bash <code>rm</code> command doesn't spell out its target, as in <code>cd out &amp;&amp; rm -rf *</code>, it now checks the command instead of asking or refusing.</li><li><b>Anthropic was quiet.</b> Its news page and API release notes show nothing dated December 23 or 24.</li><li><b>Codex</b> published several 0.181.0 alpha builds with no notes. The stable version is still 0.180.0.</li></ul></div>
+</section>
+
+<section class="sec"><h2><span>2 · New AI Tools</span><small>Agents that keep up when their tools change</small></h2>
+<article class="st"><div class="tag">Strands Agents · GitHub release notes · Dec 23</div><h3>Strands Agents 1.71.0 follows MCP servers when their tools change, and retries empty replies</h3>
+<div class="body">
+<p><b>Strands</b>, the open-source agent framework, released Python <b>1.71.0</b> and TypeScript <b>1.30.0</b>. In Python, when an MCP server changes its list of tools, the agent now <b>swaps in the new set</b>. In TypeScript and Rust, the MCP client can reconnect by itself after a drop.</p>
+<p>Python graphs get a <code>max_concurrency</code> cap, which stops a wide workflow from starting every branch at once. When a model says it wants a tool but names none, the empty reply now goes through the normal <b>retry strategy</b>. The release also adds model details for Claude Opus 5.6 and Sonnet 5.6, and corrects the context window listed for Sonnet 4.</p>
+<p>Several changes are marked as breaking. In TypeScript, <code>McpClient</code> becomes a provider and agents <b>close the MCP connections they open</b>. In Python, the new retry behaviour can add model calls that weren't there before.</p>
+<figure class="flow"><div class="fg" style="grid-template-columns:1fr 8pt 1fr 8pt 1fr 8pt 1fr"><div class="nd">MCP server<br>adds a tool</div><div class="ar">→</div><div class="nd">Server sends<br>“list changed”</div><div class="ar">→</div><div class="nd br">Strands swaps<br>the tool set</div><div class="ar">→</div><div class="nd">Agent can use<br>the new tool</div></div><figcaption>Fig. 3 · Live tool updates in Python 1.71.0. Our drawing, based on the release notes.</figcaption></figure>
+<div class="pn"><div class="p"><b>＋ The upside</b>These fixes target real production faults: stale tool lists, dropped connections and runaway parallel work.</div><div class="n"><b>− The downside</b>The notes are drafted automatically from commits, so important changes are easy to miss. Tools that change mid-session can also surprise a security review.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Set <code>max_concurrency</code> on any graph that calls a rate-limited API.</li><li>Allow only the tools you have approved. A server that can add tools can also add risky ones.</li><li>In TypeScript, check that no other code shares a connection the agent will now close.</li><li>Watch token spend after the upgrade, because retried empty replies cost money.</li><li>For live calls, keep the tool list fixed during a conversation so the agent stays predictable.</li></ol></div>
+</div></article>
+<div class="roundup"><div class="label">Also launched</div><ul><li><b>Playyy</b> led Product Hunt on December 23, with 254 points in one tracker's count. It makes designs, slide decks and websites on one canvas and keeps every element as an editable layer. Paste in a website address and it picks up the logo, colours and fonts.</li><li><b>YoLearn Live Tutor</b>, which offers live AI tutors, was eighth on the same list with 108 points.</li><li><b>smolagents 1.26.2</b> (Dec 24) fixes a privacy problem in its Gradio interface: each browser session now gets <b>its own agent, memory and upload folder</b>. Public sharing is off by default. If you host a <code>GradioUI</code> for several people, upgrade now. Agents that use a remote sandbox must be passed in as a function.</li></ul></div>
+</section>
+
+<section class="sec"><h2><span>3 · LLM &amp; Model Updates</span><small>One big open model, read twice</small></h2>
+<article class="st"><div class="tag">Z.ai · Hugging Face and GitHub, via search and the project README · Dec 23</div><h3>GLM-5.4's weights are out: a 754B model that runs 28 of its layers twice</h3>
+<div class="body">
+<p>Chinese lab <b>Z.ai</b> has published the weights of <b>GLM-5.4</b>, a month after the model launched. It is the company's first flagship <b>Loop Transformer</b>. The file stores <b>78 layers</b>, but each token passes through the middle 28 a second time, for <b>106 passes</b> in all. The idea is to get more thinking from the same number of parameters. Z.ai says the result matches models of 2 to 3 trillion parameters.</p>
+<p>Independent numbers are more modest. Artificial Analysis currently lists it at <b>37</b> on its Intelligence Index, third among open-weight models. Some trackers show 42, so they may be using another version of the index. At its top setting it wrote about <b>87,000 output tokens per task</b> and took about 14.5 minutes on Z.ai's API.</p>
+<p>Read the <b>licence</b>. It is a custom one, not MIT. Companies that sell API access to the model and earn above a revenue threshold must first pass a security review. Reports say that threshold was cut from <b>$10 billion to $1 billion</b> on the day of release, about four hours after the files appeared.</p>
+<figure class="flow"><div class="fg" style="grid-template-columns:1fr 8pt 1fr 8pt 1fr 8pt 1fr 8pt 1fr"><div class="nd">Token<br>goes in</div><div class="ar">→</div><div class="nd">Early<br>layers</div><div class="ar">→</div><div class="nd br">Middle 28<br>layers:<br>pass 1</div><div class="ar">→</div><div class="nd br">Same 28<br>layers:<br>pass 2</div><div class="ar">→</div><div class="nd">Remaining<br>layers, then<br>the answer</div></div><figcaption>Fig. 4 · The loop: the weights are stored once and used twice. Our drawing, from published descriptions.</figcaption></figure><table class="specs"><tr><th>Parameters</th><td>About 754B in the released files (the README says 744B, with 40B active)</td></tr><tr><th>Download</th><td>About 780 GB (default MXFP8)</td></tr><tr><th>API price</th><td>$1.40 in / $4.40 out per 1M tokens</td></tr><tr><th>Runs on</th><td>vLLM, SGLang, TokenSpeed, Transformers</td></tr></table><figure class="flow"><div class="bars"><div class="bar"><span>Kimi K3.1 Pro</span><span class="t"><i style="width:86%"></i></span><span class="v">43</span></div><div class="bar"><span>DeepSeek V4.1 Flash 1214</span><span class="t"><i style="width:76%"></i></span><span class="v">38</span></div><div class="bar hi"><span>GLM-5.4 (max)</span><span class="t"><i style="width:74%"></i></span><span class="v">37</span></div></div><figcaption>Fig. 5 · Artificial Analysis Intelligence Index, open-weight models. Bars run from 0 to 50. Our chart.</figcaption></figure>
+<div class="pn"><div class="p"><b>＋ The upside</b>A new kind of architecture is now open to inspect and run, with support in the main serving tools from the first day.</div><div class="n"><b>− The downside</b>It needs a very large server; one guide suggests four GB300 or eight B300 GPUs. The second pass adds compute, the model is wordy, and the licence changed within hours of release.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Try the hosted API before you price any hardware. A 780 GB model is a serious commitment.</li><li>Compare cost per finished task, not per token. Long outputs can cancel out a low price.</li><li>Save a copy of the licence with the exact commit you download, because the terms already moved once.</li><li>It is too slow for the live side of a voice agent. Consider it for overnight call analysis.</li><li>DeepSeek V4.1 Flash scores about the same and has an MIT licence, so test the two side by side.</li></ol></div>
+</div></article>
+<p class="quiet">We found no new model dated December 23 or 24 from OpenAI, Anthropic, Google, Meta, xAI, Mistral, DeepSeek, Qwen, Moonshot or MiniMax. We found no price changes either.</p>
+</section>
+
+<section class="sec"><h2><span>4 · Big AI News</span><small>Chips, rare earths and a security deal</small></h2>
+<article class="st"><div class="tag">US policy · WSJ, CNBC, Reuters via Yahoo, Japan Times and CTV · Dec 23</div><h3>Trump warns the chip export bill could start a trade war, as China is said to weigh rare earth curbs</h3>
+<div class="body">
+<p>President Trump still hasn't said whether he will sign the <b>Export Controls Modernization Act</b>, but he sounds less keen. He told the <i>Wall Street Journal</i> that it could push chip stocks “down very substantially”. In a later text message he said it would “likely cause a large-scale trade war, and worse”. He would rather protect only the top chips and sell China everything else.</p>
+<p><b>Reuters</b> reported, citing two unnamed sources, that Beijing is considering much wider <b>rare earth export limits</b>, up to a full ban, if the bill becomes law. Today China requires licences for <b>seven of the 17</b> rare earth elements. The new rules could also reach chipmaking machines built abroad with Chinese materials. The Dutch prime minister, Rob Jetten, has called the legislation a “bad, bad bill”.</p>
+<p>The bill passed the House <b>331–0</b> and the Senate without objection, so a veto might be overridden, although the congressional calendar makes that harder. Trump can sign it, veto it or let it become law without a signature. Nvidia edged up in early trading on Wednesday after Tuesday's 4.6% fall.</p>
+<figure class="flow"><div class="fg" style="grid-template-columns:1fr 8pt 1fr 8pt 1fr 8pt 1fr"><div class="nd">Bill on<br>Trump's desk</div><div class="ar">→</div><div class="nd br">Becomes law:<br>top AI chips<br>barred to China</div><div class="ar">→</div><div class="nd br">China limits<br>rare earths<br>(reported)</div><div class="ar">→</div><div class="nd">Chip and<br>hardware costs<br>may rise</div></div><figcaption>Fig. 6 · The escalation that markets are worried about. The last two steps are possibilities, not decisions. Our drawing.</figcaption></figure>
+<div class="pn"><div class="p"><b>＋ The upside</b>A slower decision leaves room for a narrower deal. Nvidia's own forecast already assumes no data-centre sales to China.</div><div class="n"><b>− The downside</b>Rare earths go into motors, magnets and chipmaking machines, so a ban would hurt far more than AI. The Reuters report rests on unnamed sources.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Expect GPU and cloud prices to be uncertain in early 2027. Keep some slack in your budget.</li><li>If you plan to buy hardware in the first quarter, get quotes now and check how long they hold.</li><li>API users are partly shielded, because providers absorb supply shocks first. Prices may follow later.</li><li>Keep one tested fallback model from a different provider and region.</li><li>Don't treat either outcome as settled. A decision could come during the holidays.</li></ol></div>
+</div></article>
+<article class="st"><div class="tag">Acquisition · TechCrunch, SecurityWeek, Globes, Calcalist · Dec 23</div><h3>Palo Alto Networks is buying Terra Security, whose AI agents attack your systems before criminals do</h3>
+<div class="body">
+<p><b>Palo Alto Networks</b> said on Wednesday that it plans to buy <b>Terra Security</b>, a two-year-old Israeli startup. Terra's AI agents run <b>penetration tests</b> on web apps, APIs, AI systems, cloud accounts and networks. They link small weaknesses together to show which ones an attacker could really use. A human specialist can supervise the agents before they try anything risky.</p>
+<p>The price was not announced. Press reports range from about <b>$450 million to $550 million</b>, for a company that had raised about $38 million. The deal should close in Palo Alto's fiscal third quarter of 2027. Terra will be built into the <b>Cortex</b> platform and will also be sold on its own. It is Palo Alto's second acquisition announced in under a week, after Clutch Security.</p>
+
+<div class="pn"><div class="p"><b>＋ The upside</b>Testing all the time beats one report a year. Showing which flaws can really be exploited saves teams from chasing long lists.</div><div class="n"><b>− The downside</b>An agent that attacks live systems can break them. Another independent tool is moving inside a large vendor's platform, where prices and focus may change.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>If you use Terra, ask now about contract terms and support after the deal closes.</li><li>Expect enterprise customers to test your AI agents with AI attackers. Do it yourself first.</li><li>Include your agent's tools and prompts in the next penetration test, not only its web pages.</li><li>For voice agents, test spoken prompt injection and attempts to pull out another caller's data.</li><li>Specialised agents with human sign-off are selling at high prices. That pattern works in other fields too.</li></ol></div>
+</div></article>
+<div class="roundup"><div class="label">In brief</div><ul><li><b>Anthropic shares</b> closed at <b>$152.91</b> on Wednesday, up <b>10.9%</b>, after supportive notes from Wall Street analysts. That recovers most of the two-day loss we reported yesterday.</li><li><b>SK Hynix</b> will put up to <b>13.4 trillion won (about $10 billion)</b> into an AI and chip fund during 2027. An outside manager will choose the investments. The board approved it on December 23, and the amount may change.</li><li><b>Ivanti</b>'s cloud IT service desk was still offline in the latest reports we found. The company took it down around December 21, after attackers used AI tools and stolen integration credentials. Microsoft says some intruders <b>added their own secrets</b> to customer accounts. If you connected Ivanti to Microsoft 365, replace those credentials and look for entries you didn't create.</li><li><b>A Beijing court</b> ruled that a company broke the law when it dismissed a software tester after moving to AI, the <i>South China Morning Post</i> reports. The court treated the move to AI as the company's own choice, not an outside event.</li><li><b>Funding:</b> we found no large AI round dated inside the window.</li></ul></div>
+</section>
+
+<section class="sec"><h2><span>5 · GitHub &amp; X</span><small>A seat belt for agents</small></h2>
+<table class="gh"><tr><th>Repository</th><th>What it does</th><th>Stars</th><th>Today</th></tr><tr><td><b>stablyai/orca</b></td><td>Runs many coding agents side by side on your own subscriptions.</td><td class="num">209.7K</td><td class="num">+3,007</td></tr><tr><td><b>NVIDIA/NOCA</b></td><td>Computer-use agent for desktop, browser and terminal work.</td><td class="num">11.7K</td><td class="num">+1,654</td></tr><tr><td><b>nextlevelbuilder/ui-ux-pro-max-skill</b></td><td>Skill that gives coding agents UI and UX design knowledge.</td><td class="num">169.2K</td><td class="num">+1,267</td></tr><tr><td><b>pingdotgg/t3code</b></td><td>Control Claude Code, Codex and others from a computer or phone.</td><td class="num">110.4K</td><td class="num">+1,050</td></tr><tr><td><b>kalil0321/reverse-api-engineer</b></td><td>Turns a website into a typed API client. Check the site's terms first.</td><td class="num">9.3K</td><td class="num">+851</td></tr><tr><td><b>google-gemini/demolab</b></td><td>Skills, prompts and scripts for rebuilding Gemini demos.</td><td class="num">8.9K</td><td class="num">+550</td></tr><tr><td><b>hacksider/Deep-Live-Cam</b></td><td>Real-time face swap from one image. High potential for misuse.</td><td class="num">101.6K</td><td class="num">+447</td></tr><tr><td><b>alibaba/open-code-review</b></td><td>Code review that mixes fixed rules with an LLM agent.</td><td class="num">60.6K</td><td class="num">+440</td></tr><tr><td><b>anthropics/sandbox-runtime</b></td><td>Limits what a process can read, write and reach, without a container.</td><td class="num">8.1K</td><td class="num">+429</td></tr><tr><td><b>earendil-works/pi</b></td><td>Agent toolkit: one LLM API, agent loop, terminal UI and coding CLI.</td><td class="num">129.2K</td><td class="num">+424</td></tr></table><p class="tnote">GitHub daily trending page, read on Dec 24 at about 12:10 UTC, sorted by stars gained. A selection of ten.</p>
+<article class="st"><div class="tag">anthropics/sandbox-runtime · GitHub · Trending Dec 24</div><h3>Trending: a small sandbox that keeps an agent away from your files and network</h3>
+<div class="body">
+<p>This one isn't new, but it is climbing today and it solves a common problem. Anthropic's <b>sandbox-runtime</b> (<code>srt</code>) wraps any command and limits what it can read, write and connect to. It needs <b>no container</b>. Claude Code uses it, and it also works for local MCP servers and scripts.</p>
+<p>On macOS it uses the built-in Seatbelt system. On Linux it uses <b>bubblewrap</b> and removes direct network access. Traffic must go through a proxy that allows only the domains you list. By default <b>all network access and all writes are blocked, but reads are allowed</b>, so you have to block folders such as <code>~/.ssh</code> yourself. It is a beta research preview, and the Windows version is an alpha.</p>
+<figure class="flow"><div class="fg" style="grid-template-columns:1fr 8pt 1fr 8pt 1fr 8pt 1fr"><div class="nd">Agent runs<br>a command</div><div class="ar">→</div><div class="nd br">srt wraps it:<br>no direct<br>network</div><div class="ar">→</div><div class="nd">Proxy checks<br>the domain<br>list</div><div class="ar">→</div><div class="nd">Allowed site,<br>or blocked</div></div><figcaption>Fig. 7 · How sandbox-runtime controls network access. Our drawing, from the README.</figcaption></figure>
+<div class="pn"><div class="p"><b>＋ The upside</b>It is light enough to use on every command. It also blocks a trick where an allowed name points at an internal address.</div><div class="n"><b>− The downside</b>The defaults still let a process read your files. Several options weaken the protection, and Linux handles file patterns less fully than macOS.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Wrap local MCP servers you didn't write. They run with your permissions.</li><li>Add <code>~/.ssh</code>, cloud credentials and <code>.env</code> files to the blocked-read list on day one.</li><li>Keep the domain list short. An allowed upload site is a way out for stolen data.</li><li>Use virtual machines or gVisor for code from strangers. This tool is a seat belt, not a vault.</li><li>If a voice agent runs scripts after a call, sandbox them, because callers can influence the input.</li></ol></div>
+</div></article>
+<div class="roundup"><div class="label">On X</div><ul><li><b>The post of the day</b> was Altman's agency proposal, our top story.</li><li>We found no other widely shared AI demo that we could date to the last 24 hours. X itself is blocked in this session, so we may have missed some.</li></ul></div>
+</section>
+
+<section class="sec"><h2><span>6 · DevOps &amp; Kubernetes</span><small>Turn it off and on again, officially</small></h2>
+<article class="st"><div class="tag">Karpenter · Kubernetes SIGs · GitHub release notes · Dec 24</div><h3>Karpenter 1.16.0 can fix a drifted node with a reboot instead of replacing it</h3>
+<div class="body">
+<p><b>Karpenter</b>, the tool that adds and removes Kubernetes nodes automatically, released core version <b>1.16.0</b> overnight. The biggest change is <b>in-place drift through a reboot</b>. When a node no longer matches its settings, Karpenter can now reboot it, where before it had to start a new machine. That matters most for GPU nodes that are hard to get back.</p>
+<p>Many fixes make reboots safer. Rebooted nodes now <b>count against disruption budgets</b> until they are ready, and pods are deleted before the reboot. If some pods can't be deleted, the reboot goes ahead <b>anyway</b> and no longer stalls. NodePools also get a back-off for drift, new metrics show overdue repairs, and there is early support for predictions from the Vertical Pod Autoscaler.</p>
+<p><b>Six commits are marked as breaking.</b> Most concern code that builds on Karpenter. For operators, DaemonSet pods are no longer drained before an in-place reboot, and the <code>unschedulable_pods_count</code> metric now returns to 0 when nothing is waiting. Clusters on Kubernetes 1.36 or 1.37 that count pod overhead twice can use the temporary <code>PodOverheadDoubleCounting</code> feature gate.</p>
+<figure class="flow"><div class="fg" style="grid-template-columns:1fr 8pt 1fr 8pt 1fr 8pt 1fr"><div class="nd">Node drifts<br>from its<br>settings</div><div class="ar">→</div><div class="nd">Pods deleted,<br>within the<br>budget</div><div class="ar">→</div><div class="nd br">Node reboots<br>in place</div><div class="ar">→</div><div class="nd">Node ready;<br>pods return</div></div><figcaption>Fig. 8 · In-place drift in 1.16.0, simplified. Our drawing, from the release notes.</figcaption></figure><table class="specs"><tr><th>Version</th><td>Core v1.16.0</td></tr><tr><th>Breaking</th><td>Six commits marked “!”</td></tr><tr><th>AWS provider</th><td>Still v1.15.5 (Dec 16)</td></tr><tr><th>Azure provider</th><td>Still v1.15.2 (Nov 6)</td></tr></table>
+<div class="pn"><div class="p"><b>＋ The upside</b>Keeping a scarce GPU machine is cheaper and often faster than finding another. The budget fix stops reboots from quietly taking down too many nodes.</div><div class="n"><b>− The downside</b>You can't use it on AWS or Azure until their versions catch up. Rebooting past pods that won't leave could cut off work you care about.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>On EKS or AKS, wait for your provider's release and don't mix versions.</li><li>Update alerts that rely on <code>unschedulable_pods_count</code>, because a missing value now shows as 0.</li><li>Check that logging and network DaemonSets can handle a sudden restart.</li><li>Mark nodes that carry live calls as do-not-disrupt, and set tight disruption budgets for them.</li><li>If you self-host models on GPUs, test this in January. It could shorten node repairs.</li></ol></div>
+</div></article>
+<div class="roundup"><div class="label">One more to patch</div><ul><li><b>OpenTofu 1.13.13</b> was tagged on December 22 at 8:28 AM CT, just inside yesterday's window, and we missed it. If you still need <b>containerd 2.4.4, 2.3.9 or 2.0.15</b>, the security fixes in yesterday's paper remain the priority.</li></ul></div>
+<p class="quiet">There was no Kubernetes release in the window. The newest is still v1.38.0 (Dec 16). We also checked Helm, Argo CD, Istio, Cilium, etcd, KEDA, Kueue, Gateway API, cert-manager and Flux, and none has a newer version from the last 24 hours.</p>
+</section>
+
+<section class="sec"><h2><span>7 · Voice AI Corner</span><small>Quiet day, loud deadline</small></h2>
+<p class="quiet">It was a quiet day for voice. We found no launch dated December 23 or 24 from OpenAI Realtime, ElevenLabs, Retell, Vapi, Twilio, Deepgram, Cartesia, AssemblyAI, LiveKit or Pipecat.</p>
+<div class="roundup"><div class="label">Deadline check for voice builders</div><ul><li><b>One week left: ElevenLabs' default voices expire on December 31.</b> This isn't new, but it can break a live phone agent. ElevenLabs' help page says these voices can't be used after that date. They exist only in accounts created before March 2026.</li><li>Search your code, agent settings and database for hard-coded voice IDs. Lists online count 19 to 21 affected voices. Well-known ones include Sarah (<code>EXAVITQu4vr4xnSDxMaL</code>) and George (<code>JBFqnCBsd6RMkjVDRZzb</code>).</li><li><b>Don't count on a redirect.</b> We found no promise that old IDs will point to new voices, and no stated cut-off time. Pick a replacement, listen to it on a real call and switch before the holiday weekend.</li><li><b>Next date:</b> AssemblyAI's older streaming models retire on February 1, 2027, according to LiveKit's release notes.</li></ul></div>
+</section>
+
+<section class="sec"><h2><span>8 · Video AI Generation</span><small>Read the price tag</small></h2>
+<article class="st"><div class="tag">Higgsfield · PR Newswire via Yahoo Finance, FourWeekMBA, pricing guides · Dec 23</div><h3>Higgsfield promotes Kling 4.5 Preview, but check the “half price” talk before you buy</h3>
+<div class="body">
+<p><b>Higgsfield</b> put out a press release on Wednesday saying Kuaishou's <b>Kling 4.5 Preview</b> is on its paid plans. Some trackers say the model has been there since December 14, so this looks more like marketing than a launch. The model makes one continuous take of up to <b>45 seconds with sound</b>, up from 30 seconds in Kling 4.0. <b>Draft Mode</b> gives a cheap 480p preview before the 1080p version.</p>
+<p>The price is the useful part. On Higgsfield's API, 1080p costs a reported <b>$0.197 per second</b> and a 480p draft <b>$0.049</b>. Fal.ai lists the same 1080p price. On subscription plans, one analysis puts the saving at about <b>38%</b> on a mid-tier plan, not half. A launch discount is said to run until January 3.</p>
+<figure class="flow"><div class="bars"><div class="bar hi"><span>45 s at 1080p</span><span class="t"><i style="width:89%"></i></span><span class="v">$8.87</span></div><div class="bar"><span>45 s draft at 480p</span><span class="t"><i style="width:22%"></i></span><span class="v">$2.21</span></div></div><figcaption>Fig. 9 · Cost of one full-length take at the reported API prices. Our arithmetic; bars run from $0 to $10.</figcaption></figure>
+<div class="pn"><div class="p"><b>＋ The upside</b>A 45-second take with sound can carry a whole ad. At about a quarter of the price, drafts make it affordable to try ideas.</div><div class="n"><b>− The downside</b>Credit-based plans make prices hard to compare, and sources disagree on the credits per clip. The model is still a preview.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Approve a 480p draft first. Four drafts cost about as much as one final version.</li><li>Work out the cost per <b>approved</b> second, including the takes you throw away.</li><li>If you need steady volume, compare API pricing with a plan, and ignore discounts that end soon.</li><li>Read the exact number of credits on the Generate button before you run a long clip.</li><li>Keep prompts and reference images outside the platform, so you can move to another reseller.</li></ol></div>
+</div></article>
+<p class="quiet">We found nothing new in the window from Runway, HeyGen, Canva, Luma, Pika, Google, Meta or ByteDance.</p>
+</section>
+
+<section class="sec srcs"><h2><span>Sources</span><small>Grouped by section</small></h2>
+<div class="src">
+<h4>Top Story</h4>
+<div>https://x.com/sama/status/2135841878721589325</div>
+<div>https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems/</div>
+<div>https://stockanalysis.com/news/altman-federal-agency-cap-ai-intelligence/</div>
+<div>https://aiweekly.co/alerts/altman-proposes-federal-agency-to-cap-advanced-ai-systems</div>
+<div>https://www.inquisitr.com/sam-altman-proposes-federal-ai-agency/</div>
+<div>https://www.calcalistech.com/ctechnews/article/sjrqswc11xx</div>
+<div>https://qz.com/what-a-federal-ai-agency-could-look-like</div>
+<div>https://www.latintimes.com/senators-urge-openai-back-ai-regulator-act-603044</div>
+<div>https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies</div>
+<h4>1 · Claude &amp; OpenAI</h4>
+<div>https://www.datastudios.org/post/chatgpt-codex-sound-generation-paid-plans-go-plus-pro-synthid</div>
+<div>https://pasqualepillitteri.it/en/news/45988/chatgpt-codex-sound-effects-music</div>
+<div>https://news.sulat.com/2026/12/24/chatgpt-codex-sound-generation/</div>
+<div>https://mlq.ai/news/chatgpt-and-codex-can-now-generate-sound-effects-ambience-and-music/</div>
+<div>https://en.kocpc.com.tw/archives/29837</div>
+<div>https://help.openai.com/en/articles/9624314-model-release-notes</div>
+<div>https://puppyip.com/en/resources/chatgpt-gpt-56-sol-terra-retirement-december-23-guide</div>
+<div>https://chatmaxima.com/blog/gpt-5-6-retired-chatgpt-api/</div>
+<div>https://github.com/openai/openai-agents-python/releases/tag/v0.30.0</div>
+<div>https://github.com/openai/codex/releases</div>
+<div>https://github.com/anthropics/claude-code/releases</div>
+<div>https://www.anthropic.com/news</div>
+<div>https://platform.claude.com/docs/en/release-notes/overview</div>
+<h4>2 · AI Tools</h4>
+<div>https://github.com/strands-agents/harness-sdk/releases/tag/python/v1.71.0</div>
+<div>https://github.com/huggingface/smolagents/releases</div>
+<div>https://huntmonitor.co/day/2026-12-23/</div>
+<div>https://www.producthunt.com/products/playyy</div>
+<h4>3 · Models</h4>
+<div>https://github.com/zai-org/GLM-5</div>
+<div>https://flaviocopes.com/glm-5-4/</div>
+<div>https://cellcog.ai/blog/glm-5-4/</div>
+<div>https://neurohive.io/en/news/glm-5-4-loop-transformer-open-weights/</div>
+<div>https://opentools.ai/news/zai-glm-5-4-open-weights-loop-transformer-license</div>
+<div>https://dev.to/paullovelace/glm-54-open-weights-are-live-754b-loop-transformer-780gb-download-and-the-1-billion-dollar-1c2f</div>
+<div>https://artificialanalysis.ai/models/glm-5-4</div>
+<div>https://www.benchleader.com/models/glm-5-4</div>
+<h4>4 · Big News</h4>
+<div>https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html</div>
+<div>https://finance.yahoo.com/economy/policy/articles/trump-says-chip-export-bill-111200615.html</div>
+<div>https://www.cnbc.com/2026/12/23/briefing-room-nvidia-credit-trump-chip-bill.html</div>
+<div>https://finance.yahoo.com/energy/articles/exclusive-china-weighs-broader-rare-083943847.html</div>
+<div>https://www.japantimes.co.jp/business/2026/12/24/tech/china-rare-earth-us-chip-bill/</div>
+<div>https://www.bloomberg.com/news/articles/2026-12-23/china-weighs-rare-earth-curbs-over-us-chip-bill-reuters-says</div>
+<div>https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/</div>
+<div>https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/</div>
+<div>https://www.calcalistech.com/ctechnews/article/cn64e4wv6</div>
+<div>https://dealroom.co/news/184456-palo-alto-to-buy-israel-s-terra-security-for-450m/</div>
+<div>https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-anthropic-rises-on-bullish-sentiment-from-wall-street-analysts/</div>
+<div>https://unbiasedheadlines.com/article/anthropic-stock-closes-up-109-at-15291-recovering-from-two-day-11-slide</div>
+<div>https://money.usnews.com/investing/news/articles/2026-12-23/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors</div>
+<div>https://en.edaily.co.kr/news/eda202612245100/</div>
+<div>https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/</div>
+<div>https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/</div>
+<div>https://unbiasedheadlines.com/article/ivanti-itsm-cloud-stays-offline-as-microsoft-says-attackers-added-their-own</div>
+<div>https://www.scmp.com/economy/china-economy/article/3379121/beijing-court-rules-ai-lay-unlawful-warns-firms-not-shift-tech-risks-staff</div>
+<h4>5 · GitHub &amp; X</h4>
+<div>https://github.com/trending?since=daily</div>
+<div>https://github.com/anthropics/sandbox-runtime</div>
+<div>https://github.com/stablyai/orca</div>
+<h4>6 · DevOps &amp; Kubernetes</h4>
+<div>https://github.com/kubernetes-sigs/karpenter/releases/tag/v1.16.0</div>
+<div>https://github.com/aws/karpenter-provider-aws/releases</div>
+<div>https://proxy.golang.org (release dates of Kubernetes, Helm, Argo CD, Istio, Cilium, etcd, KEDA, Kueue, OpenTofu and others)</div>
+<h4>7 · Voice AI</h4>
+<div>https://elevenlabs.io/docs/help-center/product/voice-customization/my-voices/what-are-default-voices</div>
+<div>https://voicefieldguide.com/elevenlabs-default-voices</div>
+<div>https://istarsoft.com/guides/elevenlabs-default-voices-end-dec-31-migration/</div>
+<div>https://github.com/livekit/agents/releases</div>
+<div>https://github.com/pipecat-ai/pipecat/releases</div>
+<h4>8 · Video AI</h4>
+<div>https://finance.yahoo.com/technology/ai/articles/higgsfield-launches-kling-4-5-140000762.html</div>
+<div>https://fourweekmba.com/ai-kling-4-5-on-higgsfield-checked-38-below-fal-not-half/</div>
+<div>https://open.higgsfield.ai/models/kling-video/v4.5-preview/text-to-video/playground</div>
+<div>https://aliteq.com/kling-4-5-on-higgsfield</div>
+</div>
+<p class="note">Editor's note: This paper is written by Claude, which is made by Anthropic. Anthropic competes with OpenAI, the subject of today's top story, and appears in several items. How we read the sources: the GitHub release pages, READMEs and trending page, Anthropic's news page and documentation, and the package registries were opened directly. This session's network settings blocked OpenAI, X, Hugging Face and most news sites, so those stories rest on search extracts and were not read in full. Check the originals before you rely on an exact figure. On timing: the GLM-5.4 files were reportedly first uploaded about 45 minutes before our window opened, and the announcement and licence change came the same day. The WSJ remarks and the first Reuters report on rare earths also appeared shortly before the window, and coverage continued through it. The ElevenLabs deadline and the Ivanti shutdown are older and are included because they need action now.</p>
+</section>
+</body></html>
