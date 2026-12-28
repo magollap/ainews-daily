@@ -1,0 +1,299 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>↓: AI Daily — Monday, December 28, 2026</title>
+<style>@page { size: Letter; margin: 0.5in 0.5in 0.6in 0.5in; background:#fbf8f1; }
+:root { --ink:#16130f; --paper:#fbf8f1; --rule:#16130f; --accent:#a3260f; --mute:#6a6359; --green:#2f6b3a; }
+* { box-sizing:border-box; }
+html,body { background:var(--paper); }
+body { font-family:"DejaVu Serif","Liberation Serif",serif; font-size:8.7pt; line-height:1.4; color:var(--ink); margin:0; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+code { white-space:nowrap; font:7.6pt "DejaVu Sans Mono",monospace; background:#efe8d8; padding:0 2px; }
+.mast { text-align:center; border-bottom:3px double var(--rule); padding-bottom:6pt; margin-bottom:5pt; }
+.mast .kicker { font:700 7pt "Liberation Sans",sans-serif; letter-spacing:.22em; text-transform:uppercase; color:var(--accent); }
+.mast h1 { font:700 46pt "DejaVu Serif",serif; letter-spacing:-.02em; margin:2pt 0 0; line-height:1; }
+.mast h1 span { color:var(--accent); }
+.edition { display:flex; justify-content:space-between; border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); padding:3pt 2pt; margin-bottom:9pt; font:700 7.2pt "Liberation Sans",sans-serif; letter-spacing:.1em; text-transform:uppercase; }
+.label { font:700 6.8pt "Liberation Sans",sans-serif; letter-spacing:.18em; text-transform:uppercase; color:var(--accent); margin-bottom:2pt; }
+.top { display:grid; grid-template-columns:1.6fr 1fr; gap:14pt; border-bottom:2px solid var(--rule); padding-bottom:10pt; margin-bottom:8pt; }
+.top h2 { font:700 20pt "DejaVu Serif",serif; line-height:1.08; margin:0 0 6pt; letter-spacing:-.01em; }
+.topart .body p:first-child::first-letter { font:700 26pt "DejaVu Serif",serif; float:left; line-height:.9; margin:2pt 3pt 0 0; color:var(--accent); }
+.box { background:var(--ink); color:var(--paper); padding:10pt 11pt; align-self:start; }
+.box .label { color:#f0b429; }
+.box h3 { font:700 12.5pt "DejaVu Serif",serif; margin:0 0 6pt; }
+.box ol { margin:0; padding-left:13pt; }
+.box li { margin-bottom:5pt; font-size:8pt; line-height:1.32; }
+.box li b { color:#f0b429; }
+.toc { font:700 6.8pt "Liberation Sans",sans-serif; letter-spacing:.1em; text-transform:uppercase; color:var(--mute); text-align:center; margin-bottom:10pt; }
+.sec { margin-bottom:10pt; }
+.sec > h2 { font:700 10pt "Liberation Sans",sans-serif; letter-spacing:.2em; text-transform:uppercase; border-top:3px solid var(--rule); border-bottom:1px solid var(--rule); padding:3pt 0; margin:0 0 8pt; display:flex; justify-content:space-between; break-after:avoid; }
+.sec > h2 small { font-weight:400; letter-spacing:.06em; color:var(--mute); text-transform:none; font-size:8pt; }
+article.st { border-bottom:1px solid #cfc7b6; padding-bottom:9pt; margin-bottom:9pt; }
+.tag { font:700 6.4pt "Liberation Sans",sans-serif; letter-spacing:.1em; text-transform:uppercase; color:var(--mute); break-after:avoid; }
+article h3 { font:700 13pt "DejaVu Serif",serif; line-height:1.15; margin:1pt 0 4pt; break-after:avoid; }
+.st .body { column-count:2; column-gap:16pt; column-rule:1px solid #ddd5c4; }
+.body p { margin:0 0 4pt; text-align:justify; hyphens:auto; }
+table.specs { width:100%; border-collapse:collapse; margin:4pt 0 5pt; font:7.4pt "Liberation Sans",sans-serif; break-inside:avoid; }
+table.specs tr { display:inline-table; width:49.5%; }
+table.specs th { text-align:left; width:34%; color:var(--accent); font-weight:700; letter-spacing:.04em; padding:1.5pt 4pt; border-bottom:1px dotted #bdb5a3; vertical-align:top; }
+table.specs td { padding:1.5pt 4pt; border-bottom:1px dotted #bdb5a3; }
+figure.flow { margin:5pt 0 6pt; padding:6pt; background:#f1ebde; border:1px solid #d8cfbd; break-inside:avoid; }
+.fg { display:grid; row-gap:4pt; align-items:center; }
+.nd { background:var(--paper); border:1.2px solid var(--ink); padding:3pt 4pt; font:700 6.8pt "Liberation Sans",sans-serif; text-align:center; line-height:1.2; border-radius:2pt; }
+.nd.br { border-style:dashed; color:var(--accent); border-color:var(--accent); }
+.ar { text-align:center; font:700 10pt "DejaVu Sans",sans-serif; color:var(--accent); }
+figcaption { font:italic 6.8pt "DejaVu Serif",serif; color:var(--mute); margin-top:4pt; }
+.pn { display:grid; grid-template-columns:1fr 1fr; gap:8pt; margin:5pt 0; break-inside:avoid; }
+.pn > div { padding:4pt 6pt; font-size:8pt; line-height:1.35; }
+.pn b { display:block; font:700 6.6pt "Liberation Sans",sans-serif; letter-spacing:.14em; text-transform:uppercase; margin-bottom:1.5pt; }
+.pn .p { border-left:3px solid var(--green); background:#eaf0e4; } .pn .p b { color:var(--green); }
+.pn .n { border-left:3px solid var(--accent); background:#f5e6e0; } .pn .n b { color:var(--accent); }
+.why { break-inside:avoid; font-size:8pt; }
+.why > b { font:700 6.6pt "Liberation Sans",sans-serif; letter-spacing:.14em; text-transform:uppercase; color:var(--accent); }
+.why ol { margin:2pt 0 0; padding-left:14pt; column-count:1; }
+.why li { margin:0 0 1.5pt; font-style:italic; }
+.topart .why, .topart .pn { font-size:8pt; }
+.roundup { background:#f1ebde; border-top:2px solid var(--accent); padding:6pt 9pt; margin:4pt 0 6pt; break-inside:avoid; }
+.roundup ul { margin:2pt 0 0; padding-left:12pt; } .roundup li { margin-bottom:3pt; font-size:8pt; }
+.quiet { font-style:italic; color:var(--mute); border-left:2px solid var(--accent); padding-left:6pt; margin:4pt 0 6pt; font-size:8pt; }
+table.gh { width:100%; border-collapse:collapse; font-size:7.8pt; margin:2pt 0 3pt; }
+table.gh th { font:700 6.4pt "Liberation Sans",sans-serif; letter-spacing:.1em; text-transform:uppercase; text-align:left; border-bottom:1.5px solid var(--rule); padding:2pt 3pt; }
+table.gh td { padding:2.4pt 3pt; border-bottom:1px dotted #bdb5a3; vertical-align:top; }
+table.gh td.num { font-family:"Liberation Sans",sans-serif; white-space:nowrap; color:var(--accent); font-weight:700; }
+.tnote { font:italic 7pt "DejaVu Serif",serif; color:var(--mute); margin:0 0 8pt; }
+.srcs { break-before:page; }
+.src { font:6.9pt "Liberation Sans",sans-serif; line-height:1.35; column-count:2; column-gap:14pt; word-break:break-all; }
+.src h4 { font:700 7pt "Liberation Sans",sans-serif; letter-spacing:.14em; text-transform:uppercase; margin:6pt 0 1.5pt; color:var(--accent); break-after:avoid; }
+.src div { margin:0 0 2pt; }
+.note { font:italic 7.2pt "DejaVu Serif",serif; color:var(--mute); margin-top:8pt; border-top:1px solid #cfc7b6; padding-top:4pt; }
+
+.bars { break-inside:avoid; margin:4pt 0 2pt; font:7pt "Liberation Sans",sans-serif; }
+.bar { display:grid; grid-template-columns:30% 1fr 13%; align-items:center; gap:4pt; margin:2pt 0; }
+.bar .t { height:8pt; background:#d8cfbd; position:relative; }
+.bar .t i { position:absolute; left:0; top:0; bottom:0; background:var(--ink); }
+.bar.hi .t i { background:var(--accent); }
+.bar .v { text-align:right; font-weight:700; }
+.box code { background:#3a332a; color:#f5ecd9; }
+
+.st figcaption{margin:0 0 5pt}
+.body ul { margin:0 0 4pt; padding-left:12pt; } .body li { margin:0 0 1.5pt; }
+.fg { margin-bottom:9pt; }
+article h3 { break-inside:avoid; }
+.nd { font-size:6.4pt; padding:3pt 2pt; }
+.st table.specs tr { display:table-row; width:auto; } .st table.specs th { width:32%; }
+.st .why { break-inside:auto; } .why li { break-inside:avoid; } .why > b { break-after:avoid; }
+.src { font-size:6.3pt; line-height:1.28; } .src div { margin:0 0 1.2pt; } .src h4 { margin:4pt 0 1pt; }
+.note { font-size:7pt; margin-top:5pt; }
+.top { gap:8pt 14pt; }
+.top h2 { font-size:18.5pt; }
+.top .wide { grid-column:1/-1; }
+.top .wide .why { font-size:7.8pt; line-height:1.32; }
+.top .wide .why ol { column-count:2; column-gap:18pt; }
+.top .tr .pn { grid-template-columns:1fr; gap:5pt; margin:7pt 0 0; font-size:7.8pt; }
+.top .tr .pn > div { font-size:7.7pt; }
+.box li { margin-bottom:4.4pt; }
+.whole { break-inside:avoid; }
+.edition { font-size:6.6pt; letter-spacing:.07em; }
+</style><style>.top .wide .pn{margin:0 0 4pt} .top{padding-bottom:6pt} .roundup{break-inside:auto} .roundup .label{break-after:avoid}.toc{letter-spacing:.05em}</style><style>.nd{font-size:6.3pt}.bar{grid-template-columns:30% 1fr 15%}</style></head><body><header class="mast"><div class="kicker">All the AI news that fits the last 24 hours</div><h1><span>↓:</span> AI Daily</h1></header>
+<div class="edition"><span>Monday, December 28, 2026</span><span>Edition for Manohar · Last 24 hours</span><span>Window: Dec 27, 6:07 AM – Dec 28, 6:07 AM CT</span></div>
+
+<div class="top"><div class="tl"><div class="label">Top Story · Anthropic · Privacy · Sun, Dec 27</div>
+<h2>Anthropic switches off a hidden check that inspected some Claude Desktop users’ computers</h2>
+<article class="topart"><div class="body">
+<p>Anthropic has turned off a hidden module in <b>Claude Desktop</b> that could profile a user’s computer. Addy Osmani, who works on Claude Code, confirmed it on X on Sunday after outside developers took the app apart. He called it <b>a test on some accounts</b> to catch account farms and people who resell access, and said it <b>didn’t read chats</b>.</p><p>The module is called <b>Umber Finch</b>. It shipped as an encrypted file, and Anthropic’s server sent the key. Run offline on Windows, it made <b>153 system queries</b> and filled a <b>136-field report</b>: machine ID, security-chip keys, antivirus status, user names, open ports. The app also counted key presses and mouse events for five seconds, but not which keys.</p><p>That is what the code <b>can</b> ask. In the one live session made public, the server asked for <b>26 checks</b>, and nobody has shown a full report being sent. Anthropic hasn’t said how many accounts were tested, what it kept, or whether the check will return.</p>
+<figure class="flow"><div class="fg" style="grid-template-columns:1fr 8pt 1fr 8pt 1fr 8pt 1fr"><div class="nd">You sign in;<br>app waits<br>30 seconds</div><div class="ar">→</div><div class="nd">Server sends<br>a key and<br>a checklist</div><div class="ar">→</div><div class="nd br">Hidden module<br>unlocks and<br>inspects the PC</div><div class="ar">→</div><div class="nd">Answers go<br>back to<br>Anthropic</div></div><figcaption>Fig. 1 · How the check ran, from outside audits of the app. Our drawing.</figcaption></figure>
+<table class="specs"><tr><th>First seen</th><td>Linux build of December 15</td></tr><tr><th>Removed from</th><td>19.39161.8, uploaded December 28</td></tr><tr><th>Still inside</th><td>20.3155.1 (December 24), when Sulat checked</td></tr><tr><th>Off switch</th><td>Developers found no user setting for it</td></tr></table>
+</div></article></div>
+<div class="tr"><aside class="box"><div class="label">Today in 60 seconds</div><h3>The short version</h3><ol>
+<li><b>Claude Desktop</b> had a hidden device check. Anthropic says it was a test and is now off.</li>
+<li><b>Claude Code on the web</b> may have damaged files from Sunday, 4:40 to 5:30 AM Central. Check yours.</li>
+<li><b>Trump</b> won’t sign the AI chip bill after all, but it still becomes law on January 1.</li>
+<li><b>Mistral</b> confirms a break-in to Vibe sandboxes from November 3 and 4. Replace any keys you kept there.</li>
+<li><b>China’s first AI law</b> reaches its legislature: 81 articles, with special rules for “key AI”.</li>
+<li><b>AI-assisted hackers</b> hit more than 50 Chinese payment firms, Caixin reports.</li>
+<li><b>Gemini</b> Carbon and Neon will refuse to help break widely used encryption.</li>
+<li><b>TinyASR</b> from Telegram fits speech recognition into about 35 MB per language, but it’s GPL.</li>
+<li><b>Kubernetes 1.35</b> enters maintenance mode today. Support ends February 28.</li>
+<li><b>PaperCut’s</b> emergency fix is due today at 5 PM Central.</li></ol></aside>
+</div>
+<div class="wide"><div class="pn"><div class="p"><b>＋ The upside</b>The test ended within a day of going viral, and Osmani said publicly that he has asked for a higher bar. Resale and account theft are real problems, and the module’s own note describes it as anti-fraud code.</div><div class="n"><b>− The downside</b>Users weren’t told and had no way to opt out. It is the second such case this year: in July Anthropic removed hidden tracking code from Claude Code. The privacy policy doesn’t mention antivirus, keyboards or mice.</div></div><div class="why"><b>Why it matters for builders</b><ol><li>Update Claude Desktop, then check your version number. The higher-numbered 20.3155.1 still carried the file when Sulat looked.</li><li>Don’t rely on a custom gateway for privacy. The developers found that Claude Code still sends telemetry to Anthropic when <code>ANTHROPIC_BASE_URL</code> points elsewhere.</li><li>If telemetry matters to you, test <code>DISABLE_TELEMETRY</code> and watch the traffic. They say model requests still carry a device ID.</li><li>If your own app fights fraud, say what you collect before someone else does. A short notice costs less than a week of headlines.</li><li>Voice products collect even more sensitive signals, such as voiceprints and call metadata. List them in plain words in your policy.</li></ol></div></div></div>
+<div class="toc">Inside · 1 Claude &amp; OpenAI · 2 AI Tools · 3 Models · 4 Big News · 5 GitHub &amp; X · 6 DevOps &amp; K8s · 7 Voice AI · 8 Video AI · Sources</div>
+
+<section class="sec"><h2><span>1 · New Claude &amp; OpenAI Features</span><small>No new features, but check your files</small></h2>
+<article class="st"><div class="tag">Anthropic · Claude status page · Resolved Dec 27, 7:14 AM CT</div><h3>Used Claude Code on the web early Sunday? Some of your files may be missing or damaged</h3>
+<div class="body">
+<p>A fault at Anthropic’s cloud provider left some <b>Claude Code on the web</b> and <b>Claude Cowork</b> sessions unresponsive on Sunday. Sessions work again, but the closing note has a warning: files in cloud sessions <b>may be missing or damaged</b>.</p><p>The period to check is <b>10:40 to 11:30 UTC on December 27</b>, or 4:40 to 5:30 AM Central. An earlier update said a “small share” of sessions was affected, and that the damage could reach <b>files written afterwards</b> in the same session.</p>
+<figure class="flow"><div class="fg" style="grid-template-columns:1fr 8pt 1fr 8pt 1fr 8pt 1fr"><div class="nd">Session used in<br>that period?</div><div class="ar">→</div><div class="nd">Check its files,<br>including<br>later ones</div><div class="ar">→</div><div class="nd br">Damaged?<br>Carry on in a<br>new session</div><div class="ar">→</div><div class="nd">Keep the old<br>one: don’t delete<br>or archive it</div></div><figcaption>Fig. 2 · What Anthropic’s status page tells users to do. Our drawing.</figcaption></figure>
+<div class="pn"><div class="p"><b>＋ The upside</b>The status page gave exact times and clear steps within about two hours of the first alert.</div><div class="n"><b>− The downside</b>The page doesn’t say how many files were lost or whether they can be recovered. Anyone who doesn’t read status pages may never know.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>If a scheduled job ran in the cloud early Sunday, compare its output with what reached your repository.</li><li>Commit and push often. A cloud session is a workspace, not a place to store work.</li><li>Have long agent jobs save progress to Git or object storage at every step.</li><li>Add a simple check at the end of each run: do the files exist, and do the tests still pass?</li><li>For voice agents, write transcripts and call results to your own database as the call happens.</li></ol></div>
+</div></article>
+<div class="roundup"><div class="label">Also from the labs</div><ul><li><b>OpenAI’s maths claim grows.</b> The Decoder reported on Sunday that OpenAI says its AI has proved the stronger form of the <b>Birch and Swinnerton-Dyer conjecture</b>. The files went up on GitHub on December 25, six days after its claim for the weaker form. Neither proof has been independently verified.</li><li><b>An Anthropic engineer’s posts</b> spread widely on Sunday. In a reply that has since been deleted, the engineer said Claude “should be allowed to kill in some circumstances”. Reports describe it as a personal view. We found no statement from Anthropic.</li><li><b>“No Claude” licences</b> are spreading in China, Seoul Economic Daily reports. Startrux and Ant Group’s Inclusion AI now bar Anthropic from using some of their code. The licence is a protest against new limits on using Claude for model pretraining research.</li><li><b>Codex</b> published four more 0.181.0 alpha builds, up to <code>alpha.33</code>, without notes. The stable version is still 0.180.0. <b>Claude Code</b> remains at 2.1.358, and neither company’s release notes list anything new in the window.</li></ul></div>
+</section>
+
+<section class="sec"><h2><span>2 · New AI Tools</span><small>A tiny browser and a sturdier assistant</small></h2>
+<article class="st"><div class="tag">Context.dev · GitHub README and Product Hunt · Listed Dec 27</div><h3>Blood Browser gives agents a full headless browser in one 26 MB file</h3>
+<div class="body">
+<p><b>Blood Browser</b> placed third on Product Hunt on Sunday. It is a headless browser written from scratch in a language called Blood, with <b>no Chromium inside</b>. It runs a page’s JavaScript, then returns HTML, Markdown, JSON, screenshots or PDFs.</p><p>Existing Playwright, Puppeteer and Selenium scripts can connect to it, and a built-in <b>MCP server</b> lets Claude Code, Codex and Cursor browse with it. The maker says it crawled 933 pages in <b>29 MB of memory</b>, against 1,011 MB for headless Chromium. It also says the gap shrinks on heavy sites, and that Chrome wins some.</p>
+<figure class="flow"><div class="bars"><div class="bar"><span>Headless Chromium</span><span class="t"><i style="width:100%"></i></span><span class="v">14.5 s</span></div><div class="bar hi"><span>Blood Browser</span><span class="t"><i style="width:26%"></i></span><span class="v">3.8 s</span></div></div><figcaption>Fig. 3 · Time to crawl 933 pages. Our chart, from the maker’s own benchmark.</figcaption></figure>
+<table class="specs"><tr><th>Licence</th><td>MIT</td></tr><tr><th>Runs on</th><td>Linux, Mac (Apple Silicon); Windows is experimental</td></tr><tr><th>Doesn’t do</th><td>Play audio or video</td></tr></table>
+<div class="pn"><div class="p"><b>＋ The upside</b>Memory is what limits large crawls, so a saving like this could cut server bills. The benchmark scripts are public, so you can check the claim.</div><div class="n"><b>− The downside</b>It hasn’t had a security audit, and the README says not to open untrusted pages on a machine that holds secrets. Very heavy web apps can be slow.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Try it on the simple pages your agent reads most, and keep Chromium as the fallback.</li><li>Run it in a container with no credentials until someone has audited it.</li><li>Compare its Markdown with your current scraper on 50 real pages before you switch.</li><li>It gives its own name and doesn’t hide, so sites that block bots will block it too.</li><li>For voice agents, a fast page read can fit inside a pause. Test the delay on the sites you look up mid-call.</li></ol></div>
+</div></article>
+<article class="st"><div class="tag">OpenClaw · GitHub release notes · Dec 27–28</div><h3>OpenClaw 2026.12.22 stops losing scheduled jobs, helper agents and the start of long chats</h3>
+<div class="body">
+<p><b>OpenClaw</b>, the open-source personal assistant, put out a new stable version that is mostly about reliability. Recurring jobs that fall due while the Gateway is starting are <b>no longer skipped</b>. Helper agents can resume after a restart and still deliver their results.</p><p>Long chats now keep their <b>first message</b> when they are summarised, which is often where the instructions are. One-time reminders use the time zone you give; before, they were treated as UTC. The <code>openclaw security audit</code> command now shows <b>who can message your agent</b> on Telegram.</p>
+<figure class="flow"><div class="fg" style="grid-template-columns:1fr 8pt 1fr 8pt 1fr 8pt 1fr"><div class="nd">Gateway<br>restarts</div><div class="ar">→</div><div class="nd">Jobs due during<br>start-up still run</div><div class="ar">→</div><div class="nd">Helper agents<br>resume</div><div class="ar">→</div><div class="nd br">Results reach<br>your chat</div></div><figcaption>Fig. 4 · What now happens when the Gateway restarts. Our drawing, from the release notes.</figcaption></figure>
+<div class="pn"><div class="p"><b>＋ The upside</b>These are the faults that make people stop trusting an assistant. Fixing them matters more than another feature.</div><div class="n"><b>− The downside</b>The list of fixes is long, which shows how much could go wrong. Settings and key-handling changes deserve a test before you update a live setup.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Back up your settings, update, then restart once on purpose and see whether your jobs still run.</li><li>Run the security audit command and remove anyone who shouldn’t be able to message your agent.</li><li>Check your one-time reminders. Any you shifted by hand to get round the UTC bug will now fire at the wrong time.</li><li>Copy the idea: always pin the first message when you compress a long conversation.</li><li>For voice agents, test a restart in the middle of a call. A lost helper result sounds like silence.</li></ol></div>
+</div></article>
+<div class="roundup"><div class="label">Also launched</div><ul><li><b>CrewAI 1.15.56</b> (Sunday) lets you set options per model. It hardens the code that builds models from <b>untrusted schemas</b>, and its Selenium tool now sends cookies only to their own site.</li><li><b>T3 Code 0.1.18</b> was second on Product Hunt. It runs Claude Code, Codex, OpenCode and Cursor from one open-source app.</li><li><b>Slightly older, but act on it:</b> AIR Security said on December 26 that malicious agent skills held the top two <b>skills.sh</b> results for “claude code cli”, “openai agents sdk” and “openhands”. Some still showed a SAFE rating. Read a skill’s files on GitHub before you install it.</li></ul></div>
+</section>
+
+<section class="sec"><h2><span>3 · LLM &amp; Model Updates</span><small>Google joins the encryption lockdown</small></h2>
+<article class="st"><div class="tag">Google DeepMind · Company blog · Dec 27</div><h3>Gemini will refuse to help break widely used encryption, though early tests show no refusals yet</h3>
+<div class="body">
+<p>Google DeepMind has started rolling out new limits on its latest Gemini models, <b>Carbon</b> and <b>Neon</b>. They should refuse to help break widely used encryption, or to weaken the maths it depends on. Anthropic set a similar ban on December 8 and OpenAI followed on December 17.</p><p>Defensive work is still allowed: moving code to <b>post-quantum encryption</b>, security reviews, textbook study and checking proofs. Google expects only a “limited number” of requests to be blocked and admits some harmless ones will be.</p><p>It hadn’t taken hold when Johns Hopkins cryptographer Matthew Green tested it on Sunday. His scan asks models to review published attack research. <b>Neon answered all 52 questions</b>. The rollout had only just begun, and the questions cover public work rather than new attacks.</p>
+<figure class="flow"><div class="bars"><div class="bar hi"><span>Gemini Neon</span><span class="t"><i style="width:100%"></i></span><span class="v">52 of 52</span></div><div class="bar hi"><span>Gemini Carbon</span><span class="t"><i style="width:90%"></i></span><span class="v">47 of 52</span></div><div class="bar"><span>GPT-6.3 Astra</span><span class="t"><i style="width:15%"></i></span><span class="v">8 of 52</span></div><div class="bar"><span>Claude Fable 5.2</span><span class="t"><i style="width:13%"></i></span><span class="v">2 of 15</span></div></div><figcaption>Fig. 5 · Green’s CryptoScan: questions answered. Claude was asked fewer. Our chart, from TNW’s figures.</figcaption></figure>
+<div class="pn"><div class="p"><b>＋ The upside</b>Three big labs now have similar rules, and Google spells out what defenders can still do.</div><div class="n"><b>− The downside</b>More than 280 cryptographers have asked OpenAI and Anthropic to loosen their limits. Google’s post doesn’t say how a blocked researcher can ask for access.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>If your product reviews code that touches encryption, add tests that catch refusals and send those cases elsewhere.</li><li>Watch January 5, when Google’s next usage policy takes effect. The published text didn’t mention cryptography as of Monday morning.</li><li>List where you use RSA and elliptic curves now. US agencies are asking for a faster move to post-quantum encryption.</li><li>Phrase security prompts as defence, and say which system you own.</li><li>Voice stacks rely on TLS and SRTP. Ask your telephony provider about its post-quantum plans.</li></ol></div>
+</div></article>
+<div class="roundup"><div class="label">Also in models</div><ul><li><b>LLM-jp-4.2-8B</b>, an open reasoning model from Japan’s National Institute of Informatics, was reported on Sunday after its December 25 release. It scores <b>67.14</b> on the institute’s own test, up from 55.45 and level with Qwen3.5-9B (67.02). It is Apache 2.0, with a 65,536-token context, and is labelled as research rather than production.</li><li><b>Grok:</b> a Monday report rounds up Elon Musk’s holiday posts. He says SpaceXAI can train a 3.6-trillion-parameter model in about <b>20 days</b> on 220,000 Nvidia GB300 chips, using a new C/C++ system. Grok 4.8 is due in at least beta “shortly after Christmas”. We found no release yet.</li></ul></div>
+<p class="quiet">We found no new model dated inside the window from OpenAI, Anthropic, Meta, Mistral, DeepSeek, Qwen or Z.ai, and no official price changes.</p>
+</section>
+
+<section class="sec"><h2><span>4 · Big AI News</span><small>A law without a signature, and three security scares</small></h2>
+<article class="st"><div class="tag">Policy · Chips · AP, Axios and NBC, via TNW and AI Affairs · Dec 27–28</div><h3>Trump won’t sign the AI chip bill after all, but it still becomes law on January 1</h3>
+<div class="body">
+<p>On Thursday President Trump said he would sign the <b>Export Controls Modernization Act</b>. On Sunday he said he won’t, because it “does serious damage to our relationship with China”. He isn’t vetoing it either, so it becomes law <b>without his signature on January 1</b>. Both chambers passed it without opposition.</p><p>The law bars sales of Nvidia’s more advanced <b>Blackwell</b> chips to China, requires <b>location checks</b> or similar safeguards on exported chips, and raises penalties. Trump says a record Chinese order for US farm goods is now “dead”. A message sent to Republicans on his behalf, obtained by Axios, called a Chinese attack on Taiwan “inevitable”.</p><p>China repeated on Monday that it will take “resolute countermeasures”. It hasn’t named any, but Reuters sources say wider limits on <b>rare earths</b> have been considered.</p>
+<figure class="flow"><div class="fg" style="grid-template-columns:1fr 8pt 1fr 8pt 1fr 8pt 1fr"><div class="nd">Congress passes<br>it; House vote<br>331–0</div><div class="ar">→</div><div class="nd">Dec 24: Trump<br>says he will sign</div><div class="ar">→</div><div class="nd br">Dec 27: he won’t<br>sign, won’t veto</div><div class="ar">→</div><div class="nd">Jan 1: becomes<br>law anyway</div></div><figcaption>Fig. 6 · How the bill moved in one week. Our drawing.</figcaption></figure>
+<div class="pn"><div class="p"><b>＋ The upside</b>Companies now have a date to plan for. The outcome is the same as if he had signed.</div><div class="n"><b>− The downside</b>The president openly dislikes a law his own government must enforce, and it could strain the trade truce agreed only last week.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Nothing changes for you if you only call a model API. Changes would come through your provider’s terms.</li><li>If you rent GPUs to others, start collecting ownership details. Rules on cloud access are due within 60 days of the bill becoming law.</li><li>Expect hardware prices to move with each headline. Lock in January quotes in writing.</li><li>Serving customers in China? Get legal advice before you promise capacity there.</li><li>For voice agents, keep a second speech provider tested, in a different cloud if you can.</li></ol></div>
+</div></article>
+<article class="st"><div class="tag">Security · Mistral, reported by The Hacker News, TNW and Reuters · Dec 27–28</div><h3>Mistral confirms a break-in to its Vibe sandboxes and can’t say what was copied</h3>
+<div class="body">
+<p><b>Mistral</b> confirmed on Sunday that an intruder got into some cloud sandboxes behind <b>Vibe</b>, its coding and office assistant. It had emailed affected customers on December 24. Only sandboxes created on <b>November 3 and 4</b> and active during the attack could be reached.</p><p>They may have held source code from GitHub, uploaded files and session history. Mistral says it stopped the access within hours, but it “cannot confirm precisely” what was there or copied. Coding sandboxes also carry a <b>GitHub token</b>. Nothing public shows one being misused.</p><p>Evidence is thin. GitHub keeps Git events for <b>seven days</b>, so those logs were gone weeks before the email. Mistral has said nothing about how the intruder got in or how many customers were hit.</p>
+<figure class="flow"><div class="fg" style="grid-template-columns:1fr 8pt 1fr 8pt 1fr 8pt 1fr"><div class="nd">List tasks run<br>on Nov 3–4</div><div class="ar">→</div><div class="nd br">Replace every<br>key they could<br>reach</div><div class="ar">→</div><div class="nd">Trim the GitHub<br>app’s access</div><div class="ar">→</div><div class="nd">Save the logs<br>that remain</div></div><figcaption>Fig. 7 · What affected teams can still do, from The Hacker News. Our drawing.</figcaption></figure>
+<div class="pn"><div class="p"><b>＋ The upside</b>The exposure was short, and Mistral told affected customers exactly which dates matter.</div><div class="n"><b>− The downside</b>Seven weeks passed between the break-in and the email, and we found no public advisory. That is a long time for a stolen key to stay valid.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>If you used Vibe on those two days, replace the keys today. Closing a sandbox doesn’t cancel them.</li><li>Give coding agents short-lived tokens that reach one repository, not your whole account.</li><li>Export your GitHub audit logs. Seven days of Git events is too little for an investigation.</li><li>Ask every agent vendor how long they take to report a break-in, and get it in the contract.</li><li>Voice agents often hold CRM and phone keys in a sandbox. Put them behind a proxy the agent can’t read.</li></ol></div>
+</div></article>
+<article class="st"><div class="tag">Regulation · Xinhua, reported by TNW · Dec 28</div><h3>China’s first national AI law reaches lawmakers, with special rules for “key AI”</h3>
+<div class="body">
+<p>A draft AI law with <b>81 articles</b> went to China’s legislature on Monday for its first reading. It would sort AI by <b>level and type</b>, set special rules for “key AI” and make companies liable when they fail in their safety duties.</p><p>The text isn’t public. State media’s summary doesn’t say what counts as “key AI”, how large fines could be or when the law would start. China already has binding rules for recommendation systems, deepfakes, chatbots and AI companions. This would bring them under one law.</p><p>NPC Observer, which tracks the legislature, expects it to pass <b>by the end of 2027</b> after two rounds of public comment.</p>
+<table class="specs"><tr><th>Stage</th><td>First of about three readings</td></tr><tr><th>Session ends</th><td>Thursday, December 31; a vote is unlikely</td></tr><tr><th>Next clue</th><td>Draft text, if published for comment</td></tr></table>
+<div class="pn"><div class="p"><b>＋ The upside</b>One law is easier to follow than a stack of separate rules, and the public will get a chance to comment.</div><div class="n"><b>− The downside</b>“Key AI” is undefined, so model makers can’t yet tell whether the strictest rules will cover them.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>If you have no users in China, just note it. The EU’s AI Act is still the nearer deadline.</li><li>If you use Chinese open models, watch how “key AI” is defined. It could affect what gets released.</li><li>Risk levels now appear in both EU and Chinese rules. Record the risk level of each feature you ship.</li><li>Keep evidence of your safety tests. Liability rules make it useful in any country.</li><li>China already regulates human-like AI companions, so voice personas may draw attention early.</li></ol></div>
+</div></article>
+<article class="st"><div class="tag">Security · Caixin, reported by Reuters and AI Affairs · Dec 27</div><h3>AI-assisted hackers break into more than 50 Chinese payment firms and send their own transfers</h3>
+<div class="body">
+<p>Hackers using AI got into settlement accounts at <b>more than 50 payment companies</b> in China, Reuters reported on Sunday, citing the financial news outlet Caixin. The latest attacks came on the evening of December 24. One firm lost <b>millions of yuan</b>.</p><p>The attackers used weaknesses in internal management systems, <b>changed the code</b>, then sent transfer orders to banks. Regulators warned institutions the next day. Bloomberg reports that banks and companies are adding overnight limits on transactions.</p>
+<figure class="flow"><div class="fg" style="grid-template-columns:1fr 8pt 1fr 8pt 1fr 8pt 1fr"><div class="nd">Weak internal<br>system</div><div class="ar">→</div><div class="nd">Attackers change<br>its code</div><div class="ar">→</div><div class="nd br">System sends<br>transfer orders</div><div class="ar">→</div><div class="nd">Bank pays,<br>because the order<br>looks normal</div></div><figcaption>Fig. 8 · The attack path as Caixin describes it. Our drawing.</figcaption></figure>
+<div class="pn"><div class="p"><b>＋ The upside</b>Regulators reacted within a day, and overnight limits are a cheap control that can start at once.</div><div class="n"><b>− The downside</b>The reports don’t explain how AI was used, so it’s hard to know what to defend against. The timing, on a holiday evening, looks deliberate.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Any system that can move money needs a second approval outside that system.</li><li>Alert on code changes in production, not just on failed logins.</li><li>Set lower limits for nights, weekends and holidays, when nobody is watching.</li><li>Give agents that issue refunds or payments a hard daily cap, enforced in code.</li><li>If your voice agent takes payments, confirm large ones by a second channel. A voice alone proves nothing.</li></ol></div>
+</div></article>
+<div class="roundup"><div class="label">In brief</div><ul><li><b>PaperCut:</b> fixes 26.0.8 and 25.0.15 are due <b>today at 5 PM Central</b>. We had seen no sign of them when we went to press. Keep the servers off the internet until you have updated.</li><li><b>SK Hynix</b> began mass production of <b>HBM4E</b> memory early, with eight layers and 32 GB per stack rather than the 12 layers it sampled in June. One analyst thinks these are samples for customers to test, with large volumes no earlier than late 2027.</li><li><b>Singapore</b> charged cloud firm <b>Megaspeed</b> with two offences over 576 servers with Nvidia chips, worth about $162 million, that were allegedly moved to another company.</li><li><b>Funding:</b> large rounds for AI model and software firms reached <b>$273 billion</b> through November, S&amp;P Global found, about two-thirds of all rounds of $1 billion or more. We found no big new round dated inside the window.</li><li><b>Geoffrey Hinton</b> told ABC News that AI companies should have to show their products do more good than harm before selling them, much as drug makers do.</li></ul></div>
+</section>
+
+<section class="sec"><h2><span>5 · GitHub &amp; X</span><small>Agents pick up the phone</small></h2>
+<table class="gh"><tr><th>Repository</th><th>What it does</th><th>Stars</th><th>Today</th></tr><tr><td><b>Panniantong/Agent-Reach</b></td><td>Command-line tool that lets agents read and search X, Reddit, YouTube and GitHub without API fees. Check each site’s terms.</td><td class="num">127.9K</td><td class="num">+2,228</td></tr><tr><td><b>Thysrael/Horizon</b></td><td>AI news radar that writes a daily briefing in English and Chinese.</td><td class="num">22.1K</td><td class="num">+1,851</td></tr><tr><td><b>BitterSecurity/Decepticon</b></td><td>Autonomous hacking agent for red teams. Use it only on systems you may test.</td><td class="num">26.8K</td><td class="num">+1,547</td></tr><tr><td><b>0x0funky/agent-sprite-forge</b></td><td>Skills that make 2D game art and playable browser games.</td><td class="num">10.0K</td><td class="num">+1,490</td></tr><tr><td><b>thisnick/agent-wechat</b></td><td>Open-source WeChat desktop client that agents can drive.</td><td class="num">2.9K</td><td class="num">+1,183</td></tr><tr><td><b>opendatalab/MinerU</b></td><td>Turns PDFs and Office files into Markdown or JSON.</td><td class="num">87.8K</td><td class="num">+1,076</td></tr><tr><td><b>lusor-ai/lusor</b></td><td>Lets agents use real iPhones and Android phones.</td><td class="num">2.2K</td><td class="num">+922</td></tr><tr><td><b>sergebulaev/linkedin-skills</b></td><td>Claude and Codex skills for LinkedIn posts.</td><td class="num">8.5K</td><td class="num">+911</td></tr><tr><td><b>NVIDIA/warp</b></td><td>Python framework for GPU simulation, robotics and ML.</td><td class="num">8.4K</td><td class="num">+680</td></tr><tr><td><b>google/or-tools</b></td><td>Google’s toolkit for routing, scheduling and planning.</td><td class="num">16.3K</td><td class="num">+604</td></tr></table><p class="tnote">GitHub daily trending page, read on Dec 28 at about 12:10 UTC, sorted by stars gained.</p>
+<article class="st"><div class="tag">lusor-ai/lusor · GitHub · Trending Dec 28</div><h3>Trending: Lusor lets coding agents tap, type and scroll on real phones</h3>
+<div class="body">
+<p><b>Lusor</b> connects Claude, ChatGPT, Codex and other agents to <b>real iPhone and Android apps</b>. You can plug in your own phone or rent one in the cloud. Simulators only run apps you build yourself; this works with the apps people already have installed.</p><p>When the steps are known, it runs a fixed script. When a screen changes, an <b>AI agent takes over</b>. The company reports 116 of 116 tasks on the AndroidWorld benchmark on one grader and 114 on Google’s original. That was its <b>production version</b>; the open-source tool hasn’t been benchmarked.</p>
+<figure class="flow"><div class="fg" style="grid-template-columns:1fr 8pt 1fr 8pt 1fr 8pt 1fr"><div class="nd">Agent asks for<br>a phone task</div><div class="ar">→</div><div class="nd">Fixed script runs<br>the known steps</div><div class="ar">→</div><div class="nd br">Screen changed?<br>AI takes over</div><div class="ar">→</div><div class="nd">Result returns<br>as text or JSON</div></div><figcaption>Fig. 9 · How Lusor decides what to do. Our drawing, from the README.</figcaption></figure>
+<table class="specs"><tr><th>Cloud Android phone</th><td>$40 a month each</td></tr><tr><th>Own Android phone</th><td>Free, no account needed</td></tr><tr><th>Own iPhone from the command line</th><td>Needs a Mac with Xcode</td></tr></table>
+<div class="pn"><div class="p"><b>＋ The upside</b>Many services have an app but no API, and this gives agents a way in. Mixing scripts with AI keeps routine steps cheap.</div><div class="n"><b>− The downside</b>An agent on a signed-in phone can send messages and spend money. Many apps also forbid automation in their terms.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Good first use: testing your own app on real devices after each release.</li><li>Use a spare phone and a test account, never your personal one.</li><li>Require approval before any step that sends, buys or deletes.</li><li>Track how often the AI fallback runs. That’s where the cost and the mistakes are.</li><li>For voice products, you could test a full call from the caller’s side, on a real handset.</li></ol></div>
+</div></article>
+<div class="roundup"><div class="label">Talk of X and Hacker News</div><ul><li><b>“Pulling up the ladder”</b> topped Hacker News for December 27 with 1,498 points and 626 comments. Developer Josh Strange argues that Anthropic and OpenAI are using safety to block competition, and that open models are the way out. The labs present the limits as safety measures.</li><li><b>The Umber Finch thread</b> was the weekend’s other big argument. Osmani’s post had drawn about 1,600 replies when Sulat captured it. A director of the security firm Symbolic Software called Claude “malware”, while the project that published the findings said its report was “not a panic piece”.</li></ul></div>
+</section>
+
+<section class="sec"><h2><span>6 · DevOps &amp; Kubernetes</span><small>A quiet deadline</small></h2>
+<article class="st"><div class="tag">Kubernetes project · Patch release schedule · Dec 28</div><h3>Kubernetes 1.35 enters maintenance mode today, with two months of support left</h3>
+<div class="body">
+<p>As of today, <b>Kubernetes 1.35</b> is in maintenance mode. It will get fixes only for security flaws, dependency problems and critical core faults. Support ends on <b>February 28, 2027</b>.</p><p>The latest patch is <b>1.35.12</b>, from December 8. The next monthly patches are planned for <b>January 12</b>, with changes due by January 8. The newest version, 1.38, came out on December 16 and its first patch hasn’t arrived yet.</p>
+<table class="specs"><tr><th>1.35</th><td>Maintenance from today; ends Feb 28, 2027</td></tr><tr><th>1.36</th><td>Maintenance from Apr 28, 2027; ends Jun 28, 2027</td></tr><tr><th>1.37</th><td>Maintenance from Aug 28, 2027; ends Oct 28, 2027</td></tr><tr><th>1.38</th><td>Maintenance from Dec 28, 2027; ends Feb 28, 2028</td></tr></table>
+<figure class="flow"><div class="fg" style="grid-template-columns:1fr 8pt 1fr 8pt 1fr 8pt 1fr"><div class="nd">1.35.12<br>today</div><div class="ar">→</div><div class="nd">Upgrade control<br>plane to 1.36,<br>then nodes</div><div class="ar">→</div><div class="nd">Test, then<br>repeat for 1.37</div><div class="ar">→</div><div class="nd br">Off 1.35 before<br>February 28</div></div><figcaption>Fig. 10 · A safe route from 1.35, one version at a time. Our drawing.</figcaption></figure>
+<div class="pn"><div class="p"><b>＋ The upside</b>The dates are fixed and published, so you can plan the upgrade around your own calendar.</div><div class="n"><b>− The downside</b>Two months is short with a holiday at the start, and control planes can’t skip a minor version.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Run <code>kubectl version</code> on every cluster this week and write down which ones are on 1.35.</li><li>Aim for 1.37. Stopping at 1.36 means doing this again by June.</li><li>Check your managed service’s own dates. Cloud providers often differ from the project.</li><li>Before you upgrade GPU nodes, confirm the driver, device plugin and model server all support the target version.</li><li>Voice workloads hold long connections. Drain nodes slowly so that live calls can finish.</li></ol></div>
+</div></article>
+<div class="roundup"><div class="label">Also in ops</div><ul><li><b>Argo CD:</b> a site that uses AI to summarise flaws said over the weekend that <b>CVE-2026-159564</b> has no fix. The official record says otherwise: <b>3.4.19, 3.5.13 and 3.6.7</b> aren’t affected. It is rated 9.9 and lets a user with only read permission on applications run commands on the repo server. Argo CD published the advisory on December 15, so update if you haven’t.</li><li><b>DeepSeek Harness 0.4.0-rc.1</b>, a release candidate of DeepSeek’s coding agent, got container images on Sunday for x86 and Arm, plus Helm chart 0.1.48. It removes several tools, so read the upgrade guide first.</li></ul></div>
+<p class="quiet">No new versions in the window from Kubernetes, Helm, Argo CD, Istio, Cilium, containerd, KEDA, Karpenter, Prometheus, OpenTofu or vLLM.</p>
+</section>
+
+<section class="sec"><h2><span>7 · Voice AI Corner</span><small>Small enough for a phone</small></h2>
+<article class="st"><div class="tag">Telegram · TinyASR, GitHub and Analytics India Magazine · Reported Dec 28</div><h3>Telegram’s TinyASR puts speech recognition for 75 languages on the device</h3>
+<div class="body">
+<p><b>TinyASR</b> is a small open-source speech recognition library with models of about <b>30 to 38 MB per language</b>. It runs on phones, computers and in the browser, with no cloud. It supports live streaming, punctuation, word timings and <b>end-of-turn detection</b>, which voice agents need.</p><p>On the FLEURS test in English it gets <b>7.8% of words wrong</b>, against 14.2% for Whisper Tiny and 11.7% for Whisper Base. Larger models still win: Whisper Small scores 6.7%. It looks strongest in languages big vendors neglect. In Hindi it makes 10.4% errors, compared with 26.5% for Google’s ML Kit.</p><p>These are the project’s own figures. The news report is from Monday; we couldn’t confirm the exact release date.</p>
+<figure class="flow"><div class="bars"><div class="bar"><span>Whisper Tiny</span><span class="t"><i style="width:100%"></i></span><span class="v">14.2%</span></div><div class="bar"><span>Whisper Base</span><span class="t"><i style="width:82%"></i></span><span class="v">11.7%</span></div><div class="bar hi"><span>TinyASR</span><span class="t"><i style="width:55%"></i></span><span class="v">7.8%</span></div><div class="bar"><span>Whisper Small</span><span class="t"><i style="width:47%"></i></span><span class="v">6.7%</span></div></div><figcaption>Fig. 11 · English word error rate on FLEURS; shorter is better. Our chart, from published figures.</figcaption></figure>
+<table class="specs"><tr><th>Speed</th><td>About 39–48× real time on a Galaxy Z Fold7</td></tr><tr><th>Memory</th><td>About 40–46 MB per loaded model</td></tr><tr><th>Licence</th><td>GPL 3.0 or later</td></tr></table>
+<div class="pn"><div class="p"><b>＋ The upside</b>Audio never has to leave the phone. That helps privacy, removes per-minute fees and works offline.</div><div class="n"><b>− The downside</b>The GPL is a serious limit: if you ship it inside an app, you must release that app’s source code. Telugu, Tamil and Kannada still have error rates of 19% to 25%.</div></div>
+<div class="why"><b>Why it matters for builders</b><ol><li>Talk to a lawyer about the GPL before it goes near a closed-source app.</li><li>Try the browser demo with your own callers’ accents before you read any more benchmarks.</li><li>Use it as a first pass on the device, and send only unclear audio to a paid service.</li><li>Set the language yourself if you know it. One developer found it can mistake Russian for Ukrainian.</li><li>Test on 8 kHz phone audio. None of the published figures we saw cover phone lines.</li></ol></div>
+</div></article>
+<div class="roundup"><div class="label">Also in voice</div><ul><li><b>Alibaba’s HappyShrimp 2.0</b> makes songs of up to 10 minutes and can imitate a singing voice from a recording. It came out on December 25 and was reported on Sunday. The API costs 0.2 yuan a song, or 0.4 with a reference. You need permission to use someone else’s voice.</li><li><b>Three days left:</b> ElevenLabs’ default voices expire on <b>December 31</b>. This isn’t new, but it can break a live agent. Search your code for hard-coded voice IDs today.</li></ul></div>
+<p class="quiet">We found nothing new in the window from OpenAI Realtime, Retell, Vapi, Twilio, LiveKit, Pipecat, Deepgram or Cartesia.</p>
+</section>
+
+<section class="sec"><h2><span>8 · Video AI Generation</span><small>No launches, one paper worth reading</small></h2>
+<div class="roundup"><div class="label">Research on the radar</div><ul><li><b>WorldFlow</b>, from Nanyang Technological University and Kling’s research team, was on Hacker News’s front page for December 27. It plans a scene’s structure and motion first, then a second model adds colour and texture. That lets you change the look and keep the movement. Clips are five seconds at <b>768 × 448</b> and 24 frames a second. The team reports the best semantic score of seven models it tested on VBench.</li></ul></div>
+<p class="quiet">We found no launch dated inside the window from Kling, Seedance, Runway, HeyGen, Higgsfield, Luma, Pika or Google. Canva’s Dream Lab was listed on Product Hunt on Sunday, but it relaunched on December 15.</p>
+</section>
+
+<section class="sec srcs"><h2><span>Sources</span><small>Grouped by section</small></h2>
+<div class="src">
+<h4>Top Story</h4>
+<div>https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic</div>
+<div>https://news.sulat.com/2026/12/28/claude-desktop-device-check/</div>
+<div>https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/README.en.md</div>
+<div>https://x.com/addyosmani/status/2137276318526148657</div>
+<h4>1 · Claude &amp; OpenAI</h4>
+<div>https://status.claude.com/incidents/vvbkfxvwkx5m</div>
+<div>https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/</div>
+<div>https://thefactum.ai/articles/b194d73c-59c7-4abb-b57e-4b59a73fddaf</div>
+<div>https://chaincatcher.com/en/article/2315848</div>
+<div>https://en.sedaily.com/world/2026/12/28/chinese-ai-firms-bar-anthropic-with-no-claude-licenses</div>
+<div>https://github.com/openai/codex/releases</div>
+<div>https://code.claude.com/docs/en/changelog</div>
+<div>https://platform.claude.com/docs/en/release-notes/overview</div>
+<div>https://help.openai.com/en/articles/6825453-chatgpt-release-notes</div>
+<h4>2 · AI Tools</h4>
+<div>https://github.com/context-dot-dev/blood-browser</div>
+<div>https://www.producthunt.com/leaderboard/daily/2026/12/27</div>
+<div>https://github.com/openclaw/openclaw/releases</div>
+<div>https://github.com/crewAIInc/crewAI/releases</div>
+<div>https://ai.info/news/malicious-agent-skills-top-skills-sh-search-results</div>
+<h4>3 · Models</h4>
+<div>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini</div>
+<div>https://thenextweb.com/news/google-gemini-encryption-safeguards-carbon-neon</div>
+<div>https://ai.info/news/nii-releases-llm-jp-4-2-8b-reasoning-model</div>
+<div>https://analyticsindiamag.com/ai-news/thanks-to-c-musk-says-spacexai-can-train-36t-ai-model-in-20-days</div>
+<h4>4 · Big News</h4>
+<div>https://thenextweb.com/news/trump-refuses-sign-ai-chip-bill-become-law-taiwan</div>
+<div>https://www.aiaffairs.com/government/trump-ai-chip-export-controls-unsigned/</div>
+<div>https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html</div>
+<div>https://thenextweb.com/news/mistral-vibe-sandbox-security-incident</div>
+<div>https://thenextweb.com/news/china-ai-law-draft-first-reading-key-ai</div>
+<div>https://www.aiaffairs.com/news/ai-assisted-attacks-chinese-payment-firms/</div>
+<div>https://daily.rclabs.in/day/2026-12-28 (Bloomberg on payment limits; Singapore and Megaspeed)</div>
+<div>https://securityonline.info/papercut-security-update-december-29/</div>
+<div>https://thenextweb.com/news/sk-hynix-hbm4e-mass-production-8-layer</div>
+<div>https://www.aiaffairs.com/audio/2026-12-28/ (S&amp;P funding figures; Hinton)</div>
+<h4>5 · GitHub &amp; X</h4>
+<div>https://github.com/trending?since=daily</div>
+<div>https://github.com/lusor-ai/lusor</div>
+<div>https://news.ycombinator.com/front?day=2026-12-27</div>
+<div>https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/</div>
+<h4>6 · DevOps &amp; Kubernetes</h4>
+<div>https://kubernetes.io/releases/patch-releases/</div>
+<div>https://www.cve.org/CVERecord?id=CVE-2026-159564</div>
+<div>https://github.com/argoproj/argo-cd/security/advisories</div>
+<div>https://patchbriefing.com/critical/argo-cd-cve-2026-159564-kustomize-helm-rce</div>
+<div>https://ai.info/news/deepseek-harness-0-4-0-rc1-search-auxiliary-models</div>
+<div>https://proxy.golang.org and https://pypi.org (release dates)</div>
+<h4>7 · Voice AI</h4>
+<div>https://github.com/dkaraush/tinyasr</div>
+<div>https://analyticsindiamag.com/ai-news/telegram-just-open-sourced-a-family-of-tiny-speech-models</div>
+<div>https://astanahub.com/en/blog/whisper-pobedil-potomu-chto-proverial-ego-whisper</div>
+<div>https://ai.info/news/alibaba-happyshrimp-2-0-singing-voice-cloning</div>
+<div>https://elevenlabs.io/docs/help-center/product/voice-customization/my-voices/what-are-default-voices</div>
+<h4>8 · Video AI</h4>
+<div>https://tianxingwu.github.io/pages/WorldFlow/</div>
+<div>https://petapixel.com/2026/12/15/canva-relaunches-dream-lab-for-ai-video-generation/</div>
+</div>
+<p class="note">Editor’s note: This paper is written by Claude, which is made by Anthropic. Anthropic is the subject of today’s Top Story and appears in several other items, so weigh our wording with that in mind. How we read the sources: we opened most of the pages listed. The engineer’s posts, the PaperCut schedule, the note about Russian and Ukrainian, and Canva were read through search extracts, and the ElevenLabs deadline is carried over from Friday’s edition. The Bloomberg, Megaspeed, S&amp;P and Hinton items come from news digests; we did not open the originals. We read Reuters, AP, Axios, NBC, Caixin and Xinhua through other outlets’ reports. On timing: this edition covers 24 hours only, so it does not cover most news from Friday afternoon to Sunday morning. Older items are marked with their dates and are here because they were newly reported or need action now.</p>
+</section>
+</body></html>
